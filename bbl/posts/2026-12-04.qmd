@@ -1,0 +1,117 @@
+---
+title: "BBL Daily - 04 December 2026"
+date: 2026-12-04
+categories: [bbl]
+lang: en
+---
+
+## Games
+
+### Frankfurt Skyliners edge Würzburg Baskets 90:84 in comeback thriller
+
+*Played Thursday, 03 December 2026*
+
+The Frankfurt Skyliners secured a 90:84 win over the Fitness First Würzburg Baskets in a comeback thriller. The Skyliners, who have the most free throws per game in the league, set a new season record with 41 free throw attempts, 25 more than their opponents. Judah Mintz led the Skyliners with 15 points, 4 rebounds, and 5 assists, despite struggling with his shooting (4/11 FG, 7/12 FT). Will Christmas also had a standout performance with 15 points, 5 rebounds, and 3 steals. For the Baskets, Leo Saffer set career highs with 8 points and 11 rebounds. The Skyliners' defense held strong in the final minutes, allowing only 2 points over 2:47 minutes to secure the win.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>SKYLINERS 90–84 Fitness First Würzburg Baskets</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">SKYLINERS</th><td>22</td><td>23</td><td>23</td><td>22</td><td>90</td></tr><tr><th scope="row">Fitness First Würzburg Baskets</th><td>18</td><td>18</td><td>30</td><td>18</td><td>84</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">SKYLINERS</th><td>26/57</td><td>9/24</td><td>29/41</td><td>41</td><td>20</td><td>10</td><td>2</td><td>17</td><td>17</td></tr><tr><th scope="row">Fitness First Würzburg Baskets</th><td>33/76</td><td>14/40</td><td>4/5</td><td>39</td><td>15</td><td>7</td><td>1</td><td>17</td><td>28</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>SKYLINERS</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="SKYLINERS player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="SKYLINERS player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Jacob Knauf</th><td>7:59</td><td>2</td><td>0/0</td><td>0/1</td><td>2/2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-4</td></tr><tr><th scope="row">Jamie Edoka</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Till Pape</th><td>25:34</td><td>13</td><td>4/5</td><td>0/1</td><td>5/5</td><td>1</td><td>3</td><td>4</td><td>1</td><td>2</td><td>1</td><td>2</td><td>2</td><td>-2</td></tr><tr><th scope="row">Radii Caisin</th><td>21:40</td><td>8</td><td>1/3</td><td>2/3</td><td>0/0</td><td>1</td><td>2</td><td>3</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>4</td></tr><tr><th scope="row">Isaiah Swope</th><td>20:50</td><td>7</td><td>0/3</td><td>1/5</td><td>4/6</td><td>1</td><td>1</td><td>2</td><td>5</td><td>1</td><td>0</td><td>3</td><td>3</td><td>1</td></tr><tr><th scope="row">William Christmas</th><td>18:58</td><td>15</td><td>4/7</td><td>1/2</td><td>4/7</td><td>2</td><td>3</td><td>5</td><td>1</td><td>3</td><td>0</td><td>1</td><td>0</td><td>-3</td></tr><tr><th scope="row">Nahiem Alleyne</th><td>22:14</td><td>11</td><td>2/2</td><td>2/4</td><td>1/2</td><td>2</td><td>2</td><td>4</td><td>1</td><td>2</td><td>0</td><td>0</td><td>2</td><td>5</td></tr><tr><th scope="row">Roman Bedime</th><td>15:46</td><td>7</td><td>1/2</td><td>0/1</td><td>5/5</td><td>2</td><td>3</td><td>5</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>7</td></tr><tr><th scope="row">Race Thompson</th><td>9:01</td><td>8</td><td>1/3</td><td>2/2</td><td>0/0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>7</td></tr><tr><th scope="row">Thomas Klepeisz</th><td>18:03</td><td>3</td><td>0/0</td><td>1/1</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>3</td><td>0</td><td>0</td><td>2</td><td>2</td><td>6</td></tr><tr><th scope="row">Judah Mintz</th><td>23:44</td><td>15</td><td>4/8</td><td>0/3</td><td>7/12</td><td>1</td><td>3</td><td>4</td><td>5</td><td>1</td><td>0</td><td>6</td><td>3</td><td>9</td></tr><tr><th scope="row">Ryan Arcidiacono</th><td>16:11</td><td>1</td><td>0/0</td><td>0/1</td><td>1/2</td><td>1</td><td>3</td><td>4</td><td>4</td><td>0</td><td>0</td><td>2</td><td>0</td><td>—</td></tr></tbody></table></div>
+<p><strong>Fitness First Würzburg Baskets</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Fitness First Würzburg Baskets player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Fitness First Würzburg Baskets player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Leo Saffer</th><td>26:41</td><td>8</td><td>4/5</td><td>0/0</td><td>0/1</td><td>7</td><td>4</td><td>11</td><td>1</td><td>1</td><td>0</td><td>0</td><td>4</td><td>-2</td></tr><tr><th scope="row">Charles Thompson</th><td>13:13</td><td>6</td><td>3/3</td><td>0/0</td><td>0/0</td><td>2</td><td>0</td><td>2</td><td>1</td><td>0</td><td>0</td><td>1</td><td>5</td><td>-1</td></tr><tr><th scope="row">Alen Pjanic</th><td>17:52</td><td>7</td><td>2/3</td><td>1/4</td><td>0/0</td><td>0</td><td>4</td><td>4</td><td>1</td><td>0</td><td>0</td><td>2</td><td>1</td><td>—</td></tr><tr><th scope="row">Lukas Herzog</th><td>17:28</td><td>3</td><td>0/1</td><td>1/3</td><td>0/0</td><td>1</td><td>1</td><td>2</td><td>0</td><td>2</td><td>1</td><td>1</td><td>3</td><td>10</td></tr><tr><th scope="row">Marko Petric</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Eddie Colbert III</th><td>21:51</td><td>9</td><td>4/8</td><td>0/3</td><td>1/1</td><td>2</td><td>1</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>-6</td></tr><tr><th scope="row">Calvin Wishart</th><td>20:42</td><td>9</td><td>0/0</td><td>3/7</td><td>0/0</td><td>0</td><td>2</td><td>2</td><td>3</td><td>2</td><td>0</td><td>2</td><td>2</td><td>7</td></tr><tr><th scope="row">Max Jones</th><td>27:47</td><td>11</td><td>1/4</td><td>2/6</td><td>3/3</td><td>0</td><td>4</td><td>4</td><td>3</td><td>1</td><td>0</td><td>1</td><td>2</td><td>4</td></tr><tr><th scope="row">Sam Griffin</th><td>20:10</td><td>16</td><td>2/5</td><td>4/10</td><td>0/0</td><td>0</td><td>2</td><td>2</td><td>1</td><td>1</td><td>0</td><td>4</td><td>4</td><td>-15</td></tr><tr><th scope="row">Kenny Dye</th><td>19:18</td><td>12</td><td>3/5</td><td>2/5</td><td>0/0</td><td>3</td><td>2</td><td>5</td><td>4</td><td>0</td><td>0</td><td>1</td><td>1</td><td>-13</td></tr><tr><th scope="row">Brandon Tischler</th><td>14:58</td><td>3</td><td>0/2</td><td>1/2</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>2</td><td>1</td><td>-14</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [easyCredit BBL (official): News90:84-Crunchtime-Sieg: Frankfurt fügt Würzburg vierte Niederlage in Serie zu](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/9084-crunchtime-sieg-frankfurt-fuegt-wuerzburg-vierte-niederlage-in-serie-zu)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006919)
+
+## European Cups
+
+### Veolia Towers Return to BBL Action After International Break
+
+The Veolia Towers will resume their BBL schedule on Saturday, December 5, when they visit RASTA Vechta. The two teams are tied with a 4-6 record. The Towers were on a three-game winning streak before the international break, with newcomers Juwan Gary (8.7 points per game) and Jahvon Blair (18.0 points per game) making significant contributions. Blair, who played for the Canadian national team, has taken over as the team's top scorer. Martin Breunig, who played for the Thai national team, averaged 14 points and 9.5 rebounds in two games. The Veolia Towers' coach, Benka Barloschky, is optimistic about his team's chances, citing their intense training sessions and the return of Noah to the team. However, RASTA Vechta's Tommy Kuhse is a key player to watch, and the team's offense will be led by Tibor Pleiß, who is in excellent form.
+
+Sources:
+
+- [Veolia Towers Hamburg: Mit Rückenwind aus der Pause nach Vechta](https://www.hamburgtowers.de/news/mit-rueckenwind-aus-der-pause-nach-vechta)
+
+### Rostock Seawolves Seek Fifth Straight Win in Chemnitz
+
+The Rostock Seawolves are on a mission to secure their fifth consecutive win in the easyCredit Basketball Bundesliga. They face the NINERS Chemnitz on Saturday, December 5th, at 16:00 CET. The Seawolves are currently third in the table, while the NINERS are 15th with four wins in ten games. The Chemnitz team has undergone significant changes in the offseason and is still finding its footing. Despite this, they have shown promise in the BKT EuroCup, with a balanced record of four wins and four losses. The Seawolves have a poor historical record against the NINERS, winning only two of their 12 previous encounters. Key players for the NINERS include Cobe Williams, Stefan Smith, and Phlandrous Fleming Jr., who average over 40 points per game. Fleming Jr. is having a standout season, averaging 15.8 points, 7.0 rebounds, and 2.1 steals per game.
+
+Sources:
+
+- [Rostock Seawolves: SEAWOLVES auf Korbjagd in Chemnitz](https://www.seawolves.de/seawolves-auf-korbjagd-in-chemnitz)
+
+### Rostock Seawolves aim to follow Chemnitz's BBL success
+
+The Rostock Seawolves are on a five-game winning streak in the easyCredit BBL, with their latest victory coming against Science City Jena. They are currently third in the league with a 7-3 record. The team's manager, Jens Hakanowitz, has stated that they aim to be German champions by 2032. The Seawolves' rapid rise through the leagues is reminiscent of the NINERS Chemnitz, who achieved success after their promotion to the BBL in 2021. Chemnitz had a strong start to their season, but have since struggled, with a 4-6 record and 15th place in the league. They will face the Seawolves in a key matchup, with two of the league's top guards, Phlandrous Fleming Jr. and Zach Copeland, set to face off. Fleming has been instrumental in Chemnitz's recent success, scoring 22 points in their win over VET-CONCEPT Gladiators Trier.
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteLive und free bei SPORTBILD und im MDR-Stream: Rostock auf Chemnitzer Spuren – gelingt der fünfte Sieg in Serie?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/live-und-free-bei-sportbild-und-im-mdr-stream-rostock-auf-chemnitzer-spuren-gelingt-der-fuenfte-sieg-in-serie)
+
+## Around the League
+
+### Phoenix Hagen face crucial home game against Jena
+
+Phoenix Hagen will look to end a six-game losing streak when they host Jena at the Ischelandhalle on December 6. The two teams are tied at the bottom of the easyCredit BBL table with a 2-8 record. Jena has shown resilience at home, beating Vechta 79-71 and Chemnitz 82-76, but are still searching for their first away win of the season. Phoenix Hagen have brought in experienced players Sacar Anim and London Perrantes to try and turn their season around, with Anim averaging 10.3 points and 3.7 rebounds, and Perrantes contributing 16.2 points and 6.2 assists per game.
+
+Sources:
+
+- [Phoenix Hagen: Nach der Pause, vor dem Kellerduell](https://www.phoenix-hagen.de/nach-der-pause-vor-dem-kellerduell)
+
+### Alba Berlin Offers Holiday Gift Ideas for Fans
+
+Alba Berlin is offering various gift ideas for fans in time for the holidays. These include ticket vouchers in a holiday design, a season ticket for the Rückrunde (second half of the season) in the BBL and DBBL, and holiday-themed fan items. Fans can also purchase tickets to experience an unforgettable event in the team's VIP lounge. Orders must be placed by December 17 to receive the holiday design items by post. The gift ideas are available on the Alba Berlin website, making it easy to find the perfect present for family, friends, or oneself.
+
+Sources:
+
+- [Alba Berlin: Die Weihnachts-Shotclock läuft: Jetzt ALBA-Geschenkideen auschecken](https://www.albaberlin.de/news/details/die-weihnachts-shotclock-laeuft-jetzt-alba-geschenkideen-auschecken)
+
+### Tischler Returns to Ludwigsburg, Faces Former Teammates
+
+Brandon Tischler, a forward who recently made his international debut for Germany, returns to Ludwigsburg on Saturday with his Würzburg team. Tischler had a strong performance in his debut, scoring four points and grabbing five rebounds against Poland. He will face his former teammates Elijah Hughes and Yorman Polas Bartolo, with whom he had limited success in Ludwigsburg in the past two years. In contrast, Tischler has had a standout season in Würzburg, averaging 10.3 points and 4.4 rebounds per game as a regular starter. Ludwigsburg, which has won its last two games before the international break, is currently fifth in the standings with a 6-4 record, while Würzburg has lost four straight games, including a 84-90 defeat to Frankfurt on Thursday.
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteNationalspieler Brandon Tischler trifft bei Rückkehr auf zwei alte Kollegen: Ludwigsburg als neues Würzburg?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/nationalspieler-brandon-tischler-trifft-bei-rueckkehr-auf-zwei-alte-kollegen-ludwigsburg-als-neues-wuerzburg)
+
+### Skyliners Frankfurt win thriller against Würzburg in BBL match
+
+Skyliners Frankfurt returned from the international break with a win, beating Würzburg 90:84 in a closely contested match. The home team dominated from the start, leading 45:36 at halftime. However, Würzburg mounted a comeback in the third quarter, and the match remained intense until the final minutes. Despite losing Race Thompson to injury, Frankfurt held their nerve and secured the win. The victory moves Frankfurt up to fifth place in the BBL table, and they will next face Braunschweig in an away game on Sunday.
+
+Sources:
+
+- [hessenschau (hr/ARD): Basketball-Bundesliga: Skyliners Frankfurt gewinnen Nachholspiel gegen Würzburg](https://www.hessenschau.de/sport/basketball/skyliners-frankfurt/basketball-bundesliga-skyliners-frankfurt-gewinnen-nachholspiel-gegen-wuerzburg-v1,skyliners-wuerzburg-134.html)
+
+### Vechta and Hamburg Meet in Crucial BBL Clash
+
+RASTA Vechta and Veolia Towers Hamburg will face off in a crucial BBL match, with both teams showing signs of improvement. Vechta has won three of their last four games, thanks in part to the return of playmaker Tommy Kuhse, who has averaged 19.0 points, 4.5 rebounds, and 6.8 assists in his last four games. Hamburg, on the other hand, has won three games in a row since signing point guard Jahvon Blair, who has averaged 13.5 points and over 34 minutes per game. Blair has been instrumental in Hamburg's recent success, including a 27-point performance against Hagen. The two teams have a 4-6 win-loss record, with Vechta having won both games against Hamburg in the previous season. The match will be a key test for both teams, with Vechta looking to continue their momentum and Hamburg seeking to extend their winning streak.
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteZwei Teams im Aufwind durch frischen Wind auf der Eins: Vechtas Tommy Kuhse gegen Hamburgs Jahvon Blair](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/zwei-teams-im-aufwind-durch-frischen-wind-auf-der-eins-vechtas-tommy-kuhse-gegen-hamburgs-jahvon-blair)
+
+### Telekom Baskets Bonn Raise 2,000 Euros for Charity
+
+The Telekom Baskets Bonn professional basketball team spent two hours on December 1st at the Engel-Treff on Friedensplatz, serving Glühwein and other hot drinks to fans. The event, now in its seventh year, raised 1,200 Euros, which was rounded up to 2,000 Euros by Sissy Kipp, owner of the Glühweinpyramide. The funds will be donated to the Aktion Lichtblicke and the Familienhaus Bonn. Team members Alijah Comithier, Grayson Murphy, and Eduardo Fernández-Galarreta worked behind the counter, with Murphy, a point guard, taking on new responsibilities. Other team members, including Patrick Heckmann, Melvin Jostmann, and Leon Kratzer, stopped by to support their colleagues and the charity. The event is part of the team's tradition of supporting local organizations, dating back to 1998.
+
+Sources:
+
+- [Telekom Baskets Bonn: Zwei Stunden Glühwein, 2.000 Euro für den guten Zweck](https://www.telekom-baskets-bonn.de/presse/newsarchiv/zwei-stunden-gluehwein-2000-euro-fuer-den-guten-zweck)
+
+### Gladiators Trier face EWE Baskets Oldenburg after international break
+
+The VET-Concept Gladiators Trier will travel to Oldenburg to face the EWE Baskets in their next easyCredit BBL match after the international break. The game, which will take place on Sunday at 15:00 in the EWE Arena, will be broadcast live on DYN. The EWE Baskets, led by new head coach Milenko Bogicevic, are currently 13th in the BBL table, having won four of their ten games so far. The Gladiators, coached by Jacques Schneider, are second in the table and will be looking to bounce back from their last two losses. The team boasts a strong roster, with shooting guard Nate Johnson leading the team with 14.4 points per game, followed by Nicholas Tischler and Jeremy Roach. Big Man Demajeo Wiggins has impressive numbers, averaging 11.6 points and 9.9 rebounds per game, while forwards Stefan Momirov, Tylan Pope, and LeTre Darthard complete the team's foreign rotation.
+
+Sources:
+
+- [Vet-Concept Gladiators Trier: Auswärtsspiel nach der Länderspielpause. VET-CONCEPT Gladiators Trier reisen zu den EWE Baskets Oldenburg.](https://vetconceptgladiators.de/vorbericht_oldenburg-2)
