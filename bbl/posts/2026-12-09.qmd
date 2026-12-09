@@ -1,0 +1,121 @@
+---
+title: "BBL Daily - 09 December 2026"
+date: 2026-12-09
+categories: [bbl]
+lang: en
+---
+
+## Games
+
+### Bamberg Baskets dominate Ulm with 105:84 win
+
+*Played Monday, 07 December 2026* *(updated with new sources)*
+
+The BMA365 Bamberg Baskets returned to action after the national team break with a strong performance, defeating ratiopharm ulm 105:84 in the easyCredit Basketball Bundesliga. Jordan Wright led the way for Bamberg, scoring 27 points in just 21 minutes of play, including a 13-point burst in the first four minutes. The Bamberger team was defensively strong, holding ulm to just 56 points in the first three quarters, and forcing many turnovers that they converted into easy points. Bamberg's Mylik Wilson, Jordan Jones, and others contributed to the team's success, with 33 assists compared to ulm's 15. The win improves Bamberg's record to 6-5, moving them up to seventh place in the table. Meanwhile, ulm falls to 2-6 on the season.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>ratiopharm ulm 84–105 BMA365 Bamberg Baskets</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">ratiopharm ulm</th><td>19</td><td>22</td><td>15</td><td>28</td><td>84</td></tr><tr><th scope="row">BMA365 Bamberg Baskets</th><td>31</td><td>29</td><td>23</td><td>22</td><td>105</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">ratiopharm ulm</th><td>33/66</td><td>8/24</td><td>10/17</td><td>35</td><td>15</td><td>10</td><td>4</td><td>30</td><td>13</td></tr><tr><th scope="row">BMA365 Bamberg Baskets</th><td>43/76</td><td>14/30</td><td>5/6</td><td>35</td><td>33</td><td>20</td><td>4</td><td>22</td><td>22</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>ratiopharm ulm</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="ratiopharm ulm player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="ratiopharm ulm player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Meissa Faye</th><td>21:20</td><td>15</td><td>3/4</td><td>3/6</td><td>0/0</td><td>2</td><td>2</td><td>4</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0</td><td>1</td></tr><tr><th scope="row">Teo Milicic</th><td>18:36</td><td>5</td><td>2/8</td><td>0/0</td><td>1/3</td><td>1</td><td>0</td><td>1</td><td>7</td><td>4</td><td>0</td><td>6</td><td>1</td><td>-2</td></tr><tr><th scope="row">Ibi Watson</th><td>28:12</td><td>13</td><td>2/4</td><td>3/7</td><td>0/0</td><td>0</td><td>3</td><td>3</td><td>0</td><td>0</td><td>1</td><td>6</td><td>0</td><td>-17</td></tr><tr><th scope="row">Devin Schmidt</th><td>9:20</td><td>3</td><td>0/0</td><td>1/2</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-5</td></tr><tr><th scope="row">Jaylen Sims</th><td>25:57</td><td>16</td><td>5/7</td><td>0/5</td><td>6/7</td><td>2</td><td>2</td><td>4</td><td>0</td><td>3</td><td>0</td><td>1</td><td>1</td><td>-9</td></tr><tr><th scope="row">Adam Atamna</th><td>19:52</td><td>5</td><td>2/4</td><td>0/1</td><td>1/1</td><td>1</td><td>4</td><td>5</td><td>4</td><td>0</td><td>0</td><td>7</td><td>2</td><td>-15</td></tr><tr><th scope="row">Armel Traore</th><td>20:03</td><td>10</td><td>3/4</td><td>1/3</td><td>1/2</td><td>2</td><td>3</td><td>5</td><td>1</td><td>1</td><td>2</td><td>0</td><td>2</td><td>-6</td></tr><tr><th scope="row">Dwayne Koroma</th><td>7:31</td><td>2</td><td>1/1</td><td>0/0</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2</td><td>1</td><td>3</td></tr><tr><th scope="row">Michael Rataj</th><td>18:28</td><td>6</td><td>3/5</td><td>0/0</td><td>0/2</td><td>0</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>2</td><td>1</td><td>-23</td></tr><tr><th scope="row">Lenny Liedtke</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Lucas Fischer</th><td>19:48</td><td>7</td><td>3/3</td><td>0/0</td><td>1/2</td><td>1</td><td>3</td><td>4</td><td>1</td><td>2</td><td>1</td><td>1</td><td>4</td><td>-14</td></tr><tr><th scope="row">Filip Stanic</th><td>10:53</td><td>2</td><td>1/2</td><td>0/0</td><td>0/0</td><td>3</td><td>2</td><td>5</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>-18</td></tr></tbody></table></div>
+<p><strong>BMA365 Bamberg Baskets</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="BMA365 Bamberg Baskets player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="BMA365 Bamberg Baskets player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Daniel Keppeler</th><td>22:31</td><td>0</td><td>0/1</td><td>0/2</td><td>0/0</td><td>1</td><td>5</td><td>6</td><td>2</td><td>0</td><td>2</td><td>0</td><td>3</td><td>18</td></tr><tr><th scope="row">Richard Balint</th><td>23:02</td><td>8</td><td>1/6</td><td>2/4</td><td>0/0</td><td>1</td><td>1</td><td>2</td><td>1</td><td>2</td><td>0</td><td>1</td><td>4</td><td>25</td></tr><tr><th scope="row">Jonathan Bähre</th><td>10:53</td><td>8</td><td>1/1</td><td>2/2</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>3</td><td>7</td></tr><tr><th scope="row">Yuval Hochstadter</th><td>14:54</td><td>6</td><td>3/5</td><td>0/2</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-3</td></tr><tr><th scope="row">Brendan Terry</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Mylik Wilson</th><td>25:02</td><td>17</td><td>6/7</td><td>1/2</td><td>2/2</td><td>1</td><td>2</td><td>3</td><td>12</td><td>5</td><td>1</td><td>6</td><td>4</td><td>24</td></tr><tr><th scope="row">Jakob Lang</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Jordan Wright</th><td>20:52</td><td>27</td><td>5/5</td><td>5/6</td><td>2/2</td><td>1</td><td>3</td><td>4</td><td>6</td><td>3</td><td>0</td><td>3</td><td>2</td><td>20</td></tr><tr><th scope="row">Joshua Obiesie</th><td>17:32</td><td>4</td><td>2/3</td><td>0/1</td><td>0/0</td><td>0</td><td>6</td><td>6</td><td>1</td><td>3</td><td>1</td><td>3</td><td>1</td><td>3</td></tr><tr><th scope="row">Trevon Scott</th><td>25:57</td><td>21</td><td>6/9</td><td>3/5</td><td>0/0</td><td>1</td><td>3</td><td>4</td><td>1</td><td>4</td><td>0</td><td>1</td><td>1</td><td>16</td></tr><tr><th scope="row">Jordan Jones</th><td>14:58</td><td>3</td><td>1/3</td><td>0/2</td><td>1/2</td><td>4</td><td>2</td><td>6</td><td>7</td><td>1</td><td>0</td><td>5</td><td>1</td><td>-3</td></tr><tr><th scope="row">Demarcus Demonia</th><td>24:19</td><td>11</td><td>4/6</td><td>1/4</td><td>0/0</td><td>2</td><td>1</td><td>3</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>-2</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [Bamberg Baskets: Sehr starker Auftritt! BMA365 Bamberg Baskets gewinnen in Ulm mit 105:84 | Bamberg Baskets](https://www.bamberg.basketball/news/big-win-bma365-bamberg-baskets-gewinnen-in-ulm-mit-10584)
+- [SWR (ARD): Basketball BBL: Ulm verliert haushoch gegen Bamberg](https://www.swr.de/sport/media/basketball-bbl-ulm-verliert-haushoch-gegen-bamberg-100.html)
+- [easyCredit BBL (official): EuropapokalEuro-Mittwoch: Trier und Weißenfels vor Einzug in nächste Runde / Rostock, Ulm und Würzburg unter Druck / Bamberg vor dem Aus](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/euro-mittwoch-trier-und-mbc-vor-einzug-in-naechste-runde-rostock-ulm-und-wuerzburg-unter-druck-bamberg-vor-dem-aus)
+- [easyCredit BBL (official): Nachberichte20 Steals und ein überragender Jordan Wright: Bamberg zieht Ulm früh den Stecker](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/20-steals-und-ein-ueberragender-jordan-wright-bamberg-zieht-ulm-frueh-den-stecker)
+- [easyCredit BBL (official): Weekly NewsCrockett, Gibson nail buzzer-beaters / Bayern slow down Bonn / Trier, Berlin return to winning ways](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/crockett-gibson-nail-buzzer-beaters-bayern-slow-down-bonn-trier-berlin-return-to-winning-ways)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006837)
+
+## European Cups
+
+### Vechta Stun Cholet 107-93 in Basketball Champions League
+
+Rasta Vechta secured a crucial 107-93 win over Basket Cholet in the Basketball Champions League on Tuesday. The team, led by Head Coach Christian Held, dominated the game from the start, with Philipp Herkenhoff scoring 29 points and hitting eight three-pointers. Despite missing injured players Tibor Pleiß and Matt Lewis, Vechta's team showed great energy and defense, holding off a late Cholet surge to secure the win. The victory puts Vechta in a strong position to advance to the Play-Ins, with a final showdown against Spartak Office Shoes (Serbia) scheduled for December 23. Tommy Kuhse contributed a double-double with 19 points and 10 rebounds, while Justin Edler-Davis added 17 points in the second half.
+
+Sources:
+
+- [Rasta Vechta: RASTA „EXPLODIERT“: SIEG GEGEN CHOLET, „FINALE“ AM 23.12.!](https://www.rasta-vechta.de/news/rasta-explodiert-sieg-gegen-cholet-finale-am-23-12)
+
+### Skyliners win in Lithuania, stay in EuroCup playoff hunt
+
+The Frankfurt Skyliners won their fourth EuroCup group stage game with a 92-85 victory over Siauliai Basketball in Lithuania. Led by Judah Mintz's 35 points, the Skyliners took a 30-18 lead in the first quarter and held on despite a strong finish from Siauliai, who were led by Cedric Henderson's 33 points. The win keeps the Skyliners in contention for a playoff spot, with four games remaining in the group stage. They will next face the London Lions in Frankfurt on December 15.
+
+Sources:
+
+- [hessenschau (hr/ARD): Mintz überragt: Skyliners-Lauf hält auch in Litauen an](https://www.hessenschau.de/sport/basketball/skyliners-frankfurt/mintz-ueberragt-skyliners-lauf-haelt-auch-in-litauen-an-v1,skyliners-siauliai-102.html)
+
+### Bamberg Baskets face crucial test in Varese
+
+The Bamberg Baskets must win against Itelyum Varese on Wednesday to keep their chances of advancing to the next round and qualifying for the Play-Ins alive. A win would allow them to tie with Varese in the standings and potentially move into third place in Group D, depending on the outcome of their last group game against Peristeri. However, a win in Varese would also require them to win the direct comparison, which seems unlikely after their 61:95 loss in the first leg. The game will be broadcast live on MagentaSport, with tip-off at 20:00 CET.
+
+Sources:
+
+- [Bamberg Baskets: Von Ulm nach Italien! BMA365 Bamberg Baskets am Mittwoch in der BCL zu Gast in Varese | Bamberg Baskets](https://www.bamberg.basketball/news/von-ulm-nach-italien-bma365-bamberg-baskets-am-mittwoch-in-der-bcl-zu-gast-in-varese)
+
+### Gladiators Trier face KK Split in FIBA Europe Cup
+
+The VET-Concept Gladiators Trier will travel to Split, Croatia to face KK Split in the FIBA Europe Cup on Wednesday at 20:00. The Gladiators are currently leading their group with seven wins and no losses, while KK Split is in fourth place, tied with Patras and Trepca. The two teams met previously in the SWT Arena, where the Gladiators won 100-80. However, KK Split has been motivated by their recent 88-94 loss to KB Trepca and will look to upset the Gladiators. KK Split's point guard Nick Johnson is the team's top scorer with 15.0 points per game, followed by Mindaugas Kacinas, Vito Kucic, and Trenton McLaughlin. The Gladiators will be without Terrell Harris, who will sit out due to a knee injury sustained in the Oldenburg game.
+
+Sources:
+
+- [Vet-Concept Gladiators Trier: Europapokal-Reise nach Kroatien. VET-CONCEPT Gladiators Trier gastieren im FIBA Europe Cup bei KK Split.](https://vetconceptgladiators.de/vorbericht_split-2)
+
+### Seawolves Seek to Extend Winning Streak in BKT EuroCup
+
+The Rostock Seawolves, who have won five consecutive games in the easyCredit Basketball Bundesliga, aim to carry their momentum into the BKT EuroCup. On December 9, they face Riga Zelli in the Latvian capital, where they previously won 87-86. The Seawolves are seventh in Group A with two wins and six losses, while Riga is fourth with a 4-4 record. A win would be crucial for the Seawolves to advance beyond the regular season in the EuroCup. Riga has strengthened its backcourt with the addition of Jordan Tillmon, a talented US guard. In the first game, Tony Perkins scored 35 points for Riga, but the Seawolves' Head Coach Przemyslaw Frasunkiewicz believes that by pressuring Riga's guards and forwards, they can gain an advantage and secure a win in Riga.
+
+Sources:
+
+- [Rostock Seawolves: Mit Rückenwind nach Riga](https://www.seawolves.de/mit-rueckenwind-nach-riga)
+
+### Alba Berlin Secure Second Place with 98:84 Win over Igokea m:tel
+
+Alba Berlin secured at least second place in their Basketball Champions League group with a 98:84 win over Igokea m:tel. Jack Kayil led the team with 27 points, including a career-high six three-pointers, and six assists. The win was a turnaround for Alba, who struggled in the first half with defense and rebounding, trailing 42:34 at halftime. However, they dominated the fourth quarter, with Kayil leading the charge. The team now returns to Berlin, where they will face Prague on December 22 in their final group game, with a chance to win first place if Bilbao loses.
+
+Sources:
+
+- [Alba Berlin: Platz zwei sicher: ALBA gewinnt bei Igokea m:tel mit 98:84](https://www.albaberlin.de/news/details/platz-zwei-sicher-alba-gewinnt-bei-igokea-mtel-mit-9884)
+
+### Trier seeks to extend unbeaten run in Europe Cup
+
+Gladiators Trier will look to extend their unbeaten run in the FIBA Europe Cup when they visit KK Split, the Croatian cup winners, on the eighth matchday. Trier are currently top of their group in the Europe Cup, having won their previous games, and a victory in Split would secure their place in the next round. In the easyCredit BBL, Trier are second in the table with eight wins from their first ten games, trailing leaders Bayern. The team will be without Terrell Harris, who is out with a knee injury, but coach Jacques Schneider is confident that his team can overcome the absence of their American point guard. Split are fourth in the group, tied on points with Trepca and Patras, and will be motivated to cause an upset against the unbeaten Trier.
+
+Sources:
+
+- [SWR (ARD): Basketball Europe Cup: Gladiators Trier beim KK Split gefordert](https://www.swr.de/sport/mehr-sport/basketball-gladiators-trier-bei-kk-split-europe-cup-swr-live-100.html)
+
+### Niners Chemnitz bounce back with 82-78 EuroCup win in Klaipeda
+
+Niners Chemnitz secured a crucial 82-78 win over Neptunas Klaipeda in the EuroCup, boosting their playoff hopes. The team, led by coach Rodrigo Pastore, trailed early but rallied behind Urald King's strong performance. King contributed 17 points and 12 assists, helping the Niners overcome a slow start and numerous turnovers. The win moves Niners Chemnitz to 10-8 in Group C, fourth place, and provides a much-needed response to their recent BBL loss to Rostock.
+
+Sources:
+
+- [MDR (ARD): EuroCup: Niners Chemnitz nach Auswärtssieg in Klaipeda zurück in der Spur](https://www.mdr.de/sport/basketball/klaipeda-niners-100.html)
+
+## Around the League
+
+### Seawolves secure seventh win, but coach Hoferichter not fully satisfied
+
+The Rostock Seawolves secured their seventh win in the 1. Regionalliga Nord with an 84:45 victory over Ahrensburg. However, coach Andrea Hoferichter was not entirely pleased with the performance, stating that the team had to work hard for the win and that they lost focus in defense at times. The Seawolves trailed early in the game, but eventually took the lead and built a 51:28 halftime lead. Hoferichter praised the young players for their strong performance, but emphasized the need to combine their efforts with those of the team's leaders. The Seawolves will face a tougher challenge on Saturday, as they host top-ranked TuS Neukölln, who have five wins in seven games.
+
+Sources:
+
+- [Nordkurier: Siebter Sieg trotz Kritik: Seawolves müssen sich im Top-Duell steigern](https://www.nordkurier.de/sport/siebter-sieg-trotz-kritik-seawolves-muessen-sich-im-top-duell-steigern-5067693)
+
+### Alba Berlin secure second place in Champions League with win in Bosnia
+
+Alba Berlin secured second place in the Champions League group stage with a 98-84 win over Igokea Aleksandrovac in Laktasi, Bosnia-Herzegovina. The team's preparation for the game was initially disrupted by missing luggage, but they were able to train and warm up before the game. Despite missing Justin Bean due to a knee injury, Alba Berlin took an early lead and never looked back, with Jack Kayil scoring 27 points and Martin Hermannsson adding 19. The win gives Alba Berlin home advantage in the playoffs and keeps them in contention for first place.
+
+Sources:
+
+- [Nordkurier: Nach Gepäckproblemen: Alba gewinnt in Bosnien-Herzegowina](https://www.nordkurier.de/regional/brandenburg/nach-gepaeckproblemen-alba-gewinnt-in-bosnien-herzegowina-5071542)
