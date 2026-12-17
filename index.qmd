@@ -1,14 +1,53 @@
 ---
 title: "Aaron R. Martin"
+aliases:
+  - about.html
 ---
 
-Data science, basketball analytics, and a homelab that documents itself.
+![Portrait of Aaron Martin](images/aaron-martin-headshot.jpg){.home-portrait width="200" height="200"}
+[Data science, basketball analytics, and a homelab that documents itself.]{.home-lead}
 
-- [Publications and Data](publications/index.qmd): my research articles, replication code,
-  and downloadable Stata and CSV datasets.
-- [BBL Daily](bbl/index.qmd): an automated English-language digest of German
-  professional basketball, built on a self-hosted pipeline.
-- [Fugazi Live](fugazi/index.html): search published show metadata, explore setlists,
-  and find recordings in the Dischord Live Series archive.
-- [Ask Aaron](ask/index.qmd): an assistant for questions about my research, work history,
-  and projects, with citations to the source material.
+My name is Aaron Martin and I hold a Ph.D. in Political Science from the University of Munich (LMU), Geschwister-Scholl-Institut. Before moving to Germany, I studied political science at Loyola University and reached the level of "all but dissertation." I also studied International Relations at American University in Washington, DC, and Political Economy at Tulane's Murphy Institute in New Orleans, LA.
+
+I am currently working as a Data Science consultant in Munich, learning how to use as many new tools as possible. I love basketball and music.
+
+I built this website to track some of my projects.
+
+::: {.home-cards}
+
+::: {.home-card .home-card-homelab}
+### [Homelab](homelab/index.qmd)
+How a Raspberry Pi and a dusty mini-PC turned into a self-hosted cluster, and the Obsidian vault that documents it.
+:::
+
+::: {.home-card .home-card-publications}
+### [Publications and Data](publications/index.qmd)
+My research articles, replication code, and downloadable Stata and CSV datasets.
+:::
+
+::: {.home-card .home-card-bbl}
+### [BBL Daily](bbl/index.qmd)
+An automated English-language digest of German professional basketball. The pipeline scrapes 27 websites, clusters the output around game reviews, and posts translated summaries with links to the original content.
+:::
+
+::: {.home-card .home-card-fugazi}
+### [Fugazi Live](fugazi/index.html)
+Search published show metadata, explore setlists, and find recordings in the Dischord Live Series archive.
+:::
+
+::: {.home-card .home-card-ask}
+### [Ask Aaron](ask/index.qmd)
+An assistant for questions about my research, work history, and projects, with citations to the source material.
+:::
+
+:::
+
+Currently, I am compiling a comprehensive, historical dataset on German basketball since 2000. My goal is to use machine learning models to predict various outcomes. As this project proceeds, I will continue updating this space.
+
+## Find me
+
+- GitHub: [github.com/AaronMartin78](https://github.com/AaronMartin78)
+- LinkedIn: [linkedin.com/in/aaron-martin-phd](https://www.linkedin.com/in/aaron-martin-phd)
+- X: [@aaronmartinphd](https://x.com/aaronmartinphd)
+- Kaggle: [kaggle.com/aaronrmartin](https://www.kaggle.com/aaronrmartin)
+- Email: [aaronmartin78@gmail.com](mailto:aaronmartin78@gmail.com)
