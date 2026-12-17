@@ -196,6 +196,7 @@ body::after {
 .home-card {
   --card-accent: var(--site-accent-home);
   --card-icon: var(--icon-home);
+  position: relative;
   padding: 1rem 1.2rem .35rem;
   border: 1px solid color-mix(in srgb, var(--card-accent) 45%, transparent);
   border-left: 4px solid var(--card-accent);
@@ -232,7 +233,24 @@ body::after {
   text-decoration: none;
 }
 
-.home-card h3 a:hover {
+/* Quarto appends an anchor link (#heading-id) to each heading; it would sit on top of the card link. */
+.home-card h3 .anchorjs-link {
+  display: none;
+}
+
+/* Stretch the title link over the whole card so any click navigates. */
+.home-card h3 > a:not(.anchorjs-link)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.home-card:hover {
+  border-color: var(--card-accent);
+  background: color-mix(in srgb, var(--card-accent) 9%, var(--site-paper));
+}
+
+.home-card:hover h3 a {
   text-decoration: underline;
 }
 
