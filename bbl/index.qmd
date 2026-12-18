@@ -62,16 +62,20 @@ linked originals are authoritative. Follow me on X at [@aaronmartinphd](https://
   </section>
   <section aria-labelledby="bbl-lineups-title">
     <h3 id="bbl-lineups-title">Five-man units</h3>
-    <p class="dashboard-caption">Lineups reconstructed from the official play-by-play and checked against box score minutes, season to date through the selected week. Ratings are points per 100 estimated possessions while the five were on the floor together. <span id="bbl-lineups-note"></span></p>
+    <p class="dashboard-caption">Lineups reconstructed from the official play-by-play and checked against box score minutes, season to date through the selected week. Rotations in this league are deep, so units are ranked within each team; <span class="dashboard-lineup-small">greyed ratings</span> rest on fewer possessions than the chosen minimum and should be read as noise. League leaders lists only units past that minimum.</p>
     <div class="dashboard-lineup-controls">
       <label>Team <select id="bbl-lineups-team"><option value="">All teams</option></select></label>
-      <label>Minimum minutes <select id="bbl-lineups-minutes">
-        <option value="10">10</option><option value="20" selected>20</option><option value="40">40</option><option value="60">60</option>
+      <label>Show <select id="bbl-lineups-view">
+        <option value="team" selected>Each team's three most-used units</option><option value="league">League leaders</option>
       </select></label>
       <label>Sort by <select id="bbl-lineups-sort">
-        <option value="net">Net rating</option><option value="minutes">Minutes</option><option value="plusminus">Plus/minus</option><option value="offense">Offence</option><option value="defense">Defence</option>
+        <option value="minutes" selected>Minutes</option><option value="net">Net rating</option><option value="plusminus">Plus/minus</option><option value="offense">Offensive rating</option><option value="defense">Defensive rating</option>
       </select></label>
+      <label>Ratings need <select id="bbl-lineups-poss">
+        <option value="25">25</option><option value="40" selected>40</option><option value="60">60</option><option value="100">100</option>
+      </select> possessions</label>
     </div>
+    <p id="bbl-lineups-note" class="dashboard-caption"></p>
     <div id="bbl-lineups"></div>
   </section>
   <noscript><p>The dashboard requires JavaScript.</p></noscript>

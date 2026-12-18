@@ -324,83 +324,136 @@ function loadDashboard(data) {
 }
 
 // Five-man units: sum the weekly lineup rows through the selected week.
-function lineupSection(lineupData, teams, weekEnding) {
+// Units are ranked within each team (rotations are too fragmented for one
+// league-wide minute cutoff); ratings are shown as reliable only once a unit
+// has played the chosen number of possessions.
+function lineupSection(lineupData, teams, weekEnding, standingsFor) {
   const teamSelect = find("bbl-lineups-team");
-  const minutesSelect = find("bbl-lineups-minutes");
+  const viewSelect = find("bbl-lineups-view");
+  const possSelect = find("bbl-lineups-poss");
   const sortSelect = find("bbl-lineups-sort");
   const target = find("bbl-lineups");
-  const note = find("bbl-lineups-note");
+  const note = find("bbl-lineups-note") || target.insertAdjacentElement("beforebegin", html("p", "", "dashboard-caption"));
   if (!lineupData) {
     note.textContent = "Lineup data is currently unavailable.";
     return () => {};
   }
   const short = (id) => shortNames[id] || teams[id] || lineupData.teams[id] || id;
   const teamIds = Object.keys(lineupData.teams).sort((a, b) => short(a).localeCompare(short(b)));
-  teamIds.forEach((id) => teamSelect.add(new Option(short(id), id)));
+  for (const id of teamIds) teamSelect.add(new Option(short(id), id));
   if (lineupData.rejected.length) {
     note.textContent = lineupData.gameCount + " games used; " + lineupData.rejected.length
       + (lineupData.rejected.length === 1 ? " game is" : " games are") + " excluded because the play-by-play does not reconcile with the box score.";
   }
-  function render() {
-    const ending = weekEnding();
-    const totals = new Map();
+  const PER_TEAM = 3;        // units shown per team in the "by team" view
+  const TEAM_FLOOR = 600;    // seconds: smallest unit listed when one team is selected
+  const LEADERS = 20;
+
+  function totals(ending) {
+    const map = new Map();
     for (const week of lineupData.weeks) {
       if (week.ending > ending) continue;
       for (const row of week.lineups) {
-        if (teamSelect.value && row.team !== teamSelect.value) continue;
         const key = row.team + "|" + row.players.join(",");
-        const total = totals.get(key) || {team: row.team, players: row.players, seconds: 0, poss: 0, oppPoss: 0, pf: 0, pa: 0, games: 0};
+        const total = map.get(key) || {team: row.team, players: row.players, seconds: 0, poss: 0, oppPoss: 0, pf: 0, pa: 0, games: 0};
         total.seconds += row.seconds;
         total.poss += row.poss;
         total.oppPoss += row.oppPoss;
         total.pf += row.pf;
         total.pa += row.pa;
         total.games += row.games;
-        totals.set(key, total);
+        map.set(key, total);
       }
     }
-    const minimum = Number(minutesSelect.value) * 60;
-    const rows = [...totals.values()].filter((row) => row.seconds >= minimum).map((row) => {
+    return [...map.values()].map((row) => {
       const pace = Math.max(1, (row.poss + row.oppPoss) / 2);
-      return {...row, minutes: row.seconds / 60, plusminus: row.pf - row.pa,
+      return {...row, minutes: row.seconds / 60, pace, plusminus: row.pf - row.pa,
         offense: 100 * row.pf / pace, defense: 100 * row.pa / pace, net: 100 * (row.pf - row.pa) / pace};
     });
-    const key = sortSelect.value;
-    rows.sort((a, b) => key === "defense" ? a.defense - b.defense : b[key] - a[key]);
-    const shown = teamSelect.value ? rows : rows.slice(0, 20);
-    if (!shown.length) {
-      target.replaceChildren(html("p", "No lineup has reached the minimum minutes yet.", "dashboard-empty"));
-      return;
-    }
-    target.classList.add("dashboard-table-wrap");
+  }
+
+  const compare = (key) => (a, b) => key === "defense" ? a.defense - b.defense : b[key] - a[key];
+
+  function unitRow(body, row, index, gate) {
+    const tr = body.insertRow();
+    const reliable = row.pace >= gate;
+    if (!reliable) tr.classList.add("dashboard-lineup-small");
+    tr.append(html("td", index, "dashboard-number"), html("td", short(row.team)));
+    const names = html("td", undefined, "dashboard-lineup-names");
+    row.players.forEach((id, position) => {
+      names.append(html("span", lineupData.players[id] || id, "dashboard-lineup-name"));
+      if (position < row.players.length - 1) names.append(" · ");
+    });
+    const rating = (value, decimals, signed) => {
+      const cell = html("td", (signed && value > 0 ? "+" : "") + value.toFixed(decimals), "dashboard-number dashboard-rating");
+      if (!reliable) cell.title = "Fewer than " + gate + " possessions: small sample";
+      return cell;
+    };
+    tr.append(names,
+      html("td", row.minutes.toFixed(0), "dashboard-number"),
+      html("td", row.games, "dashboard-number"),
+      html("td", row.pace.toFixed(0), "dashboard-number"),
+      html("td", (row.plusminus > 0 ? "+" : "") + row.plusminus, "dashboard-number"),
+      rating(row.offense, 1, false), rating(row.defense, 1, false));
+    const net = rating(row.net, 1, true);
+    net.classList.add("dashboard-net");
+    tr.append(net);
+  }
+
+  function render() {
+    const ending = weekEnding();
+    const gate = Number(possSelect.value);
+    const sortKey = sortSelect.value;
+    const rows = totals(ending);
+    const team = teamSelect.value;
+    const byTeam = !team && viewSelect.value === "team";
+    viewSelect.disabled = Boolean(team);
     const grid = html("table", undefined, "dashboard-table dashboard-lineups");
     grid.setAttribute("aria-label", "Five-man lineups");
     const head = grid.createTHead().insertRow();
-    for (const label of ["#", "Team", "Lineup", "Min", "GP", "+/−", "Off", "Def", "Net"]) {
+    for (const label of ["#", "Team", "Lineup", "Min", "GP", "Poss", "+/−", "Off", "Def", "Net"]) {
       const cell = html("th", label, ["Team", "Lineup"].includes(label) ? "" : "dashboard-number");
       cell.scope = "col";
       head.append(cell);
     }
     const body = grid.createTBody();
-    shown.forEach((row, index) => {
-      const tr = body.insertRow();
-      tr.append(html("td", index + 1, "dashboard-number"), html("td", short(row.team)));
-      const names = html("td", undefined, "dashboard-lineup-names");
-      row.players.forEach((id, position) => {
-        names.append(html("span", lineupData.players[id] || id, "dashboard-lineup-name"));
-        if (position < row.players.length - 1) names.append(" · ");
-      });
-      tr.append(names,
-        html("td", row.minutes.toFixed(0), "dashboard-number"),
-        html("td", row.games, "dashboard-number"),
-        html("td", (row.plusminus > 0 ? "+" : "") + row.plusminus, "dashboard-number"),
-        html("td", row.offense.toFixed(1), "dashboard-number"),
-        html("td", row.defense.toFixed(1), "dashboard-number"),
-        html("td", (row.net > 0 ? "+" : "") + row.net.toFixed(1), "dashboard-number dashboard-net"));
-    });
+    let shown = 0;
+    if (byTeam) {
+      // Standings order of the selected week; teams without a standings row (none expected) go last.
+      const order = new Map(standingsFor().map((row) => [row.team, row]));
+      const ordered = teamIds.slice().sort((a, b) => (order.get(a)?.rank ?? 99) - (order.get(b)?.rank ?? 99));
+      for (const id of ordered) {
+        const units = rows.filter((row) => row.team === id).sort(compare("minutes")).slice(0, PER_TEAM);
+        if (!units.length) continue;
+        const standing = order.get(id);
+        const header = body.insertRow();
+        header.className = "dashboard-lineup-team";
+        const cell = html("th", undefined);
+        cell.colSpan = 10;
+        cell.scope = "colgroup";
+        cell.append(html("span", (standing ? standing.rank + ". " : "") + (lineupData.teams[id] || short(id))));
+        if (standing) cell.append(html("span", standing.wins + "–" + standing.losses, "dashboard-lineup-record"));
+        header.append(cell);
+        units.sort(compare(sortKey)).forEach((row, index) => unitRow(body, row, index + 1, gate));
+        shown += units.length;
+      }
+    } else {
+      const pool = team ? rows.filter((row) => row.team === team && row.seconds >= TEAM_FLOOR)
+                        : rows.filter((row) => row.pace >= gate);
+      pool.sort(compare(sortKey));
+      const list = team ? pool : pool.slice(0, LEADERS);
+      list.forEach((row, index) => unitRow(body, row, index + 1, gate));
+      shown = list.length;
+    }
+    if (!shown) {
+      target.replaceChildren(html("p", team ? "No lineup of this team has played 10 minutes together yet."
+        : "No lineup has reached " + gate + " possessions yet.", "dashboard-empty"));
+      return;
+    }
+    target.classList.add("dashboard-table-wrap");
     target.replaceChildren(grid);
   }
-  for (const control of [teamSelect, minutesSelect, sortSelect]) control.addEventListener("change", render);
+  for (const control of [teamSelect, viewSelect, possSelect, sortSelect]) control.addEventListener("change", render);
   return render;
 }
 
@@ -412,7 +465,8 @@ const fetchJson = (name) => fetch(new URL(name, import.meta.url)).then((response
 Promise.all([fetchJson("./dashboard-data.json"), fetchJson("./lineups-data.json").catch(() => null)])
   .then(([data, lineups]) => {
     loadDashboard(data);
-    const renderLineups = lineupSection(lineups, data.teams, () => data.weeks[Number(weekSelect.value)].ending);
+    const renderLineups = lineupSection(lineups, data.teams, () => data.weeks[Number(weekSelect.value)].ending,
+      () => data.weeks[Number(weekSelect.value)].standings);
     weekSelect.addEventListener("change", renderLineups);
     renderLineups();
   })
