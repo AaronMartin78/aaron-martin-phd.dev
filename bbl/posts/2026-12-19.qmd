@@ -1,0 +1,183 @@
+---
+title: "BBL Daily - 19 December 2026"
+date: 2026-12-19
+categories: [bbl]
+lang: en
+---
+
+## Games
+
+### Löwen Braunschweig Suffer 9th Straight BBL Defeat
+
+*Played Wednesday, 16 December 2026* *(updated with new sources)*
+
+Devin Askew's return to the court for Basketball Löwen Braunschweig was not enough to stop their 9th consecutive BBL loss, as they fell 88:103 to ALBA Berlin on December 16. The game was decided by a strong defensive performance from ALBA, who limited Löwen to 17% shooting in the first quarter. Löwen's coach Ramón Díaz attributed the loss to his team's inability to get into the game offensively, with multiple turnovers and missed shots. Askew, who had been out with a concussion, was back on the court but struggled to find his rhythm, and the team was ultimately unable to overcome the 19-point deficit they faced after the first quarter. The loss marks the 9th straight defeat for Löwen Braunschweig in the BBL.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>Basketball Löwen Braunschweig 88–103 ALBA BERLIN</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">Basketball Löwen Braunschweig</th><td>13</td><td>21</td><td>24</td><td>30</td><td>88</td></tr><tr><th scope="row">ALBA BERLIN</th><td>32</td><td>21</td><td>23</td><td>27</td><td>103</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">Basketball Löwen Braunschweig</th><td>25/60</td><td>5/21</td><td>33/43</td><td>40</td><td>25</td><td>9</td><td>4</td><td>20</td><td>26</td></tr><tr><th scope="row">ALBA BERLIN</th><td>31/71</td><td>10/33</td><td>31/35</td><td>39</td><td>19</td><td>12</td><td>2</td><td>16</td><td>26</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>Basketball Löwen Braunschweig</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Basketball Löwen Braunschweig player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Basketball Löwen Braunschweig player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Ferdinand Zylka</th><td>20:27</td><td>12</td><td>1/2</td><td>2/7</td><td>4/4</td><td>0</td><td>1</td><td>1</td><td>6</td><td>0</td><td>0</td><td>1</td><td>3</td><td>-8</td></tr><tr><th scope="row">Chip Flanigan</th><td>22:32</td><td>6</td><td>3/4</td><td>0/1</td><td>0/0</td><td>0</td><td>5</td><td>5</td><td>3</td><td>1</td><td>0</td><td>0</td><td>3</td><td>-1</td></tr><tr><th scope="row">Benjamin Schröder</th><td>26:08</td><td>17</td><td>5/10</td><td>0/2</td><td>7/9</td><td>2</td><td>3</td><td>5</td><td>3</td><td>2</td><td>1</td><td>2</td><td>1</td><td>-7</td></tr><tr><th scope="row">Leonhard Laar</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Lennart Römer</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Eddy Edigin Jr</th><td>19:24</td><td>9</td><td>2/4</td><td>0/0</td><td>5/6</td><td>0</td><td>5</td><td>5</td><td>1</td><td>0</td><td>1</td><td>3</td><td>2</td><td>-18</td></tr><tr><th scope="row">Gian Aydinoglu</th><td>23:11</td><td>3</td><td>1/4</td><td>0/0</td><td>1/3</td><td>0</td><td>2</td><td>2</td><td>5</td><td>3</td><td>0</td><td>4</td><td>4</td><td>-7</td></tr><tr><th scope="row">Felipe Haase Thiers</th><td>20:36</td><td>5</td><td>0/0</td><td>1/3</td><td>2/2</td><td>2</td><td>1</td><td>3</td><td>3</td><td>1</td><td>0</td><td>0</td><td>2</td><td>3</td></tr><tr><th scope="row">Zaba  Bangala</th><td>18:22</td><td>14</td><td>4/8</td><td>0/0</td><td>6/9</td><td>4</td><td>3</td><td>7</td><td>2</td><td>2</td><td>1</td><td>2</td><td>4</td><td>4</td></tr><tr><th scope="row">Devin Askew</th><td>20:05</td><td>2</td><td>0/2</td><td>0/3</td><td>2/2</td><td>1</td><td>2</td><td>3</td><td>0</td><td>0</td><td>0</td><td>6</td><td>5</td><td>-20</td></tr><tr><th scope="row">Tajh Green</th><td>17:36</td><td>14</td><td>4/5</td><td>0/1</td><td>6/8</td><td>5</td><td>2</td><td>7</td><td>0</td><td>0</td><td>1</td><td>2</td><td>2</td><td>-12</td></tr><tr><th scope="row">Sheldon Edwards</th><td>11:39</td><td>6</td><td>0/0</td><td>2/4</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-9</td></tr></tbody></table></div>
+<p><strong>ALBA BERLIN</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="ALBA BERLIN player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="ALBA BERLIN player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Malte Delow</th><td>17:06</td><td>4</td><td>1/2</td><td>0/2</td><td>2/2</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>8</td></tr><tr><th scope="row">Jonas Mattisseck</th><td>20:49</td><td>6</td><td>0/1</td><td>2/4</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>8</td></tr><tr><th scope="row">Justin Bean</th><td>13:50</td><td>10</td><td>1/2</td><td>2/6</td><td>2/2</td><td>1</td><td>3</td><td>4</td><td>0</td><td>0</td><td>2</td><td>0</td><td>1</td><td>4</td></tr><tr><th scope="row">Martin Hermannsson</th><td>16:57</td><td>10</td><td>2/4</td><td>1/2</td><td>3/3</td><td>1</td><td>3</td><td>4</td><td>4</td><td>2</td><td>0</td><td>3</td><td>3</td><td>14</td></tr><tr><th scope="row">Sam Griesel</th><td>14:03</td><td>5</td><td>2/2</td><td>0/1</td><td>1/2</td><td>2</td><td>3</td><td>5</td><td>4</td><td>1</td><td>0</td><td>0</td><td>3</td><td>12</td></tr><tr><th scope="row">Nevio Bennefeld</th><td>7:47</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>3</td><td>-16</td></tr><tr><th scope="row">Jordan Ford</th><td>22:40</td><td>18</td><td>3/5</td><td>1/5</td><td>9/9</td><td>1</td><td>0</td><td>1</td><td>3</td><td>2</td><td>0</td><td>2</td><td>3</td><td>-1</td></tr><tr><th scope="row">Joe Wieskamp</th><td>23:33</td><td>11</td><td>1/3</td><td>2/4</td><td>3/4</td><td>1</td><td>2</td><td>3</td><td>2</td><td>2</td><td>0</td><td>1</td><td>3</td><td>8</td></tr><tr><th scope="row">Julius Böhmer</th><td>16:16</td><td>4</td><td>2/3</td><td>0/4</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>2</td><td>0</td><td>2</td><td>3</td><td>-1</td></tr><tr><th scope="row">Brandon Angel</th><td>15:52</td><td>20</td><td>3/5</td><td>2/2</td><td>8/10</td><td>5</td><td>3</td><td>8</td><td>2</td><td>1</td><td>0</td><td>3</td><td>4</td><td>9</td></tr><tr><th scope="row">Fin Borczanowski</th><td>14:46</td><td>5</td><td>2/4</td><td>0/1</td><td>1/1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>8</td></tr><tr><th scope="row">Yankuba Sima Fatty</th><td>16:21</td><td>10</td><td>4/7</td><td>0/2</td><td>2/2</td><td>3</td><td>5</td><td>8</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>22</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [Alba Berlin: Start-Ziel-Sieg: ALBA holt deutlichen Auswärtssieg in Braunschweig](https://www.albaberlin.de/news/details/start-ziel-sieg-alba-holt-deutlichen-auswaertssieg-in-braunschweig)
+- [Basketball Loewen Braunschweig: Erneuter Fehlstart, weitere Niederlage](https://www.basketball-loewen.de/erneuter-fehlstart-weitere-niederlage)
+- [Basketball Loewen Braunschweig: Löwen empfangen Ulm im Kampf um wichtige Punkte](https://www.basketball-loewen.de/loewen-empfangen-ulm-im-kampf-um-wichtige-punkte)
+- [Basketball Loewen Braunschweig: Löwen empfangen den Deutschen Meister ALBA BERLIN](https://www.basketball-loewen.de/loewen-empfangen-den-deutschen-meister-alba-berlin)
+- [Rasta Vechta: BEIM DEUTSCHEN MEISTER: KANN RASTA ALBA FORDERN?](https://www.rasta-vechta.de/news/beim-deutschen-meister-kann-rasta-alba-fordern)
+- [easyCredit BBL (official): NachberichteAlbatrosse knacken die 100 Punkte - neunte Pleite in Folge für Braunschweig](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/alba-berlin-knackt-die-100-neunte-pleite-in-folge-fuer-braunschweig)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006909)
+
+### Ludwigsburg wins in Hamburg with 87-72 victory
+
+*Played Friday, 18 December 2026*
+
+The MHP RIESEN Ludwigsburg secured their fourth consecutive win with a 87-72 victory over Veolia Towers Hamburg. The Hamburg team struggled with turnovers and physical play, allowing Ludwigsburg to maintain a significant lead for most of the game. David Muenkat led Hamburg with 17 points, while David Joplin was the top scorer for Ludwigsburg with 26 points, including four three-pointers. Elijah Hughes added 15 points for Ludwigsburg, and Julis Baumer contributed four points and three assists in over 25 minutes of playing time. The loss marked Hamburg's third home defeat of the season.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>Veolia Towers Hamburg 72–87 MHP RIESEN Ludwigsburg</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">Veolia Towers Hamburg</th><td>20</td><td>16</td><td>17</td><td>19</td><td>72</td></tr><tr><th scope="row">MHP RIESEN Ludwigsburg</th><td>27</td><td>18</td><td>21</td><td>21</td><td>87</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">Veolia Towers Hamburg</th><td>22/58</td><td>7/30</td><td>21/27</td><td>36</td><td>11</td><td>7</td><td>2</td><td>21</td><td>18</td></tr><tr><th scope="row">MHP RIESEN Ludwigsburg</th><td>34/70</td><td>9/29</td><td>10/17</td><td>39</td><td>16</td><td>11</td><td>2</td><td>18</td><td>25</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>Veolia Towers Hamburg</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Veolia Towers Hamburg player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Veolia Towers Hamburg player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Osaro Rich Igbineweka</th><td>20:44</td><td>5</td><td>2/5</td><td>0/4</td><td>1/1</td><td>1</td><td>5</td><td>6</td><td>2</td><td>2</td><td>0</td><td>3</td><td>2</td><td>-4</td></tr><tr><th scope="row">Kenneth Ogbe</th><td>29:16</td><td>2</td><td>0/0</td><td>0/1</td><td>2/2</td><td>2</td><td>1</td><td>3</td><td>2</td><td>2</td><td>1</td><td>1</td><td>3</td><td>-12</td></tr><tr><th scope="row">Nelson Jamal Martin</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Noah Thomasson</th><td>5:14</td><td>2</td><td>1/1</td><td>0/1</td><td>0/2</td><td>0</td><td>2</td><td>2</td><td>1</td><td>0</td><td>0</td><td>2</td><td>1</td><td>-2</td></tr><tr><th scope="row">Sid-Marlon Theis</th><td>12:23</td><td>5</td><td>0/0</td><td>1/4</td><td>2/2</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>4</td></tr><tr><th scope="row">Emil Marshall</th><td>17:23</td><td>0</td><td>0/0</td><td>0/1</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>-9</td></tr><tr><th scope="row">Nicolas Pavrette</th><td>20:26</td><td>10</td><td>3/4</td><td>0/0</td><td>4/5</td><td>1</td><td>6</td><td>7</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>-20</td></tr><tr><th scope="row">Mathys Kangudia</th><td>25:45</td><td>13</td><td>3/8</td><td>1/6</td><td>4/4</td><td>1</td><td>1</td><td>2</td><td>5</td><td>0</td><td>0</td><td>5</td><td>1</td><td>-7</td></tr><tr><th scope="row">David Muenkat</th><td>23:55</td><td>17</td><td>4/7</td><td>2/3</td><td>3/4</td><td>3</td><td>6</td><td>9</td><td>0</td><td>1</td><td>0</td><td>3</td><td>2</td><td>-7</td></tr><tr><th scope="row">Juwan Gary</th><td>21:54</td><td>7</td><td>1/1</td><td>1/2</td><td>2/2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>0</td><td>3</td><td>0</td><td>-8</td></tr><tr><th scope="row">Jahvon Henry-Blair</th><td>23:00</td><td>11</td><td>1/2</td><td>2/8</td><td>3/5</td><td>1</td><td>1</td><td>2</td><td>1</td><td>0</td><td>0</td><td>4</td><td>1</td><td>-10</td></tr></tbody></table></div>
+<p><strong>MHP RIESEN Ludwigsburg</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="MHP RIESEN Ludwigsburg player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="MHP RIESEN Ludwigsburg player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Jonas Wohlfarth-Bottermann</th><td>7:40</td><td>3</td><td>1/4</td><td>0/0</td><td>1/2</td><td>1</td><td>2</td><td>3</td><td>0</td><td>0</td><td>0</td><td>1</td><td>2</td><td>2</td></tr><tr><th scope="row">Julis Baumer</th><td>25:11</td><td>4</td><td>2/2</td><td>0/2</td><td>0/1</td><td>0</td><td>2</td><td>2</td><td>3</td><td>1</td><td>1</td><td>1</td><td>4</td><td>5</td></tr><tr><th scope="row">Elijah Hughes</th><td>25:27</td><td>15</td><td>1/1</td><td>3/8</td><td>4/4</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>4</td><td>8</td></tr><tr><th scope="row">Maxwell Dongmo Temoka</th><td>3:31</td><td>2</td><td>1/1</td><td>0/0</td><td>0/0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>—</td></tr><tr><th scope="row">Lars Danziger</th><td>2:26</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Patrick Cartier</th><td>24:32</td><td>10</td><td>3/4</td><td>1/2</td><td>1/2</td><td>2</td><td>1</td><td>3</td><td>3</td><td>3</td><td>0</td><td>0</td><td>2</td><td>7</td></tr><tr><th scope="row">Oshane Drews</th><td>11:15</td><td>0</td><td>0/2</td><td>0/0</td><td>0/0</td><td>0</td><td>2</td><td>2</td><td>0</td><td>1</td><td>0</td><td>0</td><td>2</td><td>2</td></tr><tr><th scope="row">Ishmael Leggett</th><td>21:25</td><td>15</td><td>7/11</td><td>0/3</td><td>1/2</td><td>1</td><td>3</td><td>4</td><td>1</td><td>0</td><td>0</td><td>5</td><td>3</td><td>18</td></tr><tr><th scope="row">Justin Kier</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Darius Perry</th><td>34:32</td><td>9</td><td>3/5</td><td>1/5</td><td>0/2</td><td>1</td><td>4</td><td>5</td><td>5</td><td>3</td><td>0</td><td>5</td><td>2</td><td>12</td></tr><tr><th scope="row">David Joplin</th><td>29:07</td><td>26</td><td>6/8</td><td>4/9</td><td>2/2</td><td>2</td><td>1</td><td>3</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td><td>16</td></tr><tr><th scope="row">Thomas Rutherford</th><td>14:54</td><td>3</td><td>1/3</td><td>0/0</td><td>1/2</td><td>3</td><td>2</td><td>5</td><td>1</td><td>1</td><td>0</td><td>2</td><td>4</td><td>5</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [Veolia Towers Hamburg: Zu viele Fehler gegen Ludwigsburg](https://www.hamburgtowers.de/news/zu-viele-fehler-gegen-ludwigsburg)
+- [easyCredit BBL (official): NachberichteStart-Ziel-Sieg in Hamburg: Ludwigsburg behält die Top Vier im Visier](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/start-ziel-sieg-in-hamburg-ludwigsburg-behaelt-die-top-vier-im-visier)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006820)
+
+### Niners Chemnitz face EWE Baskets Oldenburg in crucial Bundesliga match
+
+*Played Saturday, 19 December 2026* *(updated with new sources)*
+
+Niners Chemnitz will be looking to bounce back from a tough loss to Dolomiti Energia Trento, where they were decimated to just four players and lost 123:129 after three overtime periods. The team is still reeling from the injuries suffered in that game, with top scorer Stef Smith requiring surgery for a torn tendon in his left ring finger and expected to miss two to three months. Ryan Mikesell also suffered a broken foot, while Nighael Ceaser was forced to leave the game with a suspected concussion. Despite these setbacks, Chemnitz will be looking to draw energy from their fans and get a much-needed win against EWE Baskets Oldenburg, who are also on four wins from their first 11 Bundesliga matches. The two teams are closely matched in the standings, with Chemnitz and Oldenburg sitting just behind the playoff spots and just ahead of the relegation zone.
+
+Sources:
+
+- [Niners Chemnitz: Nur drei Tage nach der epischen Basketballschlacht gegen Dolomiti Energia Trento, bei dem die letztlich bis auf (…)](https://www.chemnitz99.de/news/1457/alle-fuers-team)
+- [Niners Chemnitz: „Wir durften die Schönheit des Basketballs erleben und das glücklichere Team hat (…)](https://www.chemnitz99.de/news/1456/hoher-preis-fuer-historisches-match)
+
+## European Cups
+
+### Trier hosts Rostock in top matchup as both teams aim to extend winning streaks
+
+The top matchup of the 12th round of the easyCredit BBL sees VET-CONCEPT Gladiators Trier host ROSTOCK SEAWOLVES. Trier had won seven consecutive games before losing to Chemnitz on the 10th round, while Rostock is tied with Munich for the longest winning streak in the league with five games. Trier has won four of its five home games, while Rostock has been successful in the EuroCup, where it is ranked 7th with three wins in nine games. The game pits two strong teams against each other, with Trier's EJ Onu, the reigning Defensive Player of the Year, leading the team's defense, and Rostock's long guard unit, which averages 36 points and 21 rebounds per game, posing a significant challenge for Trier.
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteUnverhofftes Spitzenspiel an der Mosel: Rostock will in Trier seine Siegesserie ausbauen](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/unverhofftes-spitzenspiel-an-der-mosel-rostock-will-in-trier-seine-siegesserie-ausbauen)
+
+### Jena Seeks Upset Against Top-Finishing Bayern Munich in BBL
+
+Science City Jena, currently at the bottom of the easyCredit BBL standings, will face the top-ranked FC Bayern Basketball in a highly anticipated matchup. Jena is in dire need of a win to stay in contention for a playoff spot, while Bayern is preparing for a busy week with two EuroLeague games. The game will feature a showdown between two former NBA players, London Perrantes and Duane Washington Jr., who are Jena's and Munich's top scorers, respectively. Bayern has been performing well, with a 74-68 win over Würzburg and a 100-99 victory over Real Madrid in the EuroLeague. Jena, on the other hand, has been struggling, with seven consecutive losses, including a 74-76 defeat to Phoenix Hagen. The game will be a test of Jena's resilience and determination to turn their season around.
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteDavid gegen Goliath: Schafft Schlusslicht Jena die Sensation gegen Tabellenführer München?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/jen-fcb-vorbericht)
+
+### Ulm must win in Braunschweig to avoid Christmas crisis
+
+Ulm is facing a tough situation after losing their last two games in the league, including a 105-84 defeat at home to Bamberg. They also lost 72-89 in Bonn, where they trailed by 20 points at halftime. Braunschweig, who are currently last in the table with nine consecutive losses, are also struggling. They lost 100-87 to Frankfurt after being down by 21 points in the first quarter, and 103-88 to Berlin after a 13-32 start. Both teams are missing key players, with Ulm's Devin Askew returning from injury but struggling with two points and six turnovers against Berlin. Braunschweig's Devin Askew was also out for a month, and DeJour Reaves has left the team, leaving Gian Aydinoglu to take on extra responsibility. The game in Braunschweig is seen as a must-win for Ulm to avoid a Christmas crisis.
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteLive und free im SPORTBILD-Stream: Ulm muss in Braunschweig gewinnen](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/live-und-free-im-sportbild-stream-ulm-muss-in-braunschweig-gewinnen)
+
+### Alba Berlin Returns Home to Face Vechta in BBL Action
+
+Alba Berlin will host Rasta Vechta at the Max-Schmeling-Halle on December 20th for the 12th round of the easyCredit BBL. The Berliners are looking forward to playing in front of their fans for the first time in four weeks. This will be their first home game of the season at the Max-Schmeling-Halle, which they won the German championship at in the summer. Forward Justin Bean is excited to return to the Max-Schmeling-Halle, where he has fond memories of the playoff run against Bamberg and Bayern last season. The game will also feature a charity challenge, the ZWEITAUSENDEURO-TREFFER-CHALLENGE, where moderator Big Moe will attempt to raise an additional €20,000 for the Virchow-Klinikums children's cancer ward by making 10 free throws, with each shot worth an extra €2,000. The current total of €40,000 was raised through a joint effort between BasketballAid and KISSFM, with the Virchow-Aktion collecting donations for children with cancer and their families.
+
+Sources:
+
+- [Alba Berlin: Deutscher Meister kehrt am Sonntag gegen Vechta zurück in die Max-Schmeling-Halle](https://www.albaberlin.de/news/details/deutscher-meister-kehrt-am-sonntag-gegen-vechta-zurueck-in-die-max-schmeling-halle)
+
+## Around the League
+
+### Bamberg Baskets Game Against RASTA Vechta Rescheduled
+
+The home game of the Bamberg Baskets against RASTA Vechta, originally scheduled for the 24th matchday, has been rescheduled. The game, which was set to start at 18:30 on March 6, 2027, will now begin at 20:00. The change was made after consultation with DYN, according to the easyCredit Basketball Bundesliga.
+
+Sources:
+
+- [Bamberg Baskets: Neue Tip-Off-Zeit! | Bamberg Baskets](https://www.bamberg.basketball/news/neue-tip-off-zeit)
+
+### Telekom Baskets Bonn Attempting to Break Hugging World Record
+
+The Telekom Baskets Bonn are attempting to break the world record for most hugs in 24 hours. Bonni, the team's mascot, aims to surpass the current record of 5,615 hugs set by a mascot. The attempt will be monitored by the RID, the German record institute, and will take place on December 29 and 30. On the 29th, Bonni will start at the LANXESS arena where the Kölner Haie are playing the EHC Red Bull München, and will then go on a tour through the city of Cologne. On the 30th, Bonni will visit the Bonner Innenstadt and then attend the Telekom Baskets Bonn's game against Phoenix Hagen in the Telekom Dome. Fans of both teams are encouraged to participate in the record attempt by hugging Bonni. The event is part of a festive atmosphere around the New Year's Eve.
+
+Sources:
+
+- [Telekom Baskets Bonn: Bonni will den Weltrekord: 24 Stunden, so viele Umarmungen wie möglich](https://www.telekom-baskets-bonn.de/presse/newsarchiv/bonni-will-den-weltrekord-24-stunden-so-viele-umarmungen-wie-moeglich)
+
+### Bamberg Baskets' Freak City Charity Effort Brings Joy to Children
+
+The Bamberg Baskets, a German professional basketball team, recently completed a charity effort called 'Freak City schenkt Freude' (Freak City Brings Joy). The initiative, spearheaded by team manager Enzo Neck, aimed to collect gifts for children and teenagers in need. The team partnered with local businesses, including Radio Bamberg and the Fränkische Tag, to promote the effort. The response was overwhelming, with a mountain of gifts pouring in. The team's supporters, including the company ZOEWIE, helped pack the gifts, with multiple sessions required to get everything ready. Even a last-minute call from PLAYMOBIL contributed to the effort, necessitating an extra packing shift. The team is now looking forward to delivering the gifts to children in Bamberg and the surrounding region.
+
+Sources:
+
+- [Bamberg Baskets: FREAK CITY SCHENKT FREUDE! | Bamberg Baskets](https://www.bamberg.basketball/news/freak-city-schenkt-freude-2)
+
+### ALBA Berlin faces Vechta in potential playoff preview
+
+ALBA Berlin and Vechta are set to meet on the 12th matchday of the easyCredit BBL season, with both teams still far from their playoff aspirations. ALBA has improved their standing in the league, sitting 7th with a 7-5 record, while Vechta is 10th with 5-6 wins. The matchup is particularly intriguing due to the presence of Tommy Kuhse, Vechta's top scorer with 20.6 points per game, who has a remarkable record of leading his team to victories whenever he scores over 20 points in a game. However, Vechta has struggled in recent weeks, including a disappointing loss in the cup to Chemnitz. The game is seen as a potential playoff preview, with both teams still far from their playoff aspirations.
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteNeuauflage des letztjährigen Viertelfinal-Dramas: Legt Berlin Vechtas Topscorer Tommy Kuhse an die Leine?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/neuauflage-des-letztjaehrigen-viertelfinal-dramas-legt-berlin-vechtas-topscorer-tommy-kuhse-an-die-leine)
+
+### Bamberg Baskets End 2026 with Away Game in Langen
+
+The Medikamente per Klick Bamberg Baskets will conclude the year 2026 with an away game in Langen. On the 11th matchday of the Toyota 2. Damen Basketball Bundesliga, they will face the Rhein-Main Baskets, who are currently last in the table with a record of one win and nine losses. The Bamberg team, led by Head Coach Samuel Gloser, aims to secure a win to remain in the top three of the 2. Damen Basketball Bundesliga Süd. The game will take place on Saturday at 16:00 at the Sportpark Oberlinden in Langen. The Rhein-Main Baskets have a strong center player in Paula Süßmann, who averages 16.0 points and 8.3 rebounds per game, with a 15.9 efficiency rating, the highest in her team. She has scored double digits in eight of the first 10 games, including 25 points in two games.
+
+Sources:
+
+- [Bamberg Baskets: Medikamente per Klick Bamberg Baskets beschließen das Jahr 2026 mit dem Gastspiel in Langen | Bamberg Baskets](https://www.bamberg.basketball/news/medikamente-per-klick-bamberg-baskets-beschlieen-das-jahr-2026-mit-dem-gastspiel-in-langen)
+
+### Phoenix Hagen Partners with HSP STEUER Hösterey for BBL Season
+
+Phoenix Hagen has announced a partnership with HSP STEUER Hösterey, a law firm based in Hagen, for the upcoming 2026/2027 season in the easyCredit BBL. The partnership, which has been in place for many years, is characterized by a strong emphasis on teamwork and high performance. According to Martin Schmidt, the managing director of Phoenix Hagen, the partnership has been instrumental in the team's rise to the top German league. Michael Hösterey, the managing director of HSP STEUER Hösterey, expressed his enthusiasm for the partnership, highlighting the unique culture of Phoenix Hagen, where people from different backgrounds come together to achieve a common goal. The partnership will continue to support the team in the BBL, marking a new and exciting chapter in their journey.
+
+Sources:
+
+- [Phoenix Hagen: Leistungswille und partnerschaftliche Zusammenarbeit](https://www.phoenix-hagen.de/leistungswille-und-partnerschaftliche-zusammenarbeit)
+
+### Bamberg Baskets Welcome Hagen in Pre-Christmas Clash
+
+The Bamberg Baskets are back in action at home in the BROSE ARENA, five days before Christmas, after a long wait without a home game. They will face the newly-promoted Phoenix Hagen, who have been on a roll with two strong performances in their last games. Hagen's last outing was a narrow 112-121 loss to the German champions from Berlin, despite missing key players Cameron Krutwig and Tim Uhlemann due to injury. The Bamberg Baskets, led by head coach Jesús Ramírez, are looking to bounce back after a recent break, and will be led by Demarcus Demonia, who was named MVP in the previous cup game. The game tips off at 18:30 on Saturday, with tickets still available online or at the arena. The evening will feature a festive atmosphere, with the Bamberger Kneipenchor performing in the foyer and a special halftime show.
+
+Sources:
+
+- [Bamberg Baskets: BMA365 Bamberg Baskets begrüßen den Aufsteiger aus Hagen in Freak City | Bamberg Baskets](https://www.bamberg.basketball/news/bma365-bamberg-baskets-begren-den-aufsteiger-aus-hagen-in-freak-city)
+
+### Phoenix Hagen's Bjarne Kraushaar on facing Bamberg
+
+Phoenix Hagen's Bjarne Kraushaar has fond memories of playing against Bamberg, but the team is preparing for their upcoming match against the Franken. Coach Chris Harris' game plan remains a secret, but Kraushaar has praised the Baskets' ability to be dangerous this season. He also discussed how Phoenix deals with pressure on the court and how the team's players handle being under pressure. Additionally, Kraushaar shared his thoughts on the most exciting arenas to play in, including the one in Hagen, which is known for its loud atmosphere and occasional rain due to its brick construction. The team's plans for the upcoming holidays were also mentioned.
+
+Sources:
+
+- [Phoenix Hagen: Podcast: Von Freaks, Weihnachten und Backsteinen](https://www.phoenix-hagen.de/podcast-von-freaks-weihnachten-und-backsteinen)
+
+### Autostadt Wolfsburg Partners with Basketball Löwen Braunschweig
+
+The Autostadt in Wolfsburg has become a partner of the Basketball Löwen Braunschweig, with the Volkswagen Konzern's Erlebnispark engaging as a co-operation partner. The Autostadt aims to strengthen its position in the Region 38 and make its offers more well-known. In return, the Löwen will have the opportunity to present themselves in Wolfsburg. The partnership will see the Autostadt present at the Löwen's home games in the Volkswagen Halle, with LED displays and a ticket offer for guests and employees. The partnership is seen as a way to build a stronger connection between the region's sports clubs and the Autostadt, with a focus on youth development and education.
+
+Sources:
+
+- [Basketball Loewen Braunschweig: Ziemlich beste Nachbarn: Autostadt wird Partner der Basketball Löwen Braunschweig](https://www.basketball-loewen.de/ziemlich-beste-nachbarn-autostadt-wird-partner-der-basketball-loewen-braunschweig)
