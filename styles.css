@@ -5,13 +5,21 @@
   --site-accent-ask: #176c5c;
   --site-accent-publications: #423476;
   --site-accent-bbl: #325681;
-  --site-accent-about: #596613;
+  --site-accent-fugazi: #7b294f;
   --site-paper: #f4f1e9;
   --site-ink: #20211f;
   --site-rule: #d6d1c5;
   --site-accent: var(--site-accent-home);
   --site-accent-rgb: 36, 119, 133;
   --site-spine-width: clamp(.5rem, 1vw, .875rem);
+
+  /* Section icons: 24x24 stroke SVGs used as masks, coloured by the nav or card accent. */
+  --icon-home: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11.5 12 4l9 7.5'/%3E%3Cpath d='M5.5 10v9.5h13V10'/%3E%3Cpath d='M10 19.5v-5h4v5'/%3E%3C/svg%3E");
+  --icon-homelab: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='4' width='16' height='6.5' rx='1.5'/%3E%3Crect x='4' y='13.5' width='16' height='6.5' rx='1.5'/%3E%3Cpath d='M7.5 7.25h.01M7.5 16.75h.01' stroke-width='2.4'/%3E%3Cpath d='M12 7.25h4.5M12 16.75h4.5'/%3E%3C/svg%3E");
+  --icon-ask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.5 4.5h13a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H11l-4.5 3.5V16.5h-1a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z'/%3E%3Cpath d='M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01' stroke-width='2.4'/%3E%3C/svg%3E");
+  --icon-publications: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 7V5.5A2.5 2.5 0 0 1 7 3h11a2.5 2.5 0 0 1 2.5 2.5V17'/%3E%3Cpath d='M4.5 7H10v8'/%3E%3Cpath d='M10 15H6a2.25 2.25 0 0 0 0 4.5h12a2.5 2.5 0 0 0 2.5-2.5'/%3E%3Cpath d='M13 9.5h4.5M13 12.5h4.5'/%3E%3C/svg%3E");
+  --icon-bbl: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='8.5'/%3E%3Cpath d='M12 3.5v17M3.5 12h17'/%3E%3Cpath d='M6 6c2.5 2 3.5 4 3.5 6S8.5 16 6 18'/%3E%3Cpath d='M18 6c-2.5 2-3.5 4-3.5 6s1 4 3.5 6'/%3E%3C/svg%3E");
+  --icon-fugazi: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.75 2.5h2.5V8h-2.5z'/%3E%3Cpath d='M10.75 8c-2 0-3.3 1.3-3.3 3 0 1.1.7 1.6.7 2.6 0 1-1.4 1.6-1.4 3.6 0 2.4 2.5 4.3 5.25 4.3s5.25-1.9 5.25-4.3c0-2-1.4-2.6-1.4-3.6 0-1 .7-1.5.7-2.6 0-1.7-1.3-3-3.3-3z'/%3E%3Ccircle cx='12' cy='14.6' r='1.6'/%3E%3Cpath d='M10.5 18.6h3'/%3E%3C/svg%3E");
 }
 
 :root[data-site-section="publications"] {
@@ -32,11 +40,6 @@
 :root[data-site-section="homelab"] {
   --site-accent: var(--site-accent-homelab);
   --site-accent-rgb: 52, 104, 63;
-}
-
-:root[data-site-section="about"] {
-  --site-accent: var(--site-accent-about);
-  --site-accent-rgb: 89, 102, 19;
 }
 
 body {
@@ -91,30 +94,44 @@ body::after {
 
 #quarto-header .navbar-nav .nav-link {
   --nav-accent: var(--site-accent-home);
+  --nav-icon: var(--icon-home);
+}
+
+#quarto-header .navbar-nav .nav-link::before {
+  content: "";
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  margin-inline-end: .4em;
+  vertical-align: -.2em;
+  background: currentColor;
+  -webkit-mask: var(--nav-icon) center / contain no-repeat;
+  mask: var(--nav-icon) center / contain no-repeat;
 }
 
 #quarto-header .navbar-nav .nav-link:is([href$="homelab/index.html"], [href$="/homelab/"]) {
   --nav-accent: var(--site-accent-homelab);
+  --nav-icon: var(--icon-homelab);
 }
 
 #quarto-header .navbar-nav .nav-link:is([href$="ask/index.html"], [href$="/ask/"]) {
   --nav-accent: var(--site-accent-ask);
+  --nav-icon: var(--icon-ask);
 }
 
 #quarto-header .navbar-nav .nav-link:is([href$="publications/index.html"], [href$="/publications/"]) {
   --nav-accent: var(--site-accent-publications);
+  --nav-icon: var(--icon-publications);
 }
 
 #quarto-header .navbar-nav .nav-link:is([href$="bbl/index.html"], [href$="/bbl/"]) {
   --nav-accent: var(--site-accent-bbl);
+  --nav-icon: var(--icon-bbl);
 }
 
 #quarto-header .navbar-nav .nav-link:is([href$="fugazi/index.html"], [href$="/fugazi/"]) {
-  --nav-accent: #7b294f;
-}
-
-#quarto-header .navbar-nav .nav-link[href$="about.html"] {
-  --nav-accent: var(--site-accent-about);
+  --nav-accent: var(--site-accent-fugazi);
+  --nav-icon: var(--icon-fugazi);
 }
 
 #quarto-header .navbar-nav .nav-link:is(:hover, :focus-visible) {
@@ -146,7 +163,8 @@ body::after {
   background: var(--site-accent);
 }
 
-.about-portrait {
+/* Home page: portrait, lead line and one card per section. */
+.home-portrait {
   float: inline-end;
   max-width: 42%;
   height: auto;
@@ -157,7 +175,87 @@ body::after {
 }
 
 @media (max-width: 575px) {
-  .about-portrait { margin-inline-start: .85rem; }
+  .home-portrait { margin-inline-start: .85rem; }
+}
+
+.home-lead {
+  display: block;
+  margin-bottom: 1.25rem;
+  font-size: 1.2rem;
+  color: #45453d;
+}
+
+.home-cards {
+  clear: both;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.home-card {
+  --card-accent: var(--site-accent-home);
+  --card-icon: var(--icon-home);
+  position: relative;
+  padding: 1rem 1.2rem .35rem;
+  border: 1px solid color-mix(in srgb, var(--card-accent) 45%, transparent);
+  border-left: 4px solid var(--card-accent);
+  border-radius: .25rem;
+  background: color-mix(in srgb, var(--card-accent) 4%, var(--site-paper));
+}
+
+.home-card-homelab { --card-accent: var(--site-accent-homelab); --card-icon: var(--icon-homelab); }
+.home-card-publications { --card-accent: var(--site-accent-publications); --card-icon: var(--icon-publications); }
+.home-card-bbl { --card-accent: var(--site-accent-bbl); --card-icon: var(--icon-bbl); }
+.home-card-fugazi { --card-accent: var(--site-accent-fugazi); --card-icon: var(--icon-fugazi); }
+.home-card-ask { --card-accent: var(--site-accent-ask); --card-icon: var(--icon-ask); }
+
+.home-card h3 {
+  display: flex;
+  align-items: center;
+  gap: .55em;
+  margin: 0 0 .5rem;
+  font-size: 1.2rem;
+}
+
+.home-card h3::before {
+  content: "";
+  flex: none;
+  width: 1.35em;
+  height: 1.35em;
+  background: var(--card-accent);
+  -webkit-mask: var(--card-icon) center / contain no-repeat;
+  mask: var(--card-icon) center / contain no-repeat;
+}
+
+.home-card h3 a {
+  color: var(--card-accent);
+  text-decoration: none;
+}
+
+/* Quarto appends an anchor link (#heading-id) to each heading; it would sit on top of the card link. */
+.home-card h3 .anchorjs-link {
+  display: none;
+}
+
+/* Stretch the title link over the whole card so any click navigates. */
+.home-card h3 > a:not(.anchorjs-link)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.home-card:hover {
+  border-color: var(--card-accent);
+  background: color-mix(in srgb, var(--card-accent) 9%, var(--site-paper));
+}
+
+.home-card:hover h3 a {
+  text-decoration: underline;
+}
+
+.home-card p {
+  font-size: .95rem;
 }
 
 /* Match interactive controls to the current section. */
