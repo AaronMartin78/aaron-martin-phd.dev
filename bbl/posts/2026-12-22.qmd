@@ -1,0 +1,156 @@
+---
+title: "BBL Daily - 22 December 2026"
+date: 2026-12-22
+categories: [bbl]
+lang: en
+---
+
+## Games
+
+### Rostock Seawolves crush Gladiators Trier 94-73
+
+*Played Sunday, 20 December 2026* *(updated with new sources)*
+
+The Rostock Seawolves dominated the VET-CONCEPT Gladiators Trier in a 94-73 victory, their sixth win in a row. The Seawolves took a 17-27 lead in the first quarter and never looked back, outscoring Trier 60-30 in the first half. Trier's Jordan Roland scored 8 points in the first minutes, but the team struggled to maintain their rhythm, and Rostock's defense held them to just 11% from three-point range. The Seawolves' Artur Konontsuk led the team with 15 points and 5 rebounds, while Todd Withers added 18 points, including 6 three-pointers. The win moves Rostock to second place in the standings, behind only the FC Bayern München.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>VET-CONCEPT Gladiators Trier 73–94 ROSTOCK SEAWOLVES</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">VET-CONCEPT Gladiators Trier</th><td>17</td><td>13</td><td>19</td><td>24</td><td>73</td></tr><tr><th scope="row">ROSTOCK SEAWOLVES</th><td>27</td><td>33</td><td>24</td><td>10</td><td>94</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">VET-CONCEPT Gladiators Trier</th><td>26/77</td><td>7/38</td><td>14/25</td><td>51</td><td>16</td><td>7</td><td>4</td><td>8</td><td>27</td></tr><tr><th scope="row">ROSTOCK SEAWOLVES</th><td>31/74</td><td>14/38</td><td>18/30</td><td>55</td><td>21</td><td>1</td><td>1</td><td>8</td><td>22</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>VET-CONCEPT Gladiators Trier</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="VET-CONCEPT Gladiators Trier player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="VET-CONCEPT Gladiators Trier player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Marco Hollersbacher</th><td>20:07</td><td>4</td><td>2/2</td><td>0/2</td><td>0/0</td><td>0</td><td>5</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>-29</td></tr><tr><th scope="row">Marten Linßen</th><td>16:23</td><td>12</td><td>4/5</td><td>0/1</td><td>4/8</td><td>3</td><td>1</td><td>4</td><td>2</td><td>1</td><td>2</td><td>2</td><td>3</td><td>-22</td></tr><tr><th scope="row">Behnam Yakhchali Dehkordi</th><td>10:42</td><td>2</td><td>1/1</td><td>0/3</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-18</td></tr><tr><th scope="row">Evans Rapieque</th><td>3:58</td><td>0</td><td>0/0</td><td>0/1</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5</td></tr><tr><th scope="row">Maik Zirbes</th><td>6:48</td><td>4</td><td>2/2</td><td>0/0</td><td>0/0</td><td>1</td><td>2</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>14</td></tr><tr><th scope="row">Jordan Roland</th><td>20:57</td><td>16</td><td>4/6</td><td>1/6</td><td>5/7</td><td>0</td><td>2</td><td>2</td><td>4</td><td>0</td><td>0</td><td>2</td><td>5</td><td>2</td></tr><tr><th scope="row">Eli Brooks</th><td>29:25</td><td>13</td><td>1/6</td><td>3/10</td><td>2/4</td><td>1</td><td>3</td><td>4</td><td>5</td><td>2</td><td>0</td><td>1</td><td>2</td><td>-11</td></tr><tr><th scope="row">Austin Crowley</th><td>17:13</td><td>12</td><td>3/7</td><td>2/4</td><td>0/0</td><td>1</td><td>2</td><td>3</td><td>1</td><td>2</td><td>0</td><td>0</td><td>2</td><td>-8</td></tr><tr><th scope="row">Justin Simon</th><td>25:37</td><td>5</td><td>1/4</td><td>1/4</td><td>0/0</td><td>1</td><td>7</td><td>8</td><td>1</td><td>2</td><td>0</td><td>0</td><td>2</td><td>-12</td></tr><tr><th scope="row">Moritz Krimmer</th><td>18:02</td><td>0</td><td>0/2</td><td>0/4</td><td>0/0</td><td>0</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>6</td></tr><tr><th scope="row">Ejiofor Onu</th><td>17:34</td><td>2</td><td>0/1</td><td>0/3</td><td>2/4</td><td>1</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>0</td><td>0</td><td>-16</td></tr><tr><th scope="row">Terrell Harris</th><td>13:14</td><td>3</td><td>1/3</td><td>0/0</td><td>1/2</td><td>1</td><td>2</td><td>3</td><td>1</td><td>0</td><td>0</td><td>3</td><td>1</td><td>-16</td></tr></tbody></table></div>
+<p><strong>ROSTOCK SEAWOLVES</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="ROSTOCK SEAWOLVES player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="ROSTOCK SEAWOLVES player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Robin Amaize</th><td>19:37</td><td>5</td><td>1/2</td><td>1/4</td><td>0/0</td><td>0</td><td>4</td><td>4</td><td>0</td><td>0</td><td>1</td><td>0</td><td>3</td><td>17</td></tr><tr><th scope="row">Dominic Lockhart</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Elias Baggette</th><td>12:38</td><td>3</td><td>0/4</td><td>1/3</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>9</td></tr><tr><th scope="row">DeAndre Lansdowne</th><td>17:22</td><td>6</td><td>2/3</td><td>0/1</td><td>2/3</td><td>0</td><td>2</td><td>2</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>24</td></tr><tr><th scope="row">Owen Klassen</th><td>18:28</td><td>4</td><td>2/5</td><td>0/0</td><td>0/2</td><td>5</td><td>10</td><td>15</td><td>4</td><td>0</td><td>0</td><td>2</td><td>3</td><td>30</td></tr><tr><th scope="row">TJ Crockett Jr.</th><td>26:11</td><td>17</td><td>3/3</td><td>3/8</td><td>2/3</td><td>1</td><td>7</td><td>8</td><td>5</td><td>0</td><td>0</td><td>1</td><td>3</td><td>27</td></tr><tr><th scope="row">Bent Leuchten</th><td>10:22</td><td>7</td><td>2/3</td><td>0/0</td><td>3/4</td><td>1</td><td>1</td><td>2</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><th scope="row">Zach Copeland</th><td>25:48</td><td>12</td><td>1/5</td><td>1/8</td><td>7/10</td><td>0</td><td>3</td><td>3</td><td>5</td><td>0</td><td>0</td><td>3</td><td>3</td><td>8</td></tr><tr><th scope="row">Johnathan Stove</th><td>16:09</td><td>7</td><td>3/5</td><td>0/2</td><td>1/2</td><td>0</td><td>4</td><td>4</td><td>1</td><td>0</td><td>0</td><td>0</td><td>4</td><td>-12</td></tr><tr><th scope="row">Philipp Hartwich</th><td>11:10</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>-10</td></tr><tr><th scope="row">Artur Konontsuk</th><td>24:03</td><td>15</td><td>3/6</td><td>2/3</td><td>3/6</td><td>0</td><td>5</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-6</td></tr><tr><th scope="row">Todd Withers</th><td>18:12</td><td>18</td><td>0/0</td><td>6/9</td><td>0/0</td><td>0</td><td>4</td><td>4</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>17</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [NDR (ARD): Rostock Seawolves gewinnen Spitzenspiel in Basketball-Bundesliga](https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock-seawolves-gewinnen-spitzenspiel-in-basketball-bundesliga,mvregiorostock-5784.html)
+- [Nordkurier: Seawolves überrollen Trier: 60:30 zur Pause, sechster Sieg in Serie](https://www.nordkurier.de/sport/seawolves-ueberrollen-trier-60-30-zur-pause-sechster-sieg-in-serie-5100737)
+- [SWR (ARD): Gladiators Trier kassieren zweite Heimniederlage gegen Rostock](https://www.swr.de/sport/mehr-sport/basketball-bundesliga-gladiators-trier-rostock-seawolves-100.html)
+- [easyCredit BBL (official): NachberichteRostock setzt defensives Ausrufezeichen im Spitzenspiel gegen Trier](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/rostock-setzt-defensives-ausrufezeichen-im-spitzenspiel-gegen-trier)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006828)
+
+### Ulm beats Braunschweig 80:64 in BBL action
+
+*Played Sunday, 20 December 2026* *(updated with new sources)*
+
+ratiopharm ulm won their fifth game of the season with an 80:64 victory over Basketball Löwen Braunschweig. The loss was Braunschweig's tenth in a row, keeping them at the bottom of the table. Ibi Watson led the way for Ulm with 16 points, while Armel Traore added 13 points and 8 rebounds. For Braunschweig, Zaba Bangala had a double-double with 11 points and 13 rebounds. The game was a defensive battle, with both teams struggling to find their offense in the first half. However, Ulm's offense picked up in the second half, allowing them to pull away for the win. The loss for Braunschweig is a setback for the team, who had been hoping to bounce back from recent defeats.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>Basketball Löwen Braunschweig 64–80 ratiopharm ulm</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">Basketball Löwen Braunschweig</th><td>16</td><td>16</td><td>16</td><td>16</td><td>64</td></tr><tr><th scope="row">ratiopharm ulm</th><td>14</td><td>21</td><td>17</td><td>28</td><td>80</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">Basketball Löwen Braunschweig</th><td>23/63</td><td>3/24</td><td>15/20</td><td>32</td><td>14</td><td>6</td><td>2</td><td>17</td><td>20</td></tr><tr><th scope="row">ratiopharm ulm</th><td>28/59</td><td>7/22</td><td>17/19</td><td>38</td><td>17</td><td>8</td><td>5</td><td>18</td><td>19</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>Basketball Löwen Braunschweig</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Basketball Löwen Braunschweig player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Basketball Löwen Braunschweig player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Ferdinand Zylka</th><td>23:27</td><td>7</td><td>1/1</td><td>1/10</td><td>2/2</td><td>0</td><td>3</td><td>3</td><td>5</td><td>1</td><td>0</td><td>3</td><td>2</td><td>-14</td></tr><tr><th scope="row">Chip Flanigan</th><td>16:31</td><td>1</td><td>0/1</td><td>0/1</td><td>1/2</td><td>1</td><td>0</td><td>1</td><td>2</td><td>2</td><td>0</td><td>0</td><td>1</td><td>-9</td></tr><tr><th scope="row">Benjamin Schröder</th><td>29:00</td><td>7</td><td>3/8</td><td>0/0</td><td>1/2</td><td>0</td><td>0</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-18</td></tr><tr><th scope="row">Leonhard Laar</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Lennart Römer</th><td>1:19</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><th scope="row">Eddy Edigin Jr</th><td>12:45</td><td>10</td><td>2/4</td><td>1/1</td><td>3/3</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>2</td><td>3</td><td>3</td></tr><tr><th scope="row">Gian Aydinoglu</th><td>26:18</td><td>4</td><td>0/3</td><td>0/1</td><td>4/4</td><td>2</td><td>0</td><td>2</td><td>2</td><td>1</td><td>0</td><td>2</td><td>1</td><td>-6</td></tr><tr><th scope="row">Felipe Haase Thiers</th><td>21:59</td><td>5</td><td>2/4</td><td>0/2</td><td>1/2</td><td>1</td><td>5</td><td>6</td><td>0</td><td>0</td><td>0</td><td>2</td><td>3</td><td>-16</td></tr><tr><th scope="row">Zaba  Bangala</th><td>20:33</td><td>11</td><td>4/7</td><td>0/0</td><td>3/5</td><td>5</td><td>8</td><td>13</td><td>0</td><td>0</td><td>1</td><td>4</td><td>3</td><td>-3</td></tr><tr><th scope="row">Devin Askew</th><td>22:39</td><td>8</td><td>4/6</td><td>0/5</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>-11</td></tr><tr><th scope="row">Tajh Green</th><td>14:51</td><td>8</td><td>4/4</td><td>0/0</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>-12</td></tr><tr><th scope="row">Sheldon Edwards</th><td>10:38</td><td>3</td><td>0/1</td><td>1/4</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>2</td><td>2</td></tr></tbody></table></div>
+<p><strong>ratiopharm ulm</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="ratiopharm ulm player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="ratiopharm ulm player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Meissa Faye</th><td>21:27</td><td>10</td><td>2/5</td><td>2/3</td><td>0/0</td><td>4</td><td>5</td><td>9</td><td>1</td><td>1</td><td>0</td><td>2</td><td>4</td><td>3</td></tr><tr><th scope="row">Teo Milicic</th><td>22:16</td><td>5</td><td>1/4</td><td>1/3</td><td>0/0</td><td>2</td><td>1</td><td>3</td><td>4</td><td>2</td><td>2</td><td>4</td><td>2</td><td>23</td></tr><tr><th scope="row">Ibi Watson</th><td>27:18</td><td>16</td><td>4/4</td><td>1/3</td><td>5/5</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0</td><td>0</td><td>1</td><td>1</td><td>24</td></tr><tr><th scope="row">Devin Schmidt</th><td>5:12</td><td>3</td><td>0/0</td><td>1/1</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>-2</td></tr><tr><th scope="row">Jaylen Sims</th><td>25:50</td><td>11</td><td>4/5</td><td>0/3</td><td>3/4</td><td>0</td><td>3</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td><td>3</td><td>19</td></tr><tr><th scope="row">Adam Atamna</th><td>11:21</td><td>2</td><td>0/0</td><td>0/2</td><td>2/2</td><td>0</td><td>4</td><td>4</td><td>1</td><td>1</td><td>1</td><td>2</td><td>1</td><td>-9</td></tr><tr><th scope="row">Armel Traore</th><td>26:16</td><td>13</td><td>3/5</td><td>1/4</td><td>4/5</td><td>1</td><td>7</td><td>8</td><td>0</td><td>1</td><td>2</td><td>2</td><td>2</td><td>24</td></tr><tr><th scope="row">Dwayne Koroma</th><td>3:52</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>-6</td></tr><tr><th scope="row">Michael Rataj</th><td>26:21</td><td>13</td><td>5/8</td><td>0/2</td><td>3/3</td><td>0</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>10</td></tr><tr><th scope="row">Lenny Liedtke</th><td>6:48</td><td>3</td><td>0/1</td><td>1/1</td><td>0/0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr><tr><th scope="row">Marvin Heckel</th><td>13:27</td><td>2</td><td>1/3</td><td>0/0</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>2</td><td>2</td><td>0</td><td>0</td><td>1</td><td>-5</td></tr><tr><th scope="row">Filip Stanic</th><td>9:52</td><td>2</td><td>1/2</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>2</td><td>4</td><td>-2</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [Basketball Loewen Braunschweig: Dyn-Zusammenfassung: Basketball Löwen vs. ratiopharm ulm](https://www.basketball-loewen.de/dyn-zusammenfassung-basketball-loewen-vs-ratiopharm-ulm-3)
+- [Basketball Loewen Braunschweig: Offensivschwache Löwen unterliegen Ulm](https://www.basketball-loewen.de/offensivschwache-loewen-unterliegen-ulm)
+- [easyCredit BBL (official): Nachberichte80:64: Ulm kehrt in die Erfolgsspur zurück und stürzt Braunschweig weiter in die Krise](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/8064-ulm-kehrt-in-die-erfolgsspur-zurueck-und-stuerzt-braunschweig-weiter-in-die-krise)
+- [easyCredit BBL (official): Weekly NewsRostock out-class Trier / Berlin win twice / Bonn beat Frankfurt, present expansion plans](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/rostock-out-class-trier-berlin-win-twice-bonn-beat-frankfurt-present-expansion-plans)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006827)
+
+## European Cups
+
+### Rostock Seawolves face tough test in Greece against Aris Thessaloniki
+
+The Rostock Seawolves are on a roll, having won six games in a row in the easyCredit BBL, and two consecutive games in the BKT EuroCup. They are currently sixth in Group A with a 4-6 record, tied with four other teams. The team is set to face off against Aris Thessaloniki in Greece, a team that has been playing a successful EuroCup season and has already beaten the three top teams in their league. Aris has had a recent setback, losing to Burgos, but their coach, Spanoulis, is expected to get his team back on track. The Seawolves will have the support of around 200 fans who have traveled to Greece, but the game is expected to be a tough one. The game will be broadcast live on MagentaSport starting at 18:50 on Tuesday, December 22.
+
+Sources:
+
+- [Rostock Seawolves: SEAWOLVES auswärts bei Aris Thessaloniki gefordert](https://www.seawolves.de/seawolves-auswaerts-bei-aris-thessaloniki-gefordert)
+
+### Science City Jena suffer eighth consecutive loss to Bayern Munich
+
+Science City Jena's chances of causing an upset against top-ranked Bayern Munich were slim from the start. The team, led by coach Steven Esterkamp, suffered their eighth consecutive loss with a 65-97 defeat in the out-of-town match. The visitors dominated the first half, outscoring Jena 26-42. In the second half, both teams showed improved three-point shooting, but Jena struggled to convert free throws, managing only a few throughout the game. The loss leaves Jena struggling to avoid relegation, with upcoming matches against Oldenburg, Braunschweig, Hagen, and MBC.
+
+Sources:
+
+- [MDR (ARD): Basketball | Bundesliga: Science City chancenlos gegen Bayern - Halle verpasst Überraschung](https://www.mdr.de/sport/basketball/science-city-jena-halfit-lions-mbc-,bericht-scj-mbc-100.html)
+
+### Bamberg, Rostock, and Bayern face tough EuroLeague and EuroCup matches
+
+The easyCredit BBL teams face challenging matches in the EuroLeague and EuroCup this week. Bamberg plays Peristeri Athen in the BCL on Tuesday, while Rostock faces Aris Saloniki in the EC. Chemnitz plays Slask Wroclaw in the EC, and the Bayern face Olympiakos Piräus in the EuroLeague. Würzburg, who are in the FIBA Europe Cup, need a win in Tartu to stay in contention for a playoff spot, but can still become group leaders if Iraklis Saloniki loses in Larnaka. ALBA Berlin also needs a win to stay in contention for the Champions League group lead.
+
+Sources:
+
+- [easyCredit BBL (official): EuropapokalGriechischer Dienstag für Bamberg, Rostock und die Bayern / Chemnitz in Polen / Schützenhilfe für Berlin und Würzburg?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/griechischer-dienstag-fuer-bamberg-rostock-und-die-bayern-chemnitz-in-polen-schuetzenhilfe-fuer-berlin-und-wuerzburg)
+
+### Bamberg Baskets Seek Home Win in Champions League Finale
+
+The Bamberg Baskets will conclude their Champions League campaign with a home game against Greek side Peristeri on Tuesday. The team, led by head coach Jesús Ramirez, will look to build on their recent form, which has seen them improve significantly. The two teams met earlier in the season, with Bamberg winning 93-87. Peristeri are currently leading their group in the Champions League. The game will be played at the BROSE ARENA, with tickets still available. The Baskets will also pay tribute to Wolfgang Reichmann, the team's captain from their 1970 promotion season, who passed away last week. A minute's silence will be observed before the game, which will be followed by applause from the fans. The game will be broadcast live on MagentaSport, with Martin Kern providing commentary.
+
+Sources:
+
+- [Bamberg Baskets: BMA365 Bamberg Baskets wollen sich mit einem Heimsieg aus der Champions League verabschieden | Bamberg Baskets](https://www.bamberg.basketball/news/bma365-bamberg-baskets-wollen-sich-mit-einem-heimsieg-aus-der-champions-league-verabschieden)
+
+### Niners Chemnitz face Slask Breslau in EuroCup match
+
+The Niners Chemnitz team will face Slask Breslau in Poland on Tuesday, two days before Christmas. The match is crucial for the Niners, who are currently tied with JL Bourg-en-Bresse and Basket Trento on 10 points, but are holding onto the playoff spot due to a better three-point shooting difference. However, the team will be playing without Stefan Smith and Ryan Mikesell, who are both out for several months with injuries. Smith has a torn ligament in his left ring finger, while Mikesell has a broken foot. The Niners had a convincing 95-67 win over Slask in their previous meeting, but their coach Rodrigo Pastore is aware that this will be a tough challenge. The team needs to win to maintain their position in the standings.
+
+Sources:
+
+- [MDR (ARD): EuroCup: Niners Chemnitz können sich zu Weihnachten selbst beschenken](https://www.mdr.de/sport/basketball/slask-breslau-niners-chemnitz,vorschau-eurocup-106.html)
+
+## Around the League
+
+### Bamberg Baskets Secure Playoff Spot with Win Over Rhein-Main Baskets
+
+The Medikamente per Klick Bamberg Baskets finished the year 2026 with an away win, defeating the Rhein-Main Baskets 79:70 (37:34) on the 12th matchday of the Toyota 2. Damen Basketball Bundesliga. The win secured their playoff spot and further solidified their position in the standings. Despite facing traffic issues on the way to the game and a slow start, the Bamberg Baskets dominated the second half, outscoring the Rhein-Main Baskets in three consecutive quarters. Tierra Trotter led the Rhein-Main Baskets with 29 points, while Emilie Dohrmann scored 22 points for the Bamberg Baskets. Elise Tweedie and Jackie Grisdale each recorded a double-double, with 18 points and 14 rebounds, and 17 points and 11 rebounds, respectively. Anna Löffler also contributed 9 points and 9 rebounds.
+
+Sources:
+
+- [Bamberg Baskets: Medikamente per Klick Bamberg Baskets trotzen allen Widrigkeiten und siegen auch in Langen | Bamberg Baskets](https://www.bamberg.basketball/news/medikamente-per-klick-bamberg-baskets-trotzen-allen-widrigkeiten-und-siegen-auch-in-langen)
+
+### Alba Berlin's Youth Teams Enjoy Successful Weekend
+
+Alba Berlin's youth teams enjoyed a successful weekend in various German youth basketball leagues. The Alba Berlin women's team won their sixth consecutive game in the WNBL, defeating BASS Berlin 59-38. The Alba Berlin men's team in the NBBL also won, beating Rostock Seawolves 95-75. In the JBBL, Alba Berlin defeated Friedenauer TSC 103-75. The Alba Berlin under-16 team won 124-29 against BG Zehlendorf. Alba Berlin's wheelchair basketball team won both games in the RBBL 2. Division B, moving to first place. In other news, Alba Berlin's partner team Lok Bernau lost to En Baskets Schwelm 77-92, and TuS Lichterfelde lost to Talents BonnRhöndorf 54-80 in the 2. DBBL Nord.
+
+Sources:
+
+- [Alba Berlin: Roundup: ALBA Jugendleistungsteams im Jahresendspurt!](https://www.albaberlin.de/news/details/roundup-alba-jugendleistungsteams-im-jahresendspurt)
+
+### Halfit Lions Move Up to Second in Attendance Table
+
+The Halfit Lions have moved up to second place in the attendance table of the Toyota DBBL after their home game against Keltern, the league leaders, at the SWH.arena on Sunday. The game was sold out with 1200 spectators, improving the team's position in the attendance table. With a total of 5095 spectators attending their six home games, the Halfit Lions have an average attendance of 849, a 26% increase from last season's average of 674. Only ALBA BERLIN has higher attendance figures for home games, with 1467 spectators. Freiburg has dropped to third place with 759 spectators, while Marburg is fourth with 635 spectators.
+
+Sources:
+
+- [Syntainics MBC: Nun Zweiter in der Zuschauertabelle](https://syntainics-mbc.de/nun-zweiter-in-der-zuschauertabelle)
+
+### Veolia Towers Hamburg Extends Partnership with willy.tel
+
+Veolia Towers Hamburg has extended its partnership with willy.tel, a Hamburg-based telecommunications company, until at least 2028. The partnership, which began in 2017, has developed into a close and reliable collaboration. willy.tel has been a key part of the Veolia Towers network for nine years and has been providing free Wi-Fi to fans in the Inselpark Arena. The company has also been supporting the Hamburg Towers Grundschulliga, a basketball project for children and young people in Hamburg. The project, which started in 2017, is now one of the largest school-based basketball projects in Germany, teaching values such as teamwork, fairness, and respect to students in the third and fourth grades. The partnership is a sign of continuity and shared values between Veolia Towers Hamburg and willy.tel, who are committed to promoting movement and social interaction in the city.
+
+Sources:
+
+- [Veolia Towers Hamburg: Eine stabile Verbindung für Hamburg: willy.tel verlängert und wird Premiumpartner der Veolia Towers](https://www.hamburgtowers.de/news/eine-stabile-verbindung-fuer-hamburg-willy-tel-verlaengert-und-wird-premiumpartner-der-veolia-towers)
+
+### Hamburg Towers dominate NBBL and JBBL opponents in season finale
+
+The Hamburg Towers youth teams secured convincing wins in both the NBBL and JBBL competitions. In the NBBL, the Hamburg Towers e.V. team defeated SG Junior Löwen Braunschweig 100:84, with a strong team performance and 26 assists from Marian Schick. Fiete Meinberg led the team with 20 points and 15 rebounds. Meanwhile, the SC Rist Wedel team, in cooperation with the Hamburg Towers, won 105:80 against SG Braunschweig in the NBBL, with coach Stanley Witt praising the result as 'also in the height justified'. In the JBBL, the Hamburg Towers initially won a derby match but then suffered a narrow defeat.
+
+Sources:
+
+- [Veolia Towers Hamburg: Nachwuchs-Roundup: Deutliche Siege und umkämpfte Duelle zum Jahresabschluss](https://www.hamburgtowers.de/news/nachwuchs-roundup-deutliche-siege-und-umkaempfte-duelle-zum-jahresabschluss)
+
+### Veolia Towers Host ALBA Berlin in Barclays Arena Finale
+
+The Veolia Towers will face off against reigning German champion ALBA Berlin in their final home game of the year on December 27th at the Barclays Arena. Fans are advised to arrive early to avoid waiting in line, as the doors to the arena will open 120 minutes before the game. Ticket holders with regular day tickets or Tower cards are asked to use entrances E1 and E2, while VIP customers can use entrance E3. The game will feature various partner promotions, including a Jump and Reach Challenge and a Fanzone with Gatorade. Jonte will perform Christmas music on the Fanzone stage starting at 1 PM. Large bags and suitcases are not allowed in the arena, but can be left at a designated drop-off point outside for a fee. Online ticket sales will end at 10 AM on December 27th, after which remaining tickets will be available through the Barclays Arena's online shop.
+
+Sources:
+
+- [Veolia Towers Hamburg: Hinweise zum Jahresfinale in der Barclays Arena](https://www.hamburgtowers.de/news/hinweise-zum-jahresfinale-in-der-barclays-arena)
