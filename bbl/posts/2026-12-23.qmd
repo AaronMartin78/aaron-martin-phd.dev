@@ -1,0 +1,145 @@
+---
+title: "BBL Daily - 23 December 2026"
+date: 2026-12-23
+categories: [bbl]
+lang: en
+---
+
+## Games
+
+### ALBA Berlin wins easyCredit BBL game against RASTA Vechta
+
+*Played Sunday, 20 December 2026*
+
+ALBA Berlin secured a 102:88 win against RASTA Vechta in the easyCredit BBL. The game was played on December 23, 2026, at 15:30 UTC. This win comes after ALBA Berlin's coach Andrea Trinchieri and his team had a tough game in the EuroCup against PAOK Saloniki. Meanwhile, RASTA Vechta was looking to make history by reaching the play-ins in the Basketball Champions League, but they fell short against Spartak Subotica. In another Champions League game, Telekom Baskets Bonn played against FC Porto, but the outcome of that game is not mentioned in the sources. ALBA Berlin's win brings them closer to the top of the easyCredit BBL standings, but the exact standings are not mentioned in the sources.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>ALBA BERLIN 102–88 RASTA Vechta</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">ALBA BERLIN</th><td>29</td><td>28</td><td>23</td><td>22</td><td>102</td></tr><tr><th scope="row">RASTA Vechta</th><td>21</td><td>22</td><td>24</td><td>21</td><td>88</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">ALBA BERLIN</th><td>35/63</td><td>13/27</td><td>19/24</td><td>38</td><td>24</td><td>8</td><td>2</td><td>14</td><td>21</td></tr><tr><th scope="row">RASTA Vechta</th><td>30/78</td><td>9/33</td><td>19/23</td><td>43</td><td>17</td><td>7</td><td>3</td><td>12</td><td>25</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>ALBA BERLIN</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="ALBA BERLIN player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="ALBA BERLIN player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Malte Delow</th><td>16:36</td><td>9</td><td>2/4</td><td>1/1</td><td>2/2</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>11</td></tr><tr><th scope="row">Jonas Mattisseck</th><td>14:34</td><td>12</td><td>1/1</td><td>3/5</td><td>1/1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>3</td><td>1</td></tr><tr><th scope="row">Justin Bean</th><td>14:49</td><td>2</td><td>0/1</td><td>0/1</td><td>2/2</td><td>0</td><td>5</td><td>5</td><td>2</td><td>2</td><td>0</td><td>1</td><td>0</td><td>6</td></tr><tr><th scope="row">Martin Hermannsson</th><td>17:45</td><td>8</td><td>4/6</td><td>0/1</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>5</td><td>1</td><td>0</td><td>4</td><td>2</td><td>3</td></tr><tr><th scope="row">Sam Griesel</th><td>28:35</td><td>10</td><td>2/2</td><td>0/0</td><td>6/9</td><td>0</td><td>3</td><td>3</td><td>4</td><td>2</td><td>1</td><td>0</td><td>2</td><td>20</td></tr><tr><th scope="row">Nevio Bennefeld</th><td>2:02</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>-4</td></tr><tr><th scope="row">Jordan Ford</th><td>18:43</td><td>13</td><td>4/6</td><td>1/2</td><td>2/2</td><td>0</td><td>3</td><td>3</td><td>7</td><td>0</td><td>0</td><td>0</td><td>1</td><td>17</td></tr><tr><th scope="row">Joe Wieskamp</th><td>25:11</td><td>21</td><td>1/3</td><td>5/10</td><td>4/6</td><td>1</td><td>2</td><td>3</td><td>1</td><td>1</td><td>0</td><td>2</td><td>2</td><td>8</td></tr><tr><th scope="row">Julius Böhmer</th><td>16:23</td><td>3</td><td>0/2</td><td>1/2</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>1</td><td>0</td><td>1</td><td>2</td><td>-1</td></tr><tr><th scope="row">Brandon Angel</th><td>22:15</td><td>13</td><td>5/6</td><td>1/3</td><td>0/0</td><td>1</td><td>8</td><td>9</td><td>1</td><td>1</td><td>0</td><td>3</td><td>1</td><td>11</td></tr><tr><th scope="row">Fin Borczanowski</th><td>5:22</td><td>4</td><td>2/3</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-5</td></tr><tr><th scope="row">Yankuba Sima Fatty</th><td>17:45</td><td>7</td><td>1/2</td><td>1/2</td><td>2/2</td><td>0</td><td>7</td><td>7</td><td>1</td><td>0</td><td>1</td><td>0</td><td>2</td><td>3</td></tr></tbody></table></div>
+<p><strong>RASTA Vechta</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="RASTA Vechta player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="RASTA Vechta player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Linus Trettin</th><td>10:06</td><td>4</td><td>1/2</td><td>0/0</td><td>2/2</td><td>2</td><td>1</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-13</td></tr><tr><th scope="row">Philipp Herkenhoff</th><td>11:05</td><td>4</td><td>1/1</td><td>0/0</td><td>2/2</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-4</td></tr><tr><th scope="row">Lars Thiemann</th><td>2:14</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-2</td></tr><tr><th scope="row">Tommy Kuhse</th><td>23:29</td><td>9</td><td>1/7</td><td>1/7</td><td>4/6</td><td>0</td><td>2</td><td>2</td><td>8</td><td>0</td><td>0</td><td>3</td><td>3</td><td>-14</td></tr><tr><th scope="row">Tibor Pleiß</th><td>26:41</td><td>14</td><td>4/10</td><td>0/2</td><td>6/7</td><td>4</td><td>8</td><td>12</td><td>0</td><td>0</td><td>3</td><td>0</td><td>3</td><td>-8</td></tr><tr><th scope="row">Justin Edler-Davis</th><td>21:43</td><td>18</td><td>1/2</td><td>5/11</td><td>1/1</td><td>1</td><td>2</td><td>3</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-2</td></tr><tr><th scope="row">Peter Hemschemeier</th><td>9:25</td><td>0</td><td>0/0</td><td>0/1</td><td>0/0</td><td>0</td><td>3</td><td>3</td><td>2</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-8</td></tr><tr><th scope="row">Timo Lanmüller</th><td>2:02</td><td>0</td><td>0/0</td><td>0/1</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><th scope="row">Armaan Franklin</th><td>24:18</td><td>17</td><td>8/12</td><td>0/2</td><td>1/1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>4</td><td>-4</td></tr><tr><th scope="row">Matt Lewis</th><td>31:54</td><td>14</td><td>2/3</td><td>3/7</td><td>1/2</td><td>2</td><td>1</td><td>3</td><td>0</td><td>3</td><td>0</td><td>0</td><td>2</td><td>-11</td></tr><tr><th scope="row">Kihei Clark</th><td>16:31</td><td>0</td><td>0/2</td><td>0/1</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>2</td><td>0</td><td>3</td><td>3</td><td>—</td></tr><tr><th scope="row">Justice Sueing</th><td>20:32</td><td>8</td><td>3/6</td><td>0/1</td><td>2/2</td><td>2</td><td>5</td><td>7</td><td>0</td><td>2</td><td>0</td><td>3</td><td>2</td><td>-8</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [Alba Berlin: ALBA schlägt Vechta vor toller Atmosphäre in der Max-Schmeling-Halle](https://www.albaberlin.de/news/details/alba-schlaegt-vechta-vor-toller-atmosphaere-in-der-max-schmeling-halle)
+- [Nordkurier: Alba Berlin gewinnt klar gegen Rasta Vechta](https://www.nordkurier.de/regional/brandenburg/alba-berlin-gewinnt-klar-gegen-rasta-vechta-5100976)
+- [Rasta Vechta: "ALLES ODER NICHTS“: MITTWOCH RASTAs ENDSPIEL IM DOME!](https://www.rasta-vechta.de/news/alles-oder-nichts-mittwoch-rastas-endspiel-im-dome)
+- [Telekom Baskets Bonn: BCL: Entscheidungsspiel in Porto um das Heimrecht in den Play-Ins](https://www.telekom-baskets-bonn.de/presse/newsarchiv/bcl-entscheidungsspiel-in-porto-um-das-heimrecht-in-den-play-ins)
+- [easyCredit BBL (official): EuropapokalUlm trifft auf Andrea Trinchieri und PAOK / Frankfurt auf Teneriffa gegen Jaka Lakovic / Wie geht es für Bonn und Vechta weiter?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/ulm-trifft-auf-andrea-trinchieri-und-paok-frankfurt-auf-teneriffa-gegen-jaka-lakovic-wie-geht-es-fuer-bonn-und-vechta-weiter)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006824)
+
+## European Cups
+
+### Gladiators Trier Head to Kosovo for FIBA Europe Cup Finale
+
+The Gladiators Trier will travel to Mitrovica, Kosovo for their final game of the FIBA Europe Cup's first round. The team, led by coach Jacques Schneider, will face off against KB Trepca, the Kosovar champions, on Wednesday at 18:30. The Gladiators have been on a roll, having won their last two games, including a 10-point victory over BK Opava. This will be the team's sixth game in two weeks, a busy stretch that may leave little time for holiday cheer. The game will be broadcast live by the SWR.
+
+Sources:
+
+- [SWR (ARD): Gladiators Trier sind zum Vorrundenfinale zu Gast im Kosovo.](https://www.swr.de/sport/media/gladiators-trier-sind-zum-vorrundenfinale-zu-gast-im-kosovo-100.html)
+
+### Gladiators Trier face tough test in Kosovo against KB Trepca
+
+The Gladiators Trier will travel to Mitrovica, Kosovo for their tenth and final game of the FIBA Europe Cup group stage against local side KB Trepca. The Kosovars are still in contention for a spot in the next round, needing a win against the favored Trier team to hold onto second place in their group. In contrast, Trier has already secured first place in the group with nine wins out of nine games and a spot in the next round. However, Trier's coach Jacques Schneider will have to make do with a weakened team, as five key players including Maik Zirbes, Moritz Krimmer, and Terrell Harris will miss the game due to virus infections. Jordan Roland and Austin Crowley will also sit out with minor injuries. Despite the absences, Trier will have the services of new signing Bennet Hundt, who returns to the team after missing several months with a knee injury. The game will be live-streamed by SWR on their website, in the ARD Mediathek, and on the SWR Sport YouTube channel on Wednesday at 18:30.
+
+Sources:
+
+- [SWR (ARD): Wichtige Spieler fehlen: Gladiators Trier zu Gast beim KB Trepca](https://www.swr.de/sport/mehr-sport/basketball-gladiators-trier-im-fiba-europe-cup-zu-gast-beim-kb-trepca-intensives-spiel-mit-dezimierter-rotation-100.html)
+
+### Niners Chemnitz secure sixth win in EuroCup with 90:81 victory over Slask Breslau
+
+Niners Chemnitz maintained their playoff ambitions in the EuroCup with a 90:81 win over Slask Breslau. The team from Chemnitz, led by coach Rodrigo Pastore, secured their sixth win of the season, which keeps them in fourth place in Group C. Nighael Ceaser was the top scorer for Chemnitz with 22 points. The game was closely contested in the first half, with Chemnitz taking a 33:23 lead after 14 minutes, but Slask Breslau fought back to take a 52:44 lead at halftime. Chemnitz regained control in the second half, using a 9:0 run to take the lead and eventually securing a 90:81 victory with a dominant final quarter.
+
+Sources:
+
+- [MDR (ARD): Basketball | EuroCup: Niners Chemnitz siegen beim Schlusslicht](https://www.mdr.de/sport/basketball/eurocup-slask-breslau-niners-chemnitz,spielbericht-sla-nin-100.html)
+
+### Rostock Seawolves Miss Eurocup Upset by Narrow Margin
+
+The Rostock Seawolves basketball team narrowly missed a major upset in the BKT EuroCup, losing 93-95 to Greek top club Aris Thessaloniki. Despite being down by as many as 7 points, the Seawolves managed to stay in the game and had a chance to win with a last-second three-pointer, but Zach Copeland's shot fell short. Coach Przemyslaw Frasunkiewicz praised his team's performance, saying they played a great game and were in it until the end. The loss was the Seawolves' seventh in eleven games, but they still have a chance to make the playoffs. The team was supported by around 200 fans who traveled with them to Greece.
+
+Sources:
+
+- [Nordkurier: Rostock Seawolves verpassen nur hachdünn die Eurocup-Sensation](https://www.nordkurier.de/sport/rostock-seawolves-verpassen-nur-hachduenn-die-eurocup-sensation-5106420)
+
+### Bamberg Baskets Win Home Game Against Peristeri in BCL
+
+The Bamberg Baskets secured their exit from the Basketball Champions League with a 81-78 win over Peristeri Betsson on the final day of the group stage. The game, played in front of 3,530 fans, saw the Baskets overcome the previously undefeated leaders of Group D, Peristeri. Despite the absence of Jonathan Bähre and Jordan Wright, the team showed great character and compensated for their losses with a strong performance. Yuval Hochstadter and Brenden Terry stood out, with Terry delivering his best performance in the Bamberger jersey with 12 points and 7 rebounds. Ty Nichols led Peristeri with 21 points, while Jordan Jones scored 14 points for the Baskets. The Baskets' win marked their exit from the competition, while Peristeri will continue to fight for a spot in the next round.
+
+Sources:
+
+- [Bamberg Baskets: BMA365 Bamberg Baskets besiegen Peristeri zum Abschluss der Champions League Saison | Bamberg Baskets](https://www.bamberg.basketball/news/bma365-bamberg-baskets-besiegen-peristeri-zum-abschluss-der-champions-league-saison)
+
+## Around the League
+
+### Phoenix Hagen's Fanstore Hours Before the Year-End Games
+
+As the 2026 basketball season comes to a close, Phoenix Hagen has two exciting home games scheduled: against München on December 26 and the NRW-Derby in Bonn on December 30. The team's fanstore will have adjusted hours before the year-end festivities, opening only on December 23 and 30. After the holidays, Phoenix Hagen will travel to Weißenfels on January 3, followed by two home games against Fitness First Würzburg Baskets on January 15 and VET-CONCEPT Gladiators Trier on January 17. Tickets for these games are available for purchase online, at the fanstore, Thalia, and at the gate on game day.
+
+Sources:
+
+- [Phoenix Hagen: Fanstore: Angepasste Öffnungszeiten vor dem Jahreswechsel](https://www.phoenix-hagen.de/fanstore-angepasste-oeffnungszeiten-vor-dem-jahreswechsel)
+
+### Alba Berlin wins final group game, but must enter Play-Ins
+
+Alba Berlin won their final group game in the Champions League with a 87:79 victory over Slavia Prague, played in front of 8937 fans at home. Joe Wieskamp led the team with 16 points, while Malte Delow added 14. Although Alba is tied with group winners Bilbao, they must enter the Play-Ins due to the direct comparison going to the Basken. In the Play-Ins, Alba will face either FC Porto or Telekom Baskets Bonn in a Best-of-Three series, starting on January 6 with a home game. The team was missing several players due to injuries, including Norris Agbakoko, Jack Kayil, and Justin Bean, but managed to win the game despite a tough start and a late comeback by Slavia Prague.
+
+Sources:
+
+- [Nordkurier: Alba gewinnt letztes Gruppenspiel, muss aber in die Play-Ins](https://www.nordkurier.de/regional/brandenburg/alba-gewinnt-letztes-gruppenspiel-muss-aber-in-die-play-ins-5106501)
+
+### Vechta's U19 suffers 64-80 defeat to UBC Münster
+
+Rasta Vechta's U19 team suffered a 64-80 defeat to UBC Münster in the West division of the Nachwuchs Basketball Bundesliga. The loss, which was practically sealed by halftime, meant that Vechta lost their lead at the top of the table to Münster. The defeat came just 24 hours after Vechta's U19 team had inflicted a 91-63 defeat on VfL Stade, with Epke Kruthaup and Moritz Grüß scoring 46 points between them. Vechta's U19 team had previously beaten Münster 91-63 in the first half of the season, but were unable to repeat their success on this occasion. Head Coach Hendrik Gruhn attributed the loss to a poor defensive performance in the first half, saying that his team was 'defensively much too vulnerable' and 'not on the level'.
+
+Sources:
+
+- [Rasta Vechta: NBBL: RASTA ZAHLT SAMSTAGSRAUSCH TRIBUT!](https://www.rasta-vechta.de/news/nbbl-rasta-zahlt-samstagsrausch-tribut)
+
+### Rasta Vechta's U16 Team Struggles in JBBL Matches
+
+Rasta Vechta's U16 team played two games in the Jugend Basketball Bundesliga (JBBL) over the weekend, but unfortunately, they were unable to secure a win. On Friday, they lost 59-88 to Baskets Juniors Oldenburg, with a poor first quarter (7-33) proving to be a decisive factor. However, the team showed a good reaction to the loss, as they took the lead in the 13th minute and maintained it until halftime in the second game against BBA Hagen. Despite a strong fourth quarter, Rasta Vechta ultimately lost 88-89. Head Coach Jan Schneider noted that the team can learn valuable lessons from the two games, which will be crucial for the remainder of the season. Rasta Vechta currently sits in fourth place in the West-Staffel A-Division with three wins out of six games, two games before the end of the group phase.
+
+Sources:
+
+- [Rasta Vechta: JBBL: RASTA GEHT IM GYM ZWEIMAL LEER AUS!](https://www.rasta-vechta.de/news/jbbl-rasta-geht-im-gym-zweimal-leer-aus)
+
+### Hagen Beats RASTA Academy in Thrilling JBBL Match
+
+In a game that showcased high-level JBBL play, BBA Hagen's team demonstrated new qualities and secured a win against RASTA Academy, led by Theo Manoilov. The team's defense, shot-making, and positive actions after substitutions were key factors in the away victory. The game was closely contested, with both teams trading leads throughout. After a slow start to the second quarter, Hagen stabilized and played evenly, but a low free throw percentage prevented them from taking a larger lead. In the second half, the visitors made defensive adjustments and showed increased offensive focus, eventually taking the lead. With 10 points from Noah Erfeld, including a crucial stretch in the final quarter, Hagen secured the 88-89 win. Titus Hachmann also contributed with 4-4 free throws and efficient minutes.
+
+Sources:
+
+- [Phoenix Hagen: JBBL: Für so ein Spiel gearbeitet](https://www.phoenix-hagen.de/jbbl-fuer-so-ein-spiel-gearbeitet)
+
+### Veolia Towers Hamburg Host ALBA Berlin in Event Game
+
+The Veolia Towers Hamburg will host ALBA Berlin, the reigning German champion, in their final home game of the year on December 27. Over 10,000 tickets have already been sold for the event game in the Barclays Arena, with doors opening at 1 PM and the game starting at 3 PM. The Veolia Towers are looking to bounce back from their loss to Ludwigsburg, which saw them commit 21 turnovers, well above their season average of 14.3. They are also struggling with rebounding, averaging 35.6 rebounds per game, with Martin Breunig's absence due to injury making things more difficult. The team's coach, Benka Barloschky, is expecting a special game against a strong opponent, with good conditions for a festive atmosphere.
+
+Sources:
+
+- [Veolia Towers Hamburg: Das Beste nach dem Feste](https://www.hamburgtowers.de/news/das-beste-nach-dem-feste)
+
+### Bamberg Baskets Auctions Orange Jerseys for Charity
+
+The Bamberg Baskets are auctioning off their orange jerseys, which they wore in a recent home game against the VITAMINAQUA Baskets Jena, as part of the 'Orange the World' campaign by UN Women Deutschland e.V. The jerseys, which were worn to raise awareness against violence against women and girls, are being sold as sets with matching pants. All proceeds from the auction will go to the Weißen Ring and UN Women Deutschland e.V. The auction will run until December 23.
+
+Sources:
+
+- [Bamberg Baskets: Jetzt noch mitsteigern! | Bamberg Baskets](https://www.bamberg.basketball/news/jetzt-noch-mitsteigern)
+
+### Last Chance to Buy Tickets for Bamberg vs. Würzburg BBL Match
+
+The Bamberg Baskets have announced that there are still 150 return tickets available for their match against the Fitness First Würzburg Baskets on December 27. The game is scheduled to start at 6:00 PM. Fans can purchase these tickets now and be part of the team's bid to win their fourth consecutive BBL match.
+
+Sources:
+
+- [Bamberg Baskets: Ticket-Rückläufer fürs Frankenderby verfügbar! | Bamberg Baskets](https://www.bamberg.basketball/news/neuer-beitrag)
