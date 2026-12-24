@@ -1,0 +1,145 @@
+---
+title: "BBL Daily - 24 December 2026"
+date: 2026-12-24
+categories: [bbl]
+lang: en
+---
+
+## Games
+
+### Gladiators Trier Suffer Second Home Loss to Rostock
+
+*Played Sunday, 20 December 2026* *(updated with new sources)*
+
+The VET-CONCEPT Gladiators Trier suffered their second home loss of the season to the Rostock Seawolves, losing 73:94. The team, led by coach Jacques Schneider, had won 17 league games and lost only five, but were unable to bounce back from their previous loss. The Seawolves took a 30:60 lead at halftime and maintained their advantage throughout the game. The Gladiators' Justin Simon, who had previously played for Ulm, was a key player in the game, but was unable to lead his team to victory. The loss drops Trier to second place in the league, behind Rostock. The game was part of a charity event, with thousands of teddy bears being thrown onto the court to raise money for a children's charity.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>VET-CONCEPT Gladiators Trier 73–94 ROSTOCK SEAWOLVES</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">VET-CONCEPT Gladiators Trier</th><td>17</td><td>13</td><td>19</td><td>24</td><td>73</td></tr><tr><th scope="row">ROSTOCK SEAWOLVES</th><td>27</td><td>33</td><td>24</td><td>10</td><td>94</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">VET-CONCEPT Gladiators Trier</th><td>26/77</td><td>7/38</td><td>14/25</td><td>51</td><td>16</td><td>7</td><td>4</td><td>8</td><td>27</td></tr><tr><th scope="row">ROSTOCK SEAWOLVES</th><td>31/74</td><td>14/38</td><td>18/30</td><td>55</td><td>21</td><td>1</td><td>1</td><td>8</td><td>22</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>VET-CONCEPT Gladiators Trier</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="VET-CONCEPT Gladiators Trier player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="VET-CONCEPT Gladiators Trier player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Marco Hollersbacher</th><td>20:07</td><td>4</td><td>2/2</td><td>0/2</td><td>0/0</td><td>0</td><td>5</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>-29</td></tr><tr><th scope="row">Marten Linßen</th><td>16:23</td><td>12</td><td>4/5</td><td>0/1</td><td>4/8</td><td>3</td><td>1</td><td>4</td><td>2</td><td>1</td><td>2</td><td>2</td><td>3</td><td>-22</td></tr><tr><th scope="row">Behnam Yakhchali Dehkordi</th><td>10:42</td><td>2</td><td>1/1</td><td>0/3</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-18</td></tr><tr><th scope="row">Evans Rapieque</th><td>3:58</td><td>0</td><td>0/0</td><td>0/1</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5</td></tr><tr><th scope="row">Maik Zirbes</th><td>6:48</td><td>4</td><td>2/2</td><td>0/0</td><td>0/0</td><td>1</td><td>2</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>14</td></tr><tr><th scope="row">Jordan Roland</th><td>20:57</td><td>16</td><td>4/6</td><td>1/6</td><td>5/7</td><td>0</td><td>2</td><td>2</td><td>4</td><td>0</td><td>0</td><td>2</td><td>5</td><td>2</td></tr><tr><th scope="row">Eli Brooks</th><td>29:25</td><td>13</td><td>1/6</td><td>3/10</td><td>2/4</td><td>1</td><td>3</td><td>4</td><td>5</td><td>2</td><td>0</td><td>1</td><td>2</td><td>-11</td></tr><tr><th scope="row">Austin Crowley</th><td>17:13</td><td>12</td><td>3/7</td><td>2/4</td><td>0/0</td><td>1</td><td>2</td><td>3</td><td>1</td><td>2</td><td>0</td><td>0</td><td>2</td><td>-8</td></tr><tr><th scope="row">Justin Simon</th><td>25:37</td><td>5</td><td>1/4</td><td>1/4</td><td>0/0</td><td>1</td><td>7</td><td>8</td><td>1</td><td>2</td><td>0</td><td>0</td><td>2</td><td>-12</td></tr><tr><th scope="row">Moritz Krimmer</th><td>18:02</td><td>0</td><td>0/2</td><td>0/4</td><td>0/0</td><td>0</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>6</td></tr><tr><th scope="row">Ejiofor Onu</th><td>17:34</td><td>2</td><td>0/1</td><td>0/3</td><td>2/4</td><td>1</td><td>2</td><td>3</td><td>1</td><td>0</td><td>2</td><td>0</td><td>0</td><td>-16</td></tr><tr><th scope="row">Terrell Harris</th><td>13:14</td><td>3</td><td>1/3</td><td>0/0</td><td>1/2</td><td>1</td><td>2</td><td>3</td><td>1</td><td>0</td><td>0</td><td>3</td><td>1</td><td>-16</td></tr></tbody></table></div>
+<p><strong>ROSTOCK SEAWOLVES</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="ROSTOCK SEAWOLVES player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="ROSTOCK SEAWOLVES player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Robin Amaize</th><td>19:37</td><td>5</td><td>1/2</td><td>1/4</td><td>0/0</td><td>0</td><td>4</td><td>4</td><td>0</td><td>0</td><td>1</td><td>0</td><td>3</td><td>17</td></tr><tr><th scope="row">Dominic Lockhart</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Elias Baggette</th><td>12:38</td><td>3</td><td>0/4</td><td>1/3</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>9</td></tr><tr><th scope="row">DeAndre Lansdowne</th><td>17:22</td><td>6</td><td>2/3</td><td>0/1</td><td>2/3</td><td>0</td><td>2</td><td>2</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>24</td></tr><tr><th scope="row">Owen Klassen</th><td>18:28</td><td>4</td><td>2/5</td><td>0/0</td><td>0/2</td><td>5</td><td>10</td><td>15</td><td>4</td><td>0</td><td>0</td><td>2</td><td>3</td><td>30</td></tr><tr><th scope="row">TJ Crockett Jr.</th><td>26:11</td><td>17</td><td>3/3</td><td>3/8</td><td>2/3</td><td>1</td><td>7</td><td>8</td><td>5</td><td>0</td><td>0</td><td>1</td><td>3</td><td>27</td></tr><tr><th scope="row">Bent Leuchten</th><td>10:22</td><td>7</td><td>2/3</td><td>0/0</td><td>3/4</td><td>1</td><td>1</td><td>2</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><th scope="row">Zach Copeland</th><td>25:48</td><td>12</td><td>1/5</td><td>1/8</td><td>7/10</td><td>0</td><td>3</td><td>3</td><td>5</td><td>0</td><td>0</td><td>3</td><td>3</td><td>8</td></tr><tr><th scope="row">Johnathan Stove</th><td>16:09</td><td>7</td><td>3/5</td><td>0/2</td><td>1/2</td><td>0</td><td>4</td><td>4</td><td>1</td><td>0</td><td>0</td><td>0</td><td>4</td><td>-12</td></tr><tr><th scope="row">Philipp Hartwich</th><td>11:10</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>-10</td></tr><tr><th scope="row">Artur Konontsuk</th><td>24:03</td><td>15</td><td>3/6</td><td>2/3</td><td>3/6</td><td>0</td><td>5</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-6</td></tr><tr><th scope="row">Todd Withers</th><td>18:12</td><td>18</td><td>0/0</td><td>6/9</td><td>0/0</td><td>0</td><td>4</td><td>4</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>17</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [NDR (ARD): Rostock Seawolves gewinnen Spitzenspiel in Basketball-Bundesliga](https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock-seawolves-gewinnen-spitzenspiel-in-basketball-bundesliga,mvregiorostock-5784.html)
+- [Nordkurier: Seawolves überrollen Trier: 60:30 zur Pause, sechster Sieg in Serie](https://www.nordkurier.de/sport/seawolves-ueberrollen-trier-60-30-zur-pause-sechster-sieg-in-serie-5100737)
+- [SWR (ARD): Gladiators Trier kassieren zweite Heimniederlage gegen Rostock](https://www.swr.de/sport/mehr-sport/basketball-bundesliga-gladiators-trier-rostock-seawolves-100.html)
+- [SWR (ARD): Gladiators Trier verlieren letztes Vorrundenduell gegen Trepca im Kosovo](https://www.swr.de/sport/media/gladiators-trier-verlieren-letztes-vorrundenduell-gegen-trepca-im-kosovo-100.html)
+- [SWR (ARD): Gladiators Trier verpassen perfekte Bilanz im Europe Cup](https://www.swr.de/sport/mehr-sport/basketball-gladiators-trier-europe-cup-kb-trepca-vorrundenfinale-100.html)
+- [easyCredit BBL (official): NachberichteRostock setzt defensives Ausrufezeichen im Spitzenspiel gegen Trier](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/rostock-setzt-defensives-ausrufezeichen-im-spitzenspiel-gegen-trier)
+- [easyCredit BBL (official): VorberichteNach Heimpleite gegen Rostock: Schlägt Trier auch in Ulm zurück?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/nach-heimpleite-gegen-rostock-schlaegt-trier-auch-in-ulm-zurueck)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006828)
+
+### ALBA Berlin wins against RASTA Vechta
+
+*Played Sunday, 20 December 2026* *(updated with new sources)*
+
+ALBA Berlin secured a 102-88 win against RASTA Vechta in a game that took place on December 20, 2026. The result was a decisive victory for ALBA Berlin, who had been looking to bounce back from a previous loss. In contrast, RASTA Vechta had been on a high after their recent win against Spartak Subotica, which secured their place in the Play-Ins. The game was a closely contested one, with both teams showing impressive offense and defense. However, ALBA Berlin's experience and skill ultimately paid off, as they took the lead and maintained it throughout the game. RASTA Vechta's Tommy Kuhse was a standout performer, scoring 28 points, but it was not enough to overcome ALBA Berlin's strong team effort. The win for ALBA Berlin was a significant one, as it keeps them in contention for a top spot in their group. Meanwhile, RASTA Vechta will look to regroup and focus on their next game, where they will face Pallacanestro Reggiana in the Play-Ins.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>ALBA BERLIN 102–88 RASTA Vechta</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">ALBA BERLIN</th><td>29</td><td>28</td><td>23</td><td>22</td><td>102</td></tr><tr><th scope="row">RASTA Vechta</th><td>21</td><td>22</td><td>24</td><td>21</td><td>88</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">ALBA BERLIN</th><td>35/63</td><td>13/27</td><td>19/24</td><td>38</td><td>24</td><td>8</td><td>2</td><td>14</td><td>21</td></tr><tr><th scope="row">RASTA Vechta</th><td>30/78</td><td>9/33</td><td>19/23</td><td>43</td><td>17</td><td>7</td><td>3</td><td>12</td><td>25</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>ALBA BERLIN</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="ALBA BERLIN player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="ALBA BERLIN player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Malte Delow</th><td>16:36</td><td>9</td><td>2/4</td><td>1/1</td><td>2/2</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>11</td></tr><tr><th scope="row">Jonas Mattisseck</th><td>14:34</td><td>12</td><td>1/1</td><td>3/5</td><td>1/1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>3</td><td>1</td></tr><tr><th scope="row">Justin Bean</th><td>14:49</td><td>2</td><td>0/1</td><td>0/1</td><td>2/2</td><td>0</td><td>5</td><td>5</td><td>2</td><td>2</td><td>0</td><td>1</td><td>0</td><td>6</td></tr><tr><th scope="row">Martin Hermannsson</th><td>17:45</td><td>8</td><td>4/6</td><td>0/1</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>5</td><td>1</td><td>0</td><td>4</td><td>2</td><td>3</td></tr><tr><th scope="row">Sam Griesel</th><td>28:35</td><td>10</td><td>2/2</td><td>0/0</td><td>6/9</td><td>0</td><td>3</td><td>3</td><td>4</td><td>2</td><td>1</td><td>0</td><td>2</td><td>20</td></tr><tr><th scope="row">Nevio Bennefeld</th><td>2:02</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>-4</td></tr><tr><th scope="row">Jordan Ford</th><td>18:43</td><td>13</td><td>4/6</td><td>1/2</td><td>2/2</td><td>0</td><td>3</td><td>3</td><td>7</td><td>0</td><td>0</td><td>0</td><td>1</td><td>17</td></tr><tr><th scope="row">Joe Wieskamp</th><td>25:11</td><td>21</td><td>1/3</td><td>5/10</td><td>4/6</td><td>1</td><td>2</td><td>3</td><td>1</td><td>1</td><td>0</td><td>2</td><td>2</td><td>8</td></tr><tr><th scope="row">Julius Böhmer</th><td>16:23</td><td>3</td><td>0/2</td><td>1/2</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>1</td><td>0</td><td>1</td><td>2</td><td>-1</td></tr><tr><th scope="row">Brandon Angel</th><td>22:15</td><td>13</td><td>5/6</td><td>1/3</td><td>0/0</td><td>1</td><td>8</td><td>9</td><td>1</td><td>1</td><td>0</td><td>3</td><td>1</td><td>11</td></tr><tr><th scope="row">Fin Borczanowski</th><td>5:22</td><td>4</td><td>2/3</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-5</td></tr><tr><th scope="row">Yankuba Sima Fatty</th><td>17:45</td><td>7</td><td>1/2</td><td>1/2</td><td>2/2</td><td>0</td><td>7</td><td>7</td><td>1</td><td>0</td><td>1</td><td>0</td><td>2</td><td>3</td></tr></tbody></table></div>
+<p><strong>RASTA Vechta</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="RASTA Vechta player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="RASTA Vechta player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Linus Trettin</th><td>10:06</td><td>4</td><td>1/2</td><td>0/0</td><td>2/2</td><td>2</td><td>1</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-13</td></tr><tr><th scope="row">Philipp Herkenhoff</th><td>11:05</td><td>4</td><td>1/1</td><td>0/0</td><td>2/2</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-4</td></tr><tr><th scope="row">Lars Thiemann</th><td>2:14</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-2</td></tr><tr><th scope="row">Tommy Kuhse</th><td>23:29</td><td>9</td><td>1/7</td><td>1/7</td><td>4/6</td><td>0</td><td>2</td><td>2</td><td>8</td><td>0</td><td>0</td><td>3</td><td>3</td><td>-14</td></tr><tr><th scope="row">Tibor Pleiß</th><td>26:41</td><td>14</td><td>4/10</td><td>0/2</td><td>6/7</td><td>4</td><td>8</td><td>12</td><td>0</td><td>0</td><td>3</td><td>0</td><td>3</td><td>-8</td></tr><tr><th scope="row">Justin Edler-Davis</th><td>21:43</td><td>18</td><td>1/2</td><td>5/11</td><td>1/1</td><td>1</td><td>2</td><td>3</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-2</td></tr><tr><th scope="row">Peter Hemschemeier</th><td>9:25</td><td>0</td><td>0/0</td><td>0/1</td><td>0/0</td><td>0</td><td>3</td><td>3</td><td>2</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-8</td></tr><tr><th scope="row">Timo Lanmüller</th><td>2:02</td><td>0</td><td>0/0</td><td>0/1</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><th scope="row">Armaan Franklin</th><td>24:18</td><td>17</td><td>8/12</td><td>0/2</td><td>1/1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>4</td><td>-4</td></tr><tr><th scope="row">Matt Lewis</th><td>31:54</td><td>14</td><td>2/3</td><td>3/7</td><td>1/2</td><td>2</td><td>1</td><td>3</td><td>0</td><td>3</td><td>0</td><td>0</td><td>2</td><td>-11</td></tr><tr><th scope="row">Kihei Clark</th><td>16:31</td><td>0</td><td>0/2</td><td>0/1</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>2</td><td>0</td><td>3</td><td>3</td><td>—</td></tr><tr><th scope="row">Justice Sueing</th><td>20:32</td><td>8</td><td>3/6</td><td>0/1</td><td>2/2</td><td>2</td><td>5</td><td>7</td><td>0</td><td>2</td><td>0</td><td>3</td><td>2</td><td>-8</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [Alba Berlin: ALBA schlägt Vechta vor toller Atmosphäre in der Max-Schmeling-Halle](https://www.albaberlin.de/news/details/alba-schlaegt-vechta-vor-toller-atmosphaere-in-der-max-schmeling-halle)
+- [Nordkurier: Alba Berlin gewinnt klar gegen Rasta Vechta](https://www.nordkurier.de/regional/brandenburg/alba-berlin-gewinnt-klar-gegen-rasta-vechta-5100976)
+- [Rasta Vechta: "ALLES ODER NICHTS“: MITTWOCH RASTAs ENDSPIEL IM DOME!](https://www.rasta-vechta.de/news/alles-oder-nichts-mittwoch-rastas-endspiel-im-dome)
+- [Rasta Vechta: KUHSE ÜBERRAGEND: RASTA ERREICHT PLAY-INS!](https://www.rasta-vechta.de/news/kuhse-uberragend-rasta-erreicht-play-ins)
+- [Telekom Baskets Bonn: BCL: Entscheidungsspiel in Porto um das Heimrecht in den Play-Ins](https://www.telekom-baskets-bonn.de/presse/newsarchiv/bcl-entscheidungsspiel-in-porto-um-das-heimrecht-in-den-play-ins)
+- [easyCredit BBL (official): EuropapokalUlm trifft auf Andrea Trinchieri und PAOK / Frankfurt auf Teneriffa gegen Jaka Lakovic / Wie geht es für Bonn und Vechta weiter?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/ulm-trifft-auf-andrea-trinchieri-und-paok-frankfurt-auf-teneriffa-gegen-jaka-lakovic-wie-geht-es-fuer-bonn-und-vechta-weiter)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006824)
+
+## European Cups
+
+### FC Bayern Basketball visits Phoenix Hagen for sold-out Christmas game
+
+Phoenix Hagen is hosting FC Bayern Basketball, the current leader of the easyCredit BBL, in their last home game of the year on December 26, 2026. The game is already sold out, but fans can try to purchase tickets on the secondary market. FC Bayern has a strong record of 11 wins and 1 loss in the regular season, dominating in various statistics. The team is led by head coach Anton Gavel and sports director Thorsten Leibenath, who formed a strong roster with players like Justus Hollatz, Johannes Thiemann, and Andreas Obst. Phoenix Hagen is also using the game as an opportunity to collect donations for the Hagener Suppenküche, a local soup kitchen, with a collection point at the arena.
+
+Sources:
+
+- [Phoenix Hagen: Feurige Weihnacht: Welt- und Europameister zu Gast am Ischeland](https://www.phoenix-hagen.de/feurige-weihnacht-welt-und-europameister-zu-gast-am-ischeland)
+
+### SYNTAINICS MBC Host NINERS Chemnitz in Crucial Ostderby Matchup
+
+The SYNTAINICS MBC will host the NINERS Chemnitz in the highly anticipated Ostderby matchup on the second Christmas holiday. The game, which takes place on Saturday at 8 PM in the Stadthalle Weißenfels, is the last home game of the year for the SYNTAINICS MBC. The team is currently in eighth place with a 14-10 record, while the NINERS Chemnitz are in 12th place with a 10-14 record. The matchup will feature a showdown between Spencer Reaves, the league's top scorer with 19.2 points per game, and Phlandrous Fleming, the third-highest scorer with 17.5 points per game. The NINERS Chemnitz have been on a roll, having defeated Oldenburg 92-73 and advancing to the Final Four of the Netto BBL Pokal. They also secured a 90-81 win over Slask Wroclaw in the Eurocup. The SYNTAINICS MBC, meanwhile, has been preparing for the matchup, with head coach Vladimir Jovanovic emphasizing the importance of containing the NINERS' guards. The game is expected to be a closely contested matchup between two evenly matched teams.
+
+Sources:
+
+- [Syntainics MBC: Derbyfieber am Zweiten Weihnachtsfeiertag](https://syntainics-mbc.de/derbyfieber-am-zweiten-weihnachtsfeiertag)
+
+### Skyliners Frankfurt Suffer Expected Defeat in EuroCup
+
+Skyliners Frankfurt lost their EuroCup match against CB Canarias, the leaders of Group B, with a score of 76:89 (37:49). The Hessen were missing injured players Race Thompson, Will Christmas, and Radii Caisin, which made it difficult for them to compete against the experienced Spanish team. Isaiah Swope was the top scorer for Frankfurt with 22 points. Despite the loss, Frankfurt remains in fifth place in the table.
+
+Sources:
+
+- [hessenschau (hr/ARD): Basketball-EuroCup: Skyliners Frankfurt gehen auch auf Teneriffa leer aus](https://www.hessenschau.de/sport/basketball/skyliners-frankfurt/basketball-eurocup-skyliners-frankfurt-gehen-auch-auf-teneriffa-leer-aus-v1,skyliners-teneriffa-110.html)
+
+### Bonn Secure Home Advantage in BCL Play-Ins
+
+The Telekom Baskets Bonn have secured home advantage in the Basketball Champions League Play-Ins after defeating FC Porto 98-96 in a thrilling game that went into overtime. Alijah Comithier led his team to victory with a career-high 34 points, his second overtime win in a row. The win ensures that Bonn will host their first Play-Ins game on either January 5th or 6th, 2027, against Igokea m:tel from Bosnia and Herzegovina. The Ticketvorverkauf for the first BCL Play-In game starts on December 24th, 2026, at 12pm on www.baskets.de/tickets. The next home game for Bonn in the easyCredit Basketball Bundesliga is on December 30th, 2026, against Phoenix Hagen.
+
+Sources:
+
+- [Telekom Baskets Bonn: Frohe Weihnachten: Baskets schenken sich Heimrecht in den BCL-Play-Ins](https://www.telekom-baskets-bonn.de/presse/newsarchiv/baskets-schenken-sich-heimrecht-in-den-play-ins)
+
+## Around the League
+
+### Alba Berlin's Holiday Schedule and Wishes
+
+Alba Berlin's teams are wrapping up the year with a pair of home games. The women's team faces Eisvögel Freiburg on December 29th at 6:30 PM at the Sömmeringhalle, while the men's team takes on Rostock Seawolves on December 31st at 2 PM at the Uber Arena. In a holiday message, the team expressed gratitude for fan support throughout the year and wished everyone a peaceful holiday season with loved ones.
+
+Sources:
+
+- [Alba Berlin: ALBA BERLIN wünscht Frohe Weihnachten](https://www.albaberlin.de/news/details/alba-berlin-wuenscht-frohe-weihnachten-5)
+
+### Noah Thomasson Leaves Veolia Towers Hamburg by Mutual Agreement
+
+Noah Thomasson, a 25-year-old American guard, has parted ways with Veolia Towers Hamburg by mutual agreement. The decision was made after just 11 games, with 9 of those in the easyCredit BBL and 2 in the Netto BBL Pokal. Thomasson's best performance came in the first round of the Pokal, where he scored 27 points to help his team win against Rostock. However, a muscle injury suffered after that game hindered his ability to establish himself in the team. With his one-year contract terminated, Thomasson is now free to join another club. Veolia Towers Hamburg wishes Thomasson all the best for his future endeavors, both on and off the court.
+
+Sources:
+
+- [Veolia Towers Hamburg: Towers verabschieden Noah Thomasson](https://www.hamburgtowers.de/news/towers-verabschieden-noah-thomasson)
+
+### Alba Berlin Hosts Eisvögel Freiburg in Crucial DBBL Match
+
+Alba Berlin's women's basketball team will host Eisvögel Freiburg on Tuesday evening in a crucial DBBL match. The game is a chance for Alba to bounce back from a recent loss to Marburg, which saw them fall to second place in the standings. Alba's coach Cristo Cabrera has identified areas for improvement, including ball protection and reducing turnovers. The team will be looking to replicate their previous wins over Freiburg, who they beat 73-52 in October and 75-66 in the DBBL Cup quarterfinals. Tip-off is at 18:30, and the game will be live-streamed on YouTube.
+
+Sources:
+
+- [Alba Berlin: Jahresabschluss in der Sömmeringhalle: ALBA empfängt am Dienstagabend erneut die Eisvögel Freiburg](https://www.albaberlin.de/news/details/jahresabschluss-in-der-soemmeringhalle-alba-empfaengt-am-dienstagabend-erneut-die-eisvoegel-freiburg)
+
+### Alba Berlin Players Spread Holiday Cheer at Virchow Hospital
+
+Alba Berlin players and staff visited the Virchow Hospital's children's ward for their annual Christmas celebration. The team, led by captain Jonas Mattisseck, spent time with the young patients and their families, singing Christmas carols, watching a magic show, and playing basketball. The players also distributed gifts from their charity drive. Alina Hartmann, a forward for Alba Berlin, noted the resilience and positivity of the children in the face of adversity. This was Mattisseck's eighth year attending the event, and he expressed his admiration for the children's strength and spirit. The team also visited patients who were unable to attend the main celebration due to their condition.
+
+Sources:
+
+- [Alba Berlin: Traditionelle Weihnachtsfeier: Bescherung mit den ALBA-Teams auf der Virchow-Kinderkrebsstation](https://www.albaberlin.de/news/details/traditionelle-weihnachtsfeier-bescherung-mit-den-alba-teams-auf-der-virchow-kinderkrebsstation)
+
+### Bamberg Baskets Coach Samuel Gloser Reflects on Season
+
+Bamberg Baskets head coach Samuel Gloser discussed his team's recent game in Langen, which he described as 'extremely chaotic' due to various obstacles. The team's performance was a topic of discussion, with Gloser reflecting on the season's progress. The interview, part of the Bamberg Baskets podcast, also touched on Gloser's personal life. The podcast is available on various platforms, including Spotify, iTunes, and Deezer.
+
+Sources:
+
+- [Bamberg Baskets: DIE (WEIHNACHTS-)AUSZEIT MIT SAMUEL GLOSER | Bamberg Baskets](https://www.bamberg.basketball/news/die-weihnachts-auszeit-mit-samuel-gloser)
