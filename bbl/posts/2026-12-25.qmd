@@ -1,0 +1,84 @@
+---
+title: "BBL Daily - 25 December 2026"
+date: 2026-12-25
+categories: [bbl]
+lang: en
+---
+
+## Games
+
+### ALBA Berlin wins easyCredit BBL game against RASTA Vechta 102:88
+
+*Played Sunday, 20 December 2026* *(updated with new sources)*
+
+ALBA Berlin secured a 102:88 win against RASTA Vechta in the easyCredit BBL. The game was played on December 20, 2026, at 15:30 UTC. In related news, RASTA Vechta had earlier qualified for the next round of the Basketball Champions League by defeating Spartak Subotica 100:91. Vechta's Tommy Kuhse led the team with 28 points, including 13 in the final quarter. Meanwhile, ALBA Berlin's players were focused on their own game, which they won comfortably. The result sees ALBA Berlin move closer to the playoffs, while RASTA Vechta's chances of making the postseason remain uncertain. The two teams had met earlier in the season, with ALBA Berlin winning 102:88. The result was a reversal of fortunes for Vechta, who had been struggling earlier in the season but had turned their form around with a series of wins. Vechta's Head Coach Christian Held praised his team's performance, saying they had worked hard to develop their offense and make better decisions on the court. The win for ALBA Berlin was a significant one, as it sees them move closer to the top of the standings. The team's players were jubilant after the game, and the result was a welcome boost for the team's morale.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>ALBA BERLIN 102–88 RASTA Vechta</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">ALBA BERLIN</th><td>29</td><td>28</td><td>23</td><td>22</td><td>102</td></tr><tr><th scope="row">RASTA Vechta</th><td>21</td><td>22</td><td>24</td><td>21</td><td>88</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">ALBA BERLIN</th><td>35/63</td><td>13/27</td><td>19/24</td><td>38</td><td>24</td><td>8</td><td>2</td><td>14</td><td>21</td></tr><tr><th scope="row">RASTA Vechta</th><td>30/78</td><td>9/33</td><td>19/23</td><td>43</td><td>17</td><td>7</td><td>3</td><td>12</td><td>25</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>ALBA BERLIN</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="ALBA BERLIN player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="ALBA BERLIN player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Malte Delow</th><td>16:36</td><td>9</td><td>2/4</td><td>1/1</td><td>2/2</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>11</td></tr><tr><th scope="row">Jonas Mattisseck</th><td>14:34</td><td>12</td><td>1/1</td><td>3/5</td><td>1/1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>3</td><td>1</td></tr><tr><th scope="row">Justin Bean</th><td>14:49</td><td>2</td><td>0/1</td><td>0/1</td><td>2/2</td><td>0</td><td>5</td><td>5</td><td>2</td><td>2</td><td>0</td><td>1</td><td>0</td><td>6</td></tr><tr><th scope="row">Martin Hermannsson</th><td>17:45</td><td>8</td><td>4/6</td><td>0/1</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>5</td><td>1</td><td>0</td><td>4</td><td>2</td><td>3</td></tr><tr><th scope="row">Sam Griesel</th><td>28:35</td><td>10</td><td>2/2</td><td>0/0</td><td>6/9</td><td>0</td><td>3</td><td>3</td><td>4</td><td>2</td><td>1</td><td>0</td><td>2</td><td>20</td></tr><tr><th scope="row">Nevio Bennefeld</th><td>2:02</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>-4</td></tr><tr><th scope="row">Jordan Ford</th><td>18:43</td><td>13</td><td>4/6</td><td>1/2</td><td>2/2</td><td>0</td><td>3</td><td>3</td><td>7</td><td>0</td><td>0</td><td>0</td><td>1</td><td>17</td></tr><tr><th scope="row">Joe Wieskamp</th><td>25:11</td><td>21</td><td>1/3</td><td>5/10</td><td>4/6</td><td>1</td><td>2</td><td>3</td><td>1</td><td>1</td><td>0</td><td>2</td><td>2</td><td>8</td></tr><tr><th scope="row">Julius Böhmer</th><td>16:23</td><td>3</td><td>0/2</td><td>1/2</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>1</td><td>0</td><td>1</td><td>2</td><td>-1</td></tr><tr><th scope="row">Brandon Angel</th><td>22:15</td><td>13</td><td>5/6</td><td>1/3</td><td>0/0</td><td>1</td><td>8</td><td>9</td><td>1</td><td>1</td><td>0</td><td>3</td><td>1</td><td>11</td></tr><tr><th scope="row">Fin Borczanowski</th><td>5:22</td><td>4</td><td>2/3</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-5</td></tr><tr><th scope="row">Yankuba Sima Fatty</th><td>17:45</td><td>7</td><td>1/2</td><td>1/2</td><td>2/2</td><td>0</td><td>7</td><td>7</td><td>1</td><td>0</td><td>1</td><td>0</td><td>2</td><td>3</td></tr></tbody></table></div>
+<p><strong>RASTA Vechta</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="RASTA Vechta player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="RASTA Vechta player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Linus Trettin</th><td>10:06</td><td>4</td><td>1/2</td><td>0/0</td><td>2/2</td><td>2</td><td>1</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-13</td></tr><tr><th scope="row">Philipp Herkenhoff</th><td>11:05</td><td>4</td><td>1/1</td><td>0/0</td><td>2/2</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-4</td></tr><tr><th scope="row">Lars Thiemann</th><td>2:14</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-2</td></tr><tr><th scope="row">Tommy Kuhse</th><td>23:29</td><td>9</td><td>1/7</td><td>1/7</td><td>4/6</td><td>0</td><td>2</td><td>2</td><td>8</td><td>0</td><td>0</td><td>3</td><td>3</td><td>-14</td></tr><tr><th scope="row">Tibor Pleiß</th><td>26:41</td><td>14</td><td>4/10</td><td>0/2</td><td>6/7</td><td>4</td><td>8</td><td>12</td><td>0</td><td>0</td><td>3</td><td>0</td><td>3</td><td>-8</td></tr><tr><th scope="row">Justin Edler-Davis</th><td>21:43</td><td>18</td><td>1/2</td><td>5/11</td><td>1/1</td><td>1</td><td>2</td><td>3</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-2</td></tr><tr><th scope="row">Peter Hemschemeier</th><td>9:25</td><td>0</td><td>0/0</td><td>0/1</td><td>0/0</td><td>0</td><td>3</td><td>3</td><td>2</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-8</td></tr><tr><th scope="row">Timo Lanmüller</th><td>2:02</td><td>0</td><td>0/0</td><td>0/1</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><th scope="row">Armaan Franklin</th><td>24:18</td><td>17</td><td>8/12</td><td>0/2</td><td>1/1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>4</td><td>-4</td></tr><tr><th scope="row">Matt Lewis</th><td>31:54</td><td>14</td><td>2/3</td><td>3/7</td><td>1/2</td><td>2</td><td>1</td><td>3</td><td>0</td><td>3</td><td>0</td><td>0</td><td>2</td><td>-11</td></tr><tr><th scope="row">Kihei Clark</th><td>16:31</td><td>0</td><td>0/2</td><td>0/1</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>2</td><td>0</td><td>3</td><td>3</td><td>—</td></tr><tr><th scope="row">Justice Sueing</th><td>20:32</td><td>8</td><td>3/6</td><td>0/1</td><td>2/2</td><td>2</td><td>5</td><td>7</td><td>0</td><td>2</td><td>0</td><td>3</td><td>2</td><td>-8</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [Alba Berlin: ALBA schlägt Vechta vor toller Atmosphäre in der Max-Schmeling-Halle](https://www.albaberlin.de/news/details/alba-schlaegt-vechta-vor-toller-atmosphaere-in-der-max-schmeling-halle)
+- [Nordkurier: Alba Berlin gewinnt klar gegen Rasta Vechta](https://www.nordkurier.de/regional/brandenburg/alba-berlin-gewinnt-klar-gegen-rasta-vechta-5100976)
+- [Rasta Vechta: "ALLES ODER NICHTS“: MITTWOCH RASTAs ENDSPIEL IM DOME!](https://www.rasta-vechta.de/news/alles-oder-nichts-mittwoch-rastas-endspiel-im-dome)
+- [Rasta Vechta: KUHSE ÜBERRAGEND: RASTA ERREICHT PLAY-INS!](https://www.rasta-vechta.de/news/kuhse-uberragend-rasta-erreicht-play-ins)
+- [Rasta Vechta: WEIHNACHTSSPIEL: RASTA "AM ZWEITEN“ GEGEN DEN FÜNFTEN!](https://www.rasta-vechta.de/news/weihnachtsspiel-rasta-am-zweiten-gegen-den-funften)
+- [Telekom Baskets Bonn: BCL: Entscheidungsspiel in Porto um das Heimrecht in den Play-Ins](https://www.telekom-baskets-bonn.de/presse/newsarchiv/bcl-entscheidungsspiel-in-porto-um-das-heimrecht-in-den-play-ins)
+- [easyCredit BBL (official): EuropapokalUlm trifft auf Andrea Trinchieri und PAOK / Frankfurt auf Teneriffa gegen Jaka Lakovic / Wie geht es für Bonn und Vechta weiter?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/ulm-trifft-auf-andrea-trinchieri-und-paok-frankfurt-auf-teneriffa-gegen-jaka-lakovic-wie-geht-es-fuer-bonn-und-vechta-weiter)
+- [easyCredit BBL (official): VorberichteVechtas Tommy Kuhse gegen Bonns Grayson Murphy: Welcher Assist-König führt sein Team zum Sieg?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/vechtas-tommy-kuhse-gegen-bonns-grayson-murphy-welcher-assist-koenig-fuehrt-sein-team-zum-sieg)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006824)
+
+## European Cups
+
+### Rostock Seawolves host struggling Braunschweig Löwen
+
+The Rostock Seawolves, who have won six games in a row, will host the struggling Braunschweig Löwen, who are seeking their fourth win of the season. The Löwen have lost ten games in a row and are still trying to recover from a good start to the season, which saw them win three of their first three games. In their previous meeting, Braunschweig won 83-82 on September 27. Devin Askew has been a key player for Braunschweig, averaging 14.1 points and 2.7 assists per game, while TJ Crockett has been a major contributor to Rostock's success, averaging 16.4 points and 3.2 assists per game. The Seawolves have been impressive, outscoring Braunschweig 89.3-83.2, shooting 45.9-43.1 from the field, and grabbing more rebounds and assists. Rostock's defense has also been strong, allowing fewer turnovers than Braunschweig.
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteDuell der Gegensätze: Seriensieger Rostock empfängt Serienverlierer Braunschweig](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/duell-der-gegensaetze-seriensieger-rostock-empfaengt-serienverlierer-braunschweig)
+
+### Löwen Braunschweig Sign Kristupas Žemaitis for BBL Season
+
+The Basketball Löwen Braunschweig have strengthened their backcourt with the signing of Kristupas Žemaitis, a 30-year-old Lithuanian national team player. Žemaitis comes from EuroCup team Neptunas Kleipeda and has signed a contract with the Löwen until the end of the 2026/27 easyCredit BBL season. Žemaitis has international experience, having played 66 EuroCup games, and has also played in the first Lithuanian league (LKL) for teams such as Dzukija Alytus, Lietkabelis Panevezys, and the Wolves Vilnius. He has also played abroad in Turkey and Italy, and has been a regular member of the Lithuanian national team since 2022. Žemaitis is expected to bring structure and calm to the Löwen's game with his high level of playmaking and defensive skills, and his 1.91 meters in height will be an asset in defending against opposing point guards.
+
+Sources:
+
+- [Basketball Loewen Braunschweig: Löwen verstärken sich mit litauischem Nationalspieler Kristupas Žemaitis](https://www.basketball-loewen.de/loewen-verstaerken-sich-mit-litauischem-nationalspieler-kristupas-zemaitis)
+
+### FC Bayern Munich faces Hagen in crucial BBL match
+
+FC Bayern Munich is set to face Hagen in a crucial match in the easyCredit BBL. The Bavarians are currently leading the table, while Hagen is struggling to avoid relegation. Hagen's fans are optimistic about their team's chances, citing their recent performance against ALBA Berlin in the cup, where they managed to score 112 points despite missing key players. However, Hagen's defense has been a concern, and Bayern's coach Chris Harris is hoping for an emotional compensation to make up for their defensive weaknesses. The match will feature a showdown between Bayern's Patricio Garino and Hagen's forward, with Garino bringing his international experience from the NBA and EuroLeague to the table. Bayern has been struggling in the EuroLeague, losing their last match against Olympiakos Piräus 71-94. Meanwhile, Hagen's recent match against Bamberg ended in a 84-98 loss. The match between Bayern and Hagen is expected to be a close one, with both teams looking to gain an advantage in the standings.
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteGoliath erneut beim David: Bleibt Bayern in Duellen mit Hagen weiter ungeschlagen?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/goliath-erneut-beim-david-bleibt-bayern-in-duellen-mit-hagen-weiter-ungeschlagen)
+
+### Ludwigsburg and Frankfurt clash in top-four showdown
+
+MHP RIESEN Ludwigsburg have moved up the standings with an 87-72 win over Hamburg, overtaking SKYLINERS Frankfurt, who lost to Bonn in overtime. Frankfurt, however, can boast four consecutive wins in the BKT EuroCup. The two teams are separated by just one win, with Ludwigsburg sitting at 8-4 and Frankfurt at 7-4. The matchup features two of the league's top scorers, with Frankfurt's Judah Mintz averaging 17.4 points per game and Ludwigsburg's Ish Leggett averaging 17.2 points. Both guards have been consistent, with Leggett scoring in double digits in 12 of 13 games and Mintz doing so in 23 of 24 games. The two players have different strengths, with Leggett excelling from outside (40.4% 3P%) and Mintz distributing more assists (4.0 APG) but also turning the ball over more often (3.4 TPG).
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteBeim Duell zweier Playoff-Aspiranten: Ludwigsburgs Ish Leggett oder Frankfurts Judah Mintz – wer wirft sein Team zum Sieg?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/beim-duell-zweier-playoff-aspiranten-ludwigsburgs-ish-leggett-oder-frankfurts-judah-mintz-wer-wirft-sein-team-zum-sieg)
+
+## Around the League
+
+### Rostock Seawolves Host Braunschweig in Christmas Basketball Matchup
+
+The Rostock Seawolves will host the Basketball Löwen Braunschweig on December 26th at 15:00 Uhr in their fourth consecutive Christmas Day Bundesliga match. The Seawolves, who have won six consecutive BBL games, are second in the table, while Braunschweig is in last place after a strong start to the season was followed by ten consecutive losses. Braunschweig, who were relegated last season but earned a wildcard for the 2026/27 season, are hoping to turn their form around with the addition of Lithuanian national player Kristupas Žemaitis. The Seawolves are still looking for revenge after losing to Braunschweig 82:83 in their previous meeting, and coach Przemyslaw Frasunkiewicz warns that Braunschweig is a physically strong team with a mix of good shooters and big men who can also play as playmakers.
+
+Sources:
+
+- [Rostock Seawolves: w.Holz-Weihnachtsspiel gegen Braunschweig](https://www.seawolves.de/w-holz-weihnachtsspiel-gegen-braunschweig)
