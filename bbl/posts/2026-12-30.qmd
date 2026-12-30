@@ -1,0 +1,90 @@
+---
+title: "BBL Daily - 30 December 2026"
+date: 2026-12-30
+categories: [bbl]
+lang: en
+---
+
+## Games
+
+### Gladiators Trier crush Syntainics MBC in 106:84 win
+
+*Played Tuesday, 29 December 2026* *(updated with new sources)*
+
+Syntainics MBC suffered a 106:84 defeat at the hands of VET-CONCEPT Gladiators Trier on December 29, 2026. The game was a one-sided affair, with the Gladiators taking a 35:56 lead into the second half. DeLonnie Hunt led the scoring for Syntainics MBC with 21 points, while Jure Planinic added 13. For the Gladiators, the win marked a strong finish to the year, with the team having won 27 of 52 games in 2026. The loss was Syntainics MBC's seventh of the season and their second in a row, following a 84:106 defeat in their previous game. The team had been on a positive note earlier in the year, with a 4-9 record in the easyCredit BBL.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>VET-CONCEPT Gladiators Trier 106–84 SYNTAINICS MBC</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">VET-CONCEPT Gladiators Trier</th><td>29</td><td>27</td><td>26</td><td>24</td><td>106</td></tr><tr><th scope="row">SYNTAINICS MBC</th><td>15</td><td>20</td><td>22</td><td>27</td><td>84</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">VET-CONCEPT Gladiators Trier</th><td>39/65</td><td>14/29</td><td>14/17</td><td>28</td><td>29</td><td>5</td><td>4</td><td>11</td><td>19</td></tr><tr><th scope="row">SYNTAINICS MBC</th><td>33/66</td><td>9/23</td><td>9/11</td><td>29</td><td>21</td><td>4</td><td>4</td><td>16</td><td>20</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>VET-CONCEPT Gladiators Trier</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="VET-CONCEPT Gladiators Trier player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="VET-CONCEPT Gladiators Trier player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Marco Hollersbacher</th><td>18:16</td><td>4</td><td>2/4</td><td>0/1</td><td>0/0</td><td>0</td><td>4</td><td>4</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>9</td></tr><tr><th scope="row">Marten Linßen</th><td>14:03</td><td>10</td><td>1/5</td><td>1/1</td><td>5/6</td><td>2</td><td>1</td><td>3</td><td>1</td><td>1</td><td>0</td><td>1</td><td>4</td><td>2</td></tr><tr><th scope="row">Behnam Yakhchali Dehkordi</th><td>8:44</td><td>5</td><td>0/0</td><td>1/3</td><td>2/2</td><td>0</td><td>1</td><td>1</td><td>3</td><td>0</td><td>0</td><td>0</td><td>2</td><td>11</td></tr><tr><th scope="row">Clay Guillozet</th><td>18:30</td><td>21</td><td>6/7</td><td>3/4</td><td>0/0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>0</td><td>0</td><td>1</td><td>3</td><td>18</td></tr><tr><th scope="row">Maik Zirbes</th><td>6:41</td><td>4</td><td>1/1</td><td>0/0</td><td>2/3</td><td>0</td><td>2</td><td>2</td><td>0</td><td>0</td><td>0</td><td>2</td><td>1</td><td>-2</td></tr><tr><th scope="row">Jordan Roland</th><td>22:17</td><td>15</td><td>3/3</td><td>3/6</td><td>0/0</td><td>0</td><td>2</td><td>2</td><td>6</td><td>1</td><td>1</td><td>4</td><td>2</td><td>4</td></tr><tr><th scope="row">Eli Brooks</th><td>16:33</td><td>2</td><td>0/1</td><td>0/0</td><td>2/2</td><td>0</td><td>1</td><td>1</td><td>8</td><td>2</td><td>0</td><td>0</td><td>2</td><td>6</td></tr><tr><th scope="row">Austin Crowley</th><td>17:53</td><td>8</td><td>1/1</td><td>2/4</td><td>0/0</td><td>0</td><td>3</td><td>3</td><td>2</td><td>0</td><td>1</td><td>0</td><td>0</td><td>10</td></tr><tr><th scope="row">Bennet Hundt</th><td>16:47</td><td>3</td><td>0/0</td><td>1/3</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-1</td></tr><tr><th scope="row">Justin Simon</th><td>19:16</td><td>14</td><td>3/5</td><td>2/2</td><td>2/2</td><td>0</td><td>3</td><td>3</td><td>2</td><td>1</td><td>0</td><td>0</td><td>1</td><td>18</td></tr><tr><th scope="row">Moritz Krimmer</th><td>21:44</td><td>7</td><td>2/2</td><td>1/4</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>13</td></tr><tr><th scope="row">Ejiofor Onu</th><td>19:16</td><td>13</td><td>6/7</td><td>0/1</td><td>1/2</td><td>0</td><td>2</td><td>2</td><td>0</td><td>0</td><td>2</td><td>1</td><td>0</td><td>22</td></tr></tbody></table></div>
+<p><strong>SYNTAINICS MBC</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="SYNTAINICS MBC player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="SYNTAINICS MBC player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Spencer Reaves</th><td>23:16</td><td>12</td><td>2/5</td><td>2/5</td><td>2/2</td><td>0</td><td>1</td><td>1</td><td>3</td><td>0</td><td>0</td><td>1</td><td>1</td><td>-15</td></tr><tr><th scope="row">Kresimir Nikic</th><td>15:32</td><td>4</td><td>2/3</td><td>0/0</td><td>0/0</td><td>3</td><td>1</td><td>4</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>-10</td></tr><tr><th scope="row">Collin Welp</th><td>17:09</td><td>3</td><td>0/2</td><td>1/3</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>3</td><td>-12</td></tr><tr><th scope="row">Jure Planinic</th><td>22:05</td><td>13</td><td>5/7</td><td>1/2</td><td>0/0</td><td>1</td><td>1</td><td>2</td><td>1</td><td>0</td><td>0</td><td>3</td><td>3</td><td>-10</td></tr><tr><th scope="row">Anthony Gaines</th><td>23:33</td><td>4</td><td>2/3</td><td>0/1</td><td>0/0</td><td>0</td><td>3</td><td>3</td><td>2</td><td>0</td><td>2</td><td>2</td><td>2</td><td>-13</td></tr><tr><th scope="row">Vuk Radojicic</th><td>11:43</td><td>10</td><td>2/4</td><td>1/2</td><td>3/3</td><td>1</td><td>3</td><td>4</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>-9</td></tr><tr><th scope="row">Gabriel de Oliveira</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">DeLonnie Hunt</th><td>26:34</td><td>24</td><td>9/13</td><td>1/2</td><td>3/4</td><td>0</td><td>2</td><td>2</td><td>8</td><td>3</td><td>0</td><td>1</td><td>4</td><td>-13</td></tr><tr><th scope="row">Borisa Simanic</th><td>25:14</td><td>5</td><td>1/1</td><td>1/2</td><td>0/0</td><td>2</td><td>5</td><td>7</td><td>1</td><td>0</td><td>1</td><td>2</td><td>2</td><td>-12</td></tr><tr><th scope="row">Kostja Mushidi</th><td>19:30</td><td>8</td><td>1/3</td><td>2/4</td><td>0/0</td><td>0</td><td>2</td><td>2</td><td>4</td><td>0</td><td>0</td><td>1</td><td>2</td><td>-3</td></tr><tr><th scope="row">Petar Popovic</th><td>15:24</td><td>1</td><td>0/2</td><td>0/2</td><td>1/2</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>1</td><td>2</td><td>-13</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [MDR (ARD): Basketball | BBL: Science City Jena jubelt - Syntainics MBC chancenlos](https://www.mdr.de/sport/basketball/BBL-Syntainics-mbc-science-city-jena,bbl-mbc-scj-100.html)
+- [Phoenix Hagen: Endlich wieder NRW-Derby: Phoenix gastiert auf dem Hardtberg](https://www.phoenix-hagen.de/endlich-wieder-nrw-derby-phoenix-gastiert-auf-dem-hardtberg)
+- [Syntainics MBC: Wölfe beenden erfolgreiches Jahr mit einer Enttäuschung](https://syntainics-mbc.de/woelfe-beenden-erfolgreiches-jahr-mit-einer-enttaeuschung)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006956)
+
+### Hamburg Seeks Second Road Win at Braunschweig
+
+*Played Wednesday, 30 December 2026*
+
+Veolia Towers Hamburg will look to build on their recent success when they visit the Basketball Löwen Braunschweig on December 30. Hamburg has been on a roll, with three players - Kenneth Ogbe, Mathys Kangudia, and Jahvon Blair - combining for 75 of their 95 points in their last game against ALBA Berlin. The team has also shown improvement in two areas of concern, with 13 ball losses and 44 rebounds, including 16 on the offensive board. Braunschweig, on the other hand, has struggled at home, winning only two of their eight games. Hamburg's coach, Benka Barloschky, is focused on the upcoming challenge, saying that his team must maintain their energy and determination to succeed.
+
+Sources:
+
+- [Veolia Towers Hamburg: Mit Weihnachtsschwung in die Löwenhöhle](https://www.hamburgtowers.de/news/mit-weihnachtsschwung-in-die-loewenhoehle)
+
+### Bonn Hosts Hagen in First NRW-Derby in Over 10 Years
+
+*Played Wednesday, 30 December 2026*
+
+The Telekom Baskets Bonn will host the Phoenix Hagen on December 30, 2026, in the first NRW-Derby in over 10 years. The game is scheduled to tip off at 20:00 UTC. The Baskets' head coach, Marko Stankovic, warned that Hagen plays dynamic basketball with a lot of movement without the ball and that they need to be careful with the team's playmaker, Krutwig. Hagen has been on a roll, beating the FC Bayern München 93:91 in their last game and reaching the quarterfinals of the Pokal. The Baskets, on the other hand, have struggled with consistency, often playing good basketball for only short periods. Stankovic emphasized the importance of every player contributing to the team's success, not just through scoring. The last meeting between the two teams was in 2016, with the Baskets winning 95:85, but the game was later annulled due to Hagen's insolvency.
+
+Sources:
+
+- [Phoenix Hagen: Vor dem NRW-Derby: Schmidt und Pallmann im Doppel-Interview](https://www.phoenix-hagen.de/vor-dem-nrw-derby-schmidt-und-pallmann-im-doppel-interview)
+- [Telekom Baskets Bonn: Erstes NRW-Derby nach über 10 Jahren: Bonn empfängt Hagen zum Jahresabschluss](https://www.telekom-baskets-bonn.de/presse/newsarchiv/erstes-nrw-derby-nach-ueber-10-jahren-bonn-empfaengt-hagen-zum-jahresabschluss)
+
+## Around the League
+
+### Phoenix Hagen Reflects on 2026 Season and Upcoming NRW Derby
+
+Phoenix Hagen's Bjarne Kraushaar looks back on the 2026 season, highlighting two key games: a 93:91 win over FC Bayern Basketball and the upcoming NRW Derby against Telekom Baskets Bonn on December 30, 2026. Kraushaar also mentions Grayson Murphy, who played for Phoenix in the 2022/2023 season. The team's documentary about their BBL promotion and the history of basketball in Hagen is also mentioned, with a crowdfunding campaign underway for the film's premiere on February 6, 2027.
+
+Sources:
+
+- [Phoenix Hagen: Podcast: Zwischen Bayern, Bonn und mehr Sport](https://www.phoenix-hagen.de/podcast-zwischen-bayern-bonn-und-mehr-sport)
+
+### Rostock Seawolves Break Visitor Record with Over 100,000 Fans in 2026
+
+The Rostock Seawolves have broken their visitor record in 2026, with over 100,000 fans attending their home games in the StadtHalle Rostock. According to André Jürgens, chairman of the Rostock Seawolves, this is a testament to the exceptional basketball enthusiasm in Rostock and the surrounding region. The team has been based in the StadtHalle Rostock since the 2015/2016 season, and has since developed into a successful story that extends beyond the borders of Mecklenburg-Vorpommern. The partnership between the Seawolves and inRostock GmbH, which has been providing the team with a home since more than a decade, has also grown steadily. Oliver Fudickar, managing director of inRostock GmbH, congratulated the Seawolves on their achievement and expressed his enthusiasm for the continuation of their partnership.
+
+Sources:
+
+- [Rostock Seawolves: Besucherrekord 2026: 100.000 Fans bei den Heimspielen](https://www.seawolves.de/besucherrekord-2026-100-000-fans-bei-den-heimspielen)
+
+### Telekom Baskets Bonn and Phoenix Hagen to Meet in NRW Derby
+
+The Telekom Baskets Bonn and Phoenix Hagen will face each other in the first NRW Derby in over 10 years on December 30, 2026. The game will take place at the Telekom Dome, and both teams have been waiting for this matchup for a long time. For Simon Pallmann and Martin Schmidt, the game will be a premiere in their current roles as club managers. In a recent interview, Pallmann and Schmidt discussed the importance of the derby and the exchange of ideas between the two teams. They emphasized the value of a mix of old and new perspectives in developing the sport and strengthening basketball in Germany. The two teams have a long history, and the game is expected to be a highly anticipated event.
+
+Sources:
+
+- [Telekom Baskets Bonn: "Derbys haben eine enorme Bedeutung"](https://www.telekom-baskets-bonn.de/presse/newsarchiv/derbys-haben-eine-enorme-bedeutung)
+
+### Alba Berlin Clinches Third Win Over Freiburg This Season
+
+Alba Berlin secured their third win over Freiburg this season with a 78-65 victory in the last game of the year 2026. The win brought Alba back to level with BC Marburg in the DBBL table. Deeshyra Thomas led the scoring with 21 points, while Fanta Gassama added 17 points. Océane Monpierre stood out with 5 rebounds, 8 assists, and 6 steals. Alba played without Leoni Kreyenfeld and Nina Rosemeyer, who had moved to Italy. Eda Karabacak replaced them in the lineup under coach Cristo Cabrera. Freiburg had hoped for a better start, but Alba dominated the game, leading by as much as 38-23 at halftime. Although Freiburg fought back, they were unable to threaten Alba's lead in the final minutes.
+
+Sources:
+
+- [Alba Berlin: Jahresenderfolg! Dritter Sieg gegen Freiburg in dieser Saison für ALBA](https://www.albaberlin.de/news/details/jahresenderfolg-dritter-sieg-gegen-freiburg-in-dieser-saison-fuer-alba)
