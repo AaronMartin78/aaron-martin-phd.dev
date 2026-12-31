@@ -11,7 +11,7 @@ My name is Aaron Martin and I hold a Ph.D. in Political Science from the Univers
 
 I am currently working as a Data Science consultant in Munich, learning how to use as many new tools as possible. I love basketball and music.
 
-I built this website to track some of my projects.
+I built this website to track some of my projects. Each section below shows what a project does; the last one shows how it is built and how I know it works.
 
 ::: {.home-cards}
 
@@ -27,7 +27,7 @@ My research articles, replication code, and downloadable Stata and CSV datasets.
 
 ::: {.home-card .home-card-bbl}
 ### [BBL Daily](bbl/index.qmd)
-An automated English-language digest of German professional basketball. The pipeline scrapes 27 websites, clusters the output around game reviews, and posts translated summaries with links to the original content.
+An automated English-language digest of German professional basketball. The pipeline reads 27 websites, groups the coverage by game, and publishes summaries with links to every source, alongside standings, team ratings and five-man lineups rebuilt from the official play-by-play.
 :::
 
 ::: {.home-card .home-card-fugazi}
@@ -40,9 +40,14 @@ Search published show metadata, explore setlists, and find recordings in the Dis
 An assistant for questions about my research, work history, and projects, with citations to the source material.
 :::
 
+::: {.home-card .home-card-engineering}
+### [How it is built](engineering/index.qmd)
+The pipelines, validation, tests and limits behind each project, one card per section, taken from the dated notes in my homelab vault.
 :::
 
-Currently, I am compiling a comprehensive, historical dataset on German basketball since 2000. My goal is to use machine learning models to predict various outcomes. As this project proceeds, I will continue updating this space.
+:::
+
+The German basketball dataset I set out to compile now reaches back to the 1998/99 season, with more than 9,000 games and 180,000 player box-score rows in a canonical database on my NAS. It feeds the daily newsletter, the dashboard, a random-forest forecaster that has posted live predictions since October 2026, and a twice-daily post to X. The forecaster is scored every week against the results and against an Elo baseline, and the numbers are on the [How it is built](engineering/index.qmd) page, including the ones that are not flattering.
 
 ## Find me
 
