@@ -245,6 +245,78 @@ body::after {
   text-decoration: none;
 }
 
+/* Expandable project cards on the engineering page, in navbar order. */
+.build-card {
+  --card-accent: var(--site-accent-home);
+  --card-icon: var(--icon-home);
+  margin: 1rem 0;
+  border: 1px solid color-mix(in srgb, var(--card-accent) 45%, transparent);
+  border-left: 4px solid var(--card-accent);
+  border-radius: .25rem;
+  background: color-mix(in srgb, var(--card-accent) 4%, var(--site-paper));
+}
+
+.build-card-homelab { --card-accent: var(--site-accent-homelab); --card-icon: var(--icon-homelab); }
+.build-card-ask { --card-accent: var(--site-accent-ask); --card-icon: var(--icon-ask); }
+.build-card-publications { --card-accent: var(--site-accent-publications); --card-icon: var(--icon-publications); }
+.build-card-bbl { --card-accent: var(--site-accent-bbl); --card-icon: var(--icon-bbl); }
+.build-card-fugazi { --card-accent: var(--site-accent-fugazi); --card-icon: var(--icon-fugazi); }
+
+.build-card > summary {
+  display: flex;
+  align-items: center;
+  gap: .55em;
+  padding: .85rem 1.2rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--card-accent);
+  cursor: pointer;
+  list-style: none;
+}
+
+.build-card > summary::-webkit-details-marker { display: none; }
+
+.build-card > summary::before {
+  content: "";
+  flex: none;
+  width: 1.35em;
+  height: 1.35em;
+  background: var(--card-accent);
+  -webkit-mask: var(--card-icon) center / contain no-repeat;
+  mask: var(--card-icon) center / contain no-repeat;
+}
+
+.build-card > summary::after {
+  content: "+";
+  margin-inline-start: auto;
+  font-weight: 400;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--card-accent);
+}
+
+.build-card[open] > summary::after { content: "\2212"; }
+
+.build-card[open] > summary {
+  border-bottom: 1px solid color-mix(in srgb, var(--card-accent) 30%, transparent);
+}
+
+.build-card > :not(summary) {
+  margin-left: 1.2rem;
+  margin-right: 1.2rem;
+}
+
+.build-card > :nth-child(2) { margin-top: 1rem; }
+.build-card > :last-child { margin-bottom: 1rem; }
+
+.build-card h3 {
+  font-size: 1.05rem;
+  margin: 1.4rem 1.2rem .6rem;
+  color: var(--card-accent);
+}
+
+.build-card h3 .anchorjs-link { display: none; }
+
 /* Quarto appends an anchor link (#heading-id) to each heading; it would sit on top of the card link. */
 .home-card h3 .anchorjs-link {
   display: none;
