@@ -19,7 +19,7 @@ Run calendar and archive checks with `python scripts/test_bbl_archive.py`.
 
 Quarto website with the automated BBL Daily section. Editions arrive from the
 HUB pipeline on the `editions` branch; GitHub Actions validates and renders
-them, you approve the PR, merge to `main` deploys to GitHub Pages.
+them, merges the PR to `main` when the checks pass, and deploys to GitHub Pages.
 
 ## One-time setup (owner)
 
@@ -49,9 +49,9 @@ them, you approve the PR, merge to `main` deploys to GitHub Pages.
 - Pipeline: `python -m bbl_newsletter ... publish` commits
   `bbl/posts/<date>.qmd` to `editions` and pushes.
 - `edition-checks.yml`: validates every edition (frontmatter, structure,
-  citations, English, live links), renders the site, opens/refreshes a PR
-  to `main`. The PR is the manual approval gate.
-- Merging the PR triggers `deploy.yml`: render + deploy to Pages.
-
-Remove the approval gate later by enabling auto-merge on the PR or merging
-from the pipeline; not before the summaries have earned it.
+  citations, English, live links), renders the site, opens or refreshes a PR
+  to `main` and merges it. The checks are the gate: any failure before the
+  merge step fails the job loudly (owner decision 2026-10-23; the manual
+  morning merge was retired then).
+- The merge uses `GITHUB_TOKEN`, whose pushes do not trigger push workflows,
+  so the job dispatches `deploy.yml` explicitly: render + deploy to Pages.
