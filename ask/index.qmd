@@ -66,6 +66,8 @@ answers with citations from the retrieved material.
 If the embedded app does not load,
 [open it in its own tab](https://ask-aaron-201418184721.europe-west3.run.app/){target="_blank"}.
 
+::: {.panel-tabset}
+
 ## How it works
 
 Questions are classified into one of three routes (work history, my own
@@ -73,3 +75,58 @@ research, or the related literature), each backed by its own vector
 collection. Retrieved chunks are shown alongside every answer — tick "Show
 retrieved chunks" to see the passages it read and which route it took. The
 pipeline is Python, ChromaDB and Claude, deployed on Google Cloud Run.
+
+## Security measures
+
+A public chatbot backed by a paid model is a target for two things: running
+up the bill and making it say something it should not. These are the
+controls in the deployed app.
+
+**Spending caps**
+
+- Each visitor address gets 20 questions an hour, and the whole service
+  takes 150 an hour. The check runs before a question enters the queue, so
+  a refused question never reaches the model.
+- The visitor address is read from the entry that Cloud Run's front end
+  appends to the request, not from anything the browser can forge.
+- One question is answered at a time, with a waiting line of five. The
+  direct prediction endpoint is closed, so questions can only come through
+  the validated chat route.
+- Cloud Run never runs more than one instance and scales to zero when idle.
+  A flood cannot multiply the service.
+- Answers come from Claude Haiku with a 500-token ceiling; the routing and
+  rewrite calls are capped at 5 and 100 tokens. A question costs a fraction
+  of a cent.
+
+**Bounded input**
+
+- Questions are cut at 1,000 characters.
+- The conversation history is sent by the browser and could be forged, so
+  the server keeps only the last six turns, trims each to 2,000 characters
+  and drops anything that is not a plain user or assistant turn.
+- File uploads are refused: the app has no file inputs, and the upload
+  limit is set to 1 KB because Cloud Run's temporary storage lives in RAM.
+
+**Secrets and surface**
+
+- The Anthropic key is held in Google Secret Manager and injected at
+  start-up. It is in neither the container image nor the repository.
+- Internal errors go to the server logs, never to the visitor.
+- The three vector collections are built offline and baked into the image
+  as read-only data. Nothing a visitor types can change the knowledge base.
+- The model has no tools. It can only read the passages retrieved for the
+  question and write an answer.
+
+**Grounded answers**
+
+- Each route has its own system prompt that restricts the answer to the
+  retrieved passages, forbids invented facts and keeps file names and paths
+  out of the reply.
+- If retrieval finds nothing relevant, the assistant says so and points to
+  my email instead of guessing.
+
+These are abuse and cost controls, not a guarantee of perfect answers. A
+determined prompt can still coax an odd reply, but it cannot reach anything
+beyond the retrieved text, and it cannot cost more than the caps allow.
+
+:::
