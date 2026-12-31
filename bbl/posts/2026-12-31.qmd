@@ -1,0 +1,191 @@
+---
+title: "BBL Daily - 31 December 2026"
+date: 2026-12-31
+categories: [bbl]
+lang: en
+---
+
+## Games
+
+### Veolia Towers Hamburg crush Löwen Braunschweig 74:91
+
+*Played Wednesday, 30 December 2026* *(updated with new sources)*
+
+The Veolia Towers Hamburg secured their second away win of the season with a 74:91 victory over the Basketball Löwen Braunschweig. The Löwen struggled to find an offensive rhythm from the start, with the Towers' switch defense causing them significant problems. Kristupas Žemaitis made his debut for the Löwen, providing seven assists, but it was not enough to overcome the Towers' strong performance. The Löwen's rebounding issues and a slump in the third quarter contributed to their defeat. The Towers, meanwhile, had three players score in double figures, with Kenneth Ogbe leading the way with 29 points. The win marked the Towers' second consecutive victory and secured a successful end to the year for the team. They will now focus on their next game against Bamberg on January 2.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>Basketball Löwen Braunschweig 74–91 Veolia Towers Hamburg</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">Basketball Löwen Braunschweig</th><td>23</td><td>13</td><td>21</td><td>17</td><td>74</td></tr><tr><th scope="row">Veolia Towers Hamburg</th><td>25</td><td>15</td><td>30</td><td>21</td><td>91</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">Basketball Löwen Braunschweig</th><td>26/64</td><td>8/27</td><td>14/20</td><td>36</td><td>17</td><td>8</td><td>5</td><td>15</td><td>24</td></tr><tr><th scope="row">Veolia Towers Hamburg</th><td>29/69</td><td>15/39</td><td>18/25</td><td>46</td><td>11</td><td>11</td><td>5</td><td>16</td><td>18</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>Basketball Löwen Braunschweig</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Basketball Löwen Braunschweig player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Basketball Löwen Braunschweig player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Ferdinand Zylka</th><td>27:21</td><td>12</td><td>3/7</td><td>1/4</td><td>3/3</td><td>0</td><td>2</td><td>2</td><td>1</td><td>5</td><td>0</td><td>2</td><td>1</td><td>-4</td></tr><tr><th scope="row">Chip Flanigan</th><td>14:59</td><td>0</td><td>0/1</td><td>0/2</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-9</td></tr><tr><th scope="row">Benjamin Schröder</th><td>10:51</td><td>4</td><td>1/2</td><td>0/0</td><td>2/4</td><td>0</td><td>3</td><td>3</td><td>1</td><td>0</td><td>1</td><td>0</td><td>2</td><td>-6</td></tr><tr><th scope="row">Leonhard Laar</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Eddy Edigin Jr</th><td>19:05</td><td>5</td><td>2/4</td><td>0/0</td><td>1/2</td><td>2</td><td>5</td><td>7</td><td>1</td><td>0</td><td>2</td><td>1</td><td>4</td><td>-8</td></tr><tr><th scope="row">Gian Aydinoglu</th><td>12:22</td><td>5</td><td>1/2</td><td>1/3</td><td>0/0</td><td>0</td><td>2</td><td>2</td><td>1</td><td>0</td><td>0</td><td>1</td><td>3</td><td>-1</td></tr><tr><th scope="row">Felipe Haase Thiers</th><td>19:42</td><td>9</td><td>1/4</td><td>1/2</td><td>4/4</td><td>4</td><td>2</td><td>6</td><td>1</td><td>0</td><td>0</td><td>2</td><td>2</td><td>-7</td></tr><tr><th scope="row">Zaba  Bangala</th><td>19:56</td><td>12</td><td>6/8</td><td>0/0</td><td>0/3</td><td>0</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td><td>1</td><td>2</td><td>-4</td></tr><tr><th scope="row">Devin Askew</th><td>21:44</td><td>14</td><td>2/5</td><td>2/7</td><td>4/4</td><td>0</td><td>3</td><td>3</td><td>2</td><td>1</td><td>0</td><td>3</td><td>3</td><td>-15</td></tr><tr><th scope="row">Tajh Green</th><td>17:06</td><td>2</td><td>1/1</td><td>0/1</td><td>0/0</td><td>2</td><td>1</td><td>3</td><td>1</td><td>0</td><td>0</td><td>2</td><td>5</td><td>-11</td></tr><tr><th scope="row">Sheldon Edwards</th><td>14:59</td><td>9</td><td>0/2</td><td>3/7</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>0</td><td>1</td><td>0</td><td>-15</td></tr><tr><th scope="row">Kristupas Zemaitis</th><td>21:55</td><td>2</td><td>1/1</td><td>0/1</td><td>0/0</td><td>0</td><td>2</td><td>2</td><td>7</td><td>0</td><td>1</td><td>1</td><td>1</td><td>-5</td></tr></tbody></table></div>
+<p><strong>Veolia Towers Hamburg</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Veolia Towers Hamburg player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Veolia Towers Hamburg player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Osaro Rich Igbineweka</th><td>25:39</td><td>18</td><td>4/6</td><td>3/8</td><td>1/2</td><td>4</td><td>1</td><td>5</td><td>0</td><td>2</td><td>0</td><td>2</td><td>3</td><td>13</td></tr><tr><th scope="row">Kenneth Ogbe</th><td>27:41</td><td>15</td><td>1/2</td><td>4/6</td><td>1/2</td><td>2</td><td>1</td><td>3</td><td>1</td><td>0</td><td>1</td><td>1</td><td>2</td><td>11</td></tr><tr><th scope="row">Nelson Jamal Martin</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Emil Marshall</th><td>12:41</td><td>5</td><td>0/0</td><td>1/2</td><td>2/2</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>5</td></tr><tr><th scope="row">Nicolas Pavrette</th><td>28:56</td><td>6</td><td>2/7</td><td>0/0</td><td>2/4</td><td>5</td><td>7</td><td>12</td><td>0</td><td>2</td><td>2</td><td>3</td><td>1</td><td>12</td></tr><tr><th scope="row">Mathys Kangudia</th><td>29:23</td><td>19</td><td>1/1</td><td>4/10</td><td>5/5</td><td>0</td><td>1</td><td>1</td><td>2</td><td>1</td><td>0</td><td>2</td><td>4</td><td>24</td></tr><tr><th scope="row">David Muenkat</th><td>26:36</td><td>15</td><td>4/7</td><td>1/2</td><td>4/7</td><td>4</td><td>9</td><td>13</td><td>4</td><td>4</td><td>1</td><td>1</td><td>2</td><td>16</td></tr><tr><th scope="row">Fiete Meinberg</th><td>1:31</td><td>0</td><td>0/1</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><th scope="row">Danny Egbe</th><td>2:36</td><td>0</td><td>0/0</td><td>0/1</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-3</td></tr><tr><th scope="row">Juwan Gary</th><td>20:57</td><td>4</td><td>1/3</td><td>0/2</td><td>2/2</td><td>0</td><td>4</td><td>4</td><td>3</td><td>1</td><td>0</td><td>2</td><td>2</td><td>3</td></tr><tr><th scope="row">Jahvon Henry-Blair</th><td>24:00</td><td>9</td><td>1/3</td><td>2/8</td><td>1/1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>3</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [Basketball Loewen Braunschweig: Rostock-Schwung verpufft: Niederlage zum Jahresende](https://www.basketball-loewen.de/rostock-schwung-verpufft-niederlage-zum-jahresende)
+- [Veolia Towers Hamburg: Mit Weihnachtsschwung in die Löwenhöhle](https://www.hamburgtowers.de/news/mit-weihnachtsschwung-in-die-loewenhoehle)
+- [Veolia Towers Hamburg: Towers stutzen Löwen die Mähne](https://www.hamburgtowers.de/news/towers-stutzen-loewen-die-maehne)
+- [easyCredit BBL (official): Nachberichte91:74-Sieg: Souveräne Towers entkommen dem Keller und verschärfen Braunschweigs Lage](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/9174-sieg-souveraene-towers-entkommen-dem-keller-und-verschaerfen-braunschweigs-lage)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006960)
+
+### Bonn Win Thrilling NRW Derby 90:74
+
+*Played Wednesday, 30 December 2026* *(updated with new sources)*
+
+The Telekom Baskets Bonn won their first NRW derby in over 10 years, defeating Phoenix Hagen 90:74 in a thrilling match on December 30, 2026. John-Michael Wright led the scoring with 21 points, while Alijah Comithier added 19 and Joel Aminu contributed 18. The Baskets dominated the final quarter, winning 31:14 to secure the win. The team's captain, Michael Kessens, grabbed 10 rebounds, and Grayson Murphy dished out 10 assists. The win marked the eighth home victory for the Baskets in the current season. The team will next face the Rostock Seawolves on January 2, 2027, before hosting Igokea m:tel in the Basketball Champions League Play-In game on January 5, 2027.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>Telekom Baskets Bonn 90–74 Phoenix Hagen</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">Telekom Baskets Bonn</th><td>24</td><td>17</td><td>18</td><td>31</td><td>90</td></tr><tr><th scope="row">Phoenix Hagen</th><td>21</td><td>25</td><td>14</td><td>14</td><td>74</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">Telekom Baskets Bonn</th><td>31/74</td><td>9/29</td><td>19/23</td><td>44</td><td>13</td><td>9</td><td>2</td><td>11</td><td>19</td></tr><tr><th scope="row">Phoenix Hagen</th><td>26/56</td><td>13/36</td><td>9/14</td><td>33</td><td>14</td><td>6</td><td>3</td><td>18</td><td>20</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>Telekom Baskets Bonn</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Telekom Baskets Bonn player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Telekom Baskets Bonn player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Joel Aminu</th><td>24:50</td><td>18</td><td>3/5</td><td>3/7</td><td>3/4</td><td>4</td><td>2</td><td>6</td><td>0</td><td>1</td><td>0</td><td>0</td><td>3</td><td>14</td></tr><tr><th scope="row">Michael Kessens</th><td>18:57</td><td>6</td><td>3/8</td><td>0/0</td><td>0/0</td><td>5</td><td>5</td><td>10</td><td>0</td><td>0</td><td>1</td><td>3</td><td>2</td><td>9</td></tr><tr><th scope="row">Jeff Garrett Jr.</th><td>22:46</td><td>11</td><td>3/5</td><td>1/4</td><td>2/2</td><td>1</td><td>3</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>14</td></tr><tr><th scope="row">Melvin Jostmann</th><td>7:31</td><td>0</td><td>0/1</td><td>0/0</td><td>0/2</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-2</td></tr><tr><th scope="row">Alijah Comithier</th><td>20:33</td><td>19</td><td>5/7</td><td>1/4</td><td>6/7</td><td>3</td><td>2</td><td>5</td><td>1</td><td>2</td><td>0</td><td>2</td><td>1</td><td>8</td></tr><tr><th scope="row">Grayson Murphy</th><td>25:21</td><td>7</td><td>2/5</td><td>1/3</td><td>0/0</td><td>1</td><td>3</td><td>4</td><td>10</td><td>4</td><td>1</td><td>2</td><td>3</td><td>14</td></tr><tr><th scope="row">Kenan Reinhart</th><td>0:23</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Patrick Heckmann</th><td>17:14</td><td>2</td><td>0/1</td><td>0/2</td><td>2/2</td><td>0</td><td>2</td><td>2</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>2</td></tr><tr><th scope="row">John-Michael Wright</th><td>25:01</td><td>21</td><td>3/7</td><td>3/7</td><td>6/6</td><td>0</td><td>4</td><td>4</td><td>1</td><td>1</td><td>0</td><td>1</td><td>3</td><td>14</td></tr><tr><th scope="row">Leon Kratzer</th><td>13:32</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>2</td><td>2</td><td>1</td><td>0</td><td>0</td><td>0</td><td>4</td><td>9</td></tr><tr><th scope="row">Aleksa Kovacevic</th><td>11:48</td><td>4</td><td>2/4</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>-5</td></tr><tr><th scope="row">Marcus Foster</th><td>12:04</td><td>2</td><td>1/2</td><td>0/2</td><td>0/0</td><td>1</td><td>2</td><td>3</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>3</td></tr></tbody></table></div>
+<p><strong>Phoenix Hagen</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Phoenix Hagen player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Phoenix Hagen player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Tim Uhlemann</th><td>8:26</td><td>0</td><td>0/0</td><td>0/1</td><td>0/0</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>2</td><td>4</td><td>—</td></tr><tr><th scope="row">Bjarne Kraushaar</th><td>21:27</td><td>4</td><td>0/0</td><td>1/3</td><td>1/2</td><td>0</td><td>1</td><td>1</td><td>4</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-4</td></tr><tr><th scope="row">Marvin Omonigho Omuvwie</th><td>13:59</td><td>6</td><td>1/2</td><td>1/3</td><td>1/2</td><td>0</td><td>3</td><td>3</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>-4</td></tr><tr><th scope="row">Marcus Graves</th><td>24:47</td><td>6</td><td>1/3</td><td>1/6</td><td>1/2</td><td>0</td><td>1</td><td>1</td><td>3</td><td>0</td><td>0</td><td>3</td><td>3</td><td>-13</td></tr><tr><th scope="row">Fabian Bleck</th><td>11:38</td><td>3</td><td>1/1</td><td>0/1</td><td>1/2</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>-4</td></tr><tr><th scope="row">Nicola Schultze</th><td>1:53</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-5</td></tr><tr><th scope="row">Trenton Gibson</th><td>28:30</td><td>22</td><td>4/5</td><td>4/7</td><td>2/2</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>2</td><td>2</td><td>-16</td></tr><tr><th scope="row">Cameron Krutwig</th><td>22:20</td><td>6</td><td>3/6</td><td>0/0</td><td>0/0</td><td>0</td><td>8</td><td>8</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>-10</td></tr><tr><th scope="row">Adam Kunkel</th><td>22:53</td><td>12</td><td>2/2</td><td>2/7</td><td>2/2</td><td>2</td><td>3</td><td>5</td><td>3</td><td>0</td><td>0</td><td>4</td><td>2</td><td>-2</td></tr><tr><th scope="row">Tyler Polley</th><td>23:35</td><td>9</td><td>1/1</td><td>2/3</td><td>1/2</td><td>0</td><td>2</td><td>2</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>-14</td></tr><tr><th scope="row">Patricio Garino Gullotta</th><td>20:32</td><td>6</td><td>0/0</td><td>2/5</td><td>0/0</td><td>0</td><td>2</td><td>2</td><td>0</td><td>2</td><td>0</td><td>2</td><td>1</td><td>-8</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [Phoenix Hagen: Später Lauf entscheidet NRW-Derby zugunsten der Baskets](https://www.phoenix-hagen.de/spaeter-lauf-entscheidet-nrw-derby-zugunsten-der-baskets)
+- [Phoenix Hagen: Vor dem NRW-Derby: Schmidt und Pallmann im Doppel-Interview](https://www.phoenix-hagen.de/vor-dem-nrw-derby-schmidt-und-pallmann-im-doppel-interview)
+- [Telekom Baskets Bonn: Derbysieger! Baskets besiegen Hagen zum Jahresabschluss](https://www.telekom-baskets-bonn.de/presse/newsarchiv/derbysieger-baskets-besiegen-hagen-zum-jahresabschluss)
+- [Telekom Baskets Bonn: Erstes NRW-Derby nach über 10 Jahren: Bonn empfängt Hagen zum Jahresabschluss](https://www.telekom-baskets-bonn.de/presse/newsarchiv/erstes-nrw-derby-nach-ueber-10-jahren-bonn-empfaengt-hagen-zum-jahresabschluss)
+- [easyCredit BBL (official): NachberichteErstes NRW-Derby seit zehn Jahren: Aminu führt Bonn zum Heimsieg gegen Hagen](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/erstes-nrw-derby-seit-zehn-jahren-aminu-fuehrt-bonn-zum-heimsieg-gegen-hagen)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006958)
+
+### Vechta crush Oldenburg in thrilling derby 105:86
+
+*Played Wednesday, 30 December 2026*
+
+Rasta Vechta dominated the EWE Baskets Oldenburg 105:86 in a thrilling derby on December 30, 2026. The home team, led by Head Coach Christian Held, took an early lead and never looked back, despite a strong comeback by Oldenburg in the third quarter. In the fourth quarter, Vechta outscored Oldenburg 31:9, securing the win. Three Vechta players, Armaan Franklin, Tommy Kuhse, and Matt Lewis, scored 20 or more points, with Franklin and Kuhse leading the way with 24 points each. Justin Edler-Davis also had a crucial performance, scoring 12 points in the final quarter to seal the victory. Tibor Pleiß added 11 points and 10 rebounds for Vechta, while Marcel Keßen scored 11 points for Oldenburg. The win marked Vechta's sixth consecutive home victory and moved them up the standings, while Oldenburg suffered their sixth consecutive loss and dropped to a relegation spot.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>RASTA Vechta 105–86 EWE Baskets Oldenburg</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">RASTA Vechta</th><td>24</td><td>25</td><td>25</td><td>31</td><td>105</td></tr><tr><th scope="row">EWE Baskets Oldenburg</th><td>18</td><td>27</td><td>32</td><td>9</td><td>86</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">RASTA Vechta</th><td>36/64</td><td>10/26</td><td>23/28</td><td>35</td><td>17</td><td>7</td><td>1</td><td>9</td><td>23</td></tr><tr><th scope="row">EWE Baskets Oldenburg</th><td>30/61</td><td>10/27</td><td>16/23</td><td>27</td><td>15</td><td>6</td><td>4</td><td>12</td><td>24</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>RASTA Vechta</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="RASTA Vechta player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="RASTA Vechta player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Linus Trettin</th><td>6:39</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>-1</td></tr><tr><th scope="row">Philipp Herkenhoff</th><td>11:26</td><td>2</td><td>0/0</td><td>0/1</td><td>2/2</td><td>1</td><td>1</td><td>2</td><td>1</td><td>0</td><td>0</td><td>0</td><td>3</td><td>2</td></tr><tr><th scope="row">Lars Thiemann</th><td>3:46</td><td>3</td><td>1/1</td><td>0/0</td><td>1/2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Tommy Kuhse</th><td>28:35</td><td>24</td><td>7/9</td><td>2/7</td><td>4/4</td><td>2</td><td>1</td><td>3</td><td>6</td><td>3</td><td>0</td><td>2</td><td>0</td><td>27</td></tr><tr><th scope="row">Tibor Pleiß</th><td>24:48</td><td>11</td><td>5/6</td><td>0/1</td><td>1/1</td><td>2</td><td>8</td><td>10</td><td>2</td><td>0</td><td>1</td><td>1</td><td>3</td><td>17</td></tr><tr><th scope="row">Justin Edler-Davis</th><td>30:39</td><td>16</td><td>1/2</td><td>3/8</td><td>5/6</td><td>0</td><td>7</td><td>7</td><td>4</td><td>1</td><td>0</td><td>0</td><td>2</td><td>22</td></tr><tr><th scope="row">Peter Hemschemeier</th><td>7:41</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>3</td><td>-4</td></tr><tr><th scope="row">Timo Lanmüller</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Armaan Franklin</th><td>31:50</td><td>24</td><td>8/12</td><td>1/1</td><td>5/7</td><td>3</td><td>1</td><td>4</td><td>1</td><td>1</td><td>0</td><td>0</td><td>3</td><td>22</td></tr><tr><th scope="row">Matt Lewis</th><td>30:59</td><td>20</td><td>2/2</td><td>4/6</td><td>4/4</td><td>1</td><td>2</td><td>3</td><td>2</td><td>1</td><td>0</td><td>1</td><td>4</td><td>18</td></tr><tr><th scope="row">Kihei Clark</th><td>11:22</td><td>2</td><td>1/4</td><td>0/2</td><td>0/0</td><td>0</td><td>2</td><td>2</td><td>1</td><td>0</td><td>0</td><td>2</td><td>1</td><td>-8</td></tr><tr><th scope="row">Justice Sueing</th><td>12:15</td><td>3</td><td>1/2</td><td>0/0</td><td>1/2</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>—</td></tr></tbody></table></div>
+<p><strong>EWE Baskets Oldenburg</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="EWE Baskets Oldenburg player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="EWE Baskets Oldenburg player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Seth Hinrichs</th><td>17:12</td><td>0</td><td>0/0</td><td>0/2</td><td>0/0</td><td>1</td><td>3</td><td>4</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>-3</td></tr><tr><th scope="row">Nicholas Tischler</th><td>22:06</td><td>6</td><td>2/4</td><td>0/3</td><td>2/2</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>4</td><td>-14</td></tr><tr><th scope="row">Marcel Keßen</th><td>13:54</td><td>11</td><td>4/4</td><td>1/2</td><td>0/0</td><td>3</td><td>1</td><td>4</td><td>1</td><td>0</td><td>0</td><td>4</td><td>5</td><td>-9</td></tr><tr><th scope="row">Zachary Ensminger</th><td>21:20</td><td>9</td><td>2/2</td><td>1/4</td><td>2/2</td><td>0</td><td>1</td><td>1</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>14</td></tr><tr><th scope="row">Demajeo Wiggins</th><td>25:00</td><td>8</td><td>3/6</td><td>0/0</td><td>2/8</td><td>0</td><td>4</td><td>4</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>-13</td></tr><tr><th scope="row">Tylan  Pope</th><td>18:45</td><td>14</td><td>3/5</td><td>1/1</td><td>5/5</td><td>2</td><td>2</td><td>4</td><td>0</td><td>2</td><td>0</td><td>0</td><td>5</td><td>-3</td></tr><tr><th scope="row">Jeremy Roach</th><td>32:18</td><td>16</td><td>4/8</td><td>1/4</td><td>5/6</td><td>0</td><td>5</td><td>5</td><td>8</td><td>1</td><td>0</td><td>2</td><td>2</td><td>-15</td></tr><tr><th scope="row">LeTre Darthard</th><td>4:31</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>-5</td></tr><tr><th scope="row">Nate Johnson</th><td>24:27</td><td>11</td><td>1/4</td><td>3/6</td><td>0/0</td><td>1</td><td>1</td><td>2</td><td>1</td><td>0</td><td>1</td><td>1</td><td>2</td><td>-27</td></tr><tr><th scope="row">Stefan Momirov</th><td>20:27</td><td>11</td><td>1/1</td><td>3/5</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>-20</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [Rasta Vechta: DERBYSIEG IM TOLLHAUS: RASTA FÄNGT DONNERVÖGEL EIN!](https://www.rasta-vechta.de/news/derbysieg-im-tollhaus-rasta-fangt-donnervogel-ein)
+- [easyCredit BBL (official): News31:9 im vierten Viertel: Vechta verschärft Oldenburger Krise](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/319-im-vierten-viertel-vechta-verschaerft-oldenburger-krise)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006959)
+
+## European Cups
+
+### Skyliners Frankfurt Suffer Fifth Consecutive Loss in EuroCup
+
+Skyliners Frankfurt ended the year on a disappointing note with a 90-96 loss to Cluj in the EuroCup. The team from Frankfurt, Germany suffered their fifth consecutive defeat in a league game, having previously lost their two previous EuroCup matches. Despite a strong performance from Judah Mintz, who scored 27 points, the Skyliners were unable to overcome the hosts' early lead. Cluj maintained their advantage throughout the game, with Frankfurt closing the gap to just two points in the final quarter. The loss leaves the Skyliners with a four-point deficit in their group, two games away from the end of the regular season.
+
+Sources:
+
+- [hessenschau (hr/ARD): Basketball-EuroCup: Skyliners Frankfurt verlieren auch in Cluj](https://www.hessenschau.de/sport/basketball/skyliners-frankfurt/basketball-eurocup-skyliners-frankfurt-verlieren-auch-in-cluj-v1,skyliners-cluj-108.html)
+
+### Alba Berlin face halfit LIONS in key BBL matchup
+
+Alba Berlin will look to build on their recent 78-65 win over Freiburg when they visit the halfit LIONS on Sunday. The Berliners are currently third in the league with eight wins from eleven games, but have struggled against the top teams, including Marburg and Keltern. In their last game, Deeshyra Thomas led the scoring with 21 points, while Océane Monpierre dominated the boards with 5 rebounds and added 8 assists and 6 steals. The halfit LIONS have been strong at home, winning five of their six games, and will be looking to bounce back from a narrow loss to Keltern in December. Tipoff is at 18:30 on Sunday, with Dyn Basketball providing live coverage on YouTube.
+
+Sources:
+
+- [Alba Berlin: Auftakt ins neue Jahr: ALBA tritt am Sonntagabend bei den halfit LIONS an](https://www.albaberlin.de/news/details/auftakt-ins-neue-jahr-alba-tritt-am-sonntagabend-bei-den-halfit-lions-an)
+
+### Ulm Stuns Lietkabelis in Thrilling Eurocup Match
+
+ratiopharm Ulm defeated Lietkabelis Panevezys in a high-scoring Eurocup match. The Ulmers took an early lead, winning the first quarter 29-17, with Michael Rataj scoring 13 points. Ibi Watson took over in the second quarter, scoring 13 points, but the Lithuanian team found their rhythm and narrowed the lead to six at halftime. Panevezys took the lead in the third quarter, but Ulm fought back to tie the game at 70-73. The final quarter was a back-and-forth affair, with the Ulmers ultimately winning 96-90 in the last 58 seconds, thanks to a flurry of three-pointers and a dunk by Armel Traore.
+
+Sources:
+
+- [SWR (ARD): Basketball-Eurocup: ratiopharm Ulm besiegt Lietkabelis Panevezys](https://www.swr.de/sport/mehr-sport/ratiopharm-ulm-basketball-eurocup-lietkabelis-panevezys-heimspiel-100.html)
+
+### Seawolves suffer heavy defeat in Eurocup match against Derthona Tortona
+
+The Rostock Seawolves suffered a heavy 58:86 defeat against Italian team Derthona Tortona in the Eurocup, their eighth loss in twelve games. The match was a blow to the Seawolves' chances of advancing to the playoffs, as only the top four teams from each group will qualify. The Seawolves struggled offensively and defensively, particularly in the second quarter, where they scored just five points in five minutes and fell behind 35:21. Despite a slight improvement in the third quarter, the Seawolves were unable to close the gap, and Derthona Tortona's lead remained at 19 points going into the final quarter. The loss leaves the Seawolves facing a difficult task in their bid to advance to the next round.
+
+Sources:
+
+- [Nordkurier: Schwache Seawolves mit deutlicher Niederlage](https://www.nordkurier.de/regional/mecklenburg-vorpommern/schwache-seawolves-mit-deutlicher-niederlage-5117136)
+
+### Rostock Seawolves suffer heavy defeat in EuroCup
+
+The Rostock Seawolves suffered a 58-86 defeat against Baglietto Derthona Tortona from Italy in the EuroCup on Tuesday. The loss was the eighth for Rostock in their twelfth game, leaving them in seventh place in the table. The team, coached by Przemyslaw Frasunkiewicz, struggled to keep up with Tortona's defense, particularly in the second quarter, where they fell behind 27-47. Although they managed to close the gap in the third quarter, they were unable to threaten Tortona's lead. The defeat marks the lowest scoring performance for the Seawolves this season, with 3,800 spectators watching the game in the Stadthalle.
+
+Sources:
+
+- [NDR (ARD): Rostock Seawolves mit deutlicher Niederlage im EuroCup](https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock/rostock-seawolves-mit-deutlicher-niederlage-im-eurocup,mvregiorostock-5870.html)
+
+## Around the League
+
+### Trier Overwhelm Mitteldeutscher BC 106-84 in Thrilling Match
+
+The Gladiators Trier bounced back from three consecutive losses in the Europe Cup and the Basketball-Bundesliga with a 106-84 win over the Mitteldeutscher BC from Weißenfels. The victory propelled Trier to third place in the standings with 9 wins, surpassing Riesen Ludwigsburg. The match saw Trier's high-speed basketball on full display, with Austin Crowley's three-pointer sparking a 29-15 lead after the first quarter. Coach Jacques Schneider made the most of the large lead, rotating his players and maintaining the tempo. Clay Guillozet led the charge with 16 points, while Ejiofor Onu made two spectacular plays, including an alley-oop. Trier continued to dominate in the second half, with Justin Simon, Jordan Roland, and Guillozet contributing to the team's scoring. Despite a slight lapse in defensive focus in the third quarter, Trier maintained their lead and secured the win.
+
+Sources:
+
+- [SWR (ARD): Gladiators Trier überrennen den Mitteldeutschen BC](https://www.swr.de/sport/mehr-sport/gladiators-trier-gegen-mbc-weissenfels-bbl-100.html)
+
+### Science City Jena win second straight game in BBL
+
+Science City Jena have won their second consecutive game in the BBL, coming back to defeat Würzburg. This turnaround in fortunes for Jena, who had been at the bottom of the table in recent weeks, began around Christmas. The team has now won two games in a row, with this victory coming against Würzburg.
+
+Sources:
+
+- [MDR (ARD): Zweiter Sieg in Serie - Science City Jena glückt Comeback gegen Würzburg](https://www.mdr.de/sport/sport-im-osten/jena-feiert-comback-sieg-gegen-wuerzburg-,video-1708798.html)
+
+### Niners Chemnitz blow 17-point lead in EuroCup loss to Bourg-en-Bresse
+
+Niners Chemnitz suffered a disappointing loss to Bourg-en-Bresse in the EuroCup, blowing a 17-point lead. The team from Chemnitz, led by coach Alexander Waibl, was unable to capitalize on eight match-ups, ultimately falling short by a single point after over two hours of play. Meanwhile, in the easyCredit BBL, Science City Jena secured their fourth win of the season, while MBC in Trier suffered a loss.
+
+Sources:
+
+- [MDR (ARD): Basketball | BBL: Niners Chemnitz verspielen Sieg in Frankreich](https://www.mdr.de/sport/sport-im-osten/eurocup-niners-chemnitz-bourg-en-bresse,video-basketball-eurocup-100.html)
+
+### Rasta Vechta II win 104-70 against Humanas BASKETS Rookie Academy
+
+Rasta Vechta's junior team, Rasta II, won their 12th game of the season with a 104-70 victory over Humanas BASKETS Rookie Academy in the 1. Regionalliga Nord. The team, which is the farm team of easyCredit Basketball-Bundesligist SBB Börse Baskets, was led by Tristan Gutersohn with 20 points. Six players scored in double digits for Rasta II, with Gutersohn leading the way. The team was coached by Hendrik Gruhn, who took over in the absence of Head Coach Lennart Stechmann. Rasta II dominated the game, leading by as many as 33 points and holding a 35-47 rebound advantage. Emmanuel Lawal led the opposing team with 22 points and 13 rebounds. The game was played on December 30, 2026, and was a good performance for Rasta II, according to Gruhn, who praised their energy level on defense.
+
+Sources:
+
+- [Rasta Vechta: JAHR ZU ENDE, HINRUNDE BEENDET: RASTA II SIEGT WEITER!](https://www.rasta-vechta.de/news/jahr-zu-ende-hinrunde-beendet-rasta-ii-siegt-weiter)
+
+### Ulm Edge Past Chemnitz in Thrilling easyCredit BBL Opener
+
+In the opening game of the 2027 easyCredit BBL season, ratiopharm Ulm secured a hard-fought 96-90 victory over NINERS Chemnitz at the ratiopharm arena. The hosts made a dream start, leading 29-17 after the first quarter and 45-28 at halftime. However, Lietkabelis responded with a 14-3 run to narrow the deficit to 48-42. The turning point came in the third quarter, as Chemnitz, led by Alexander Schumacher, took control and led 73-70 going into the final quarter. The game remained close, with multiple lead changes, until Ulm's Ibi Watson hit a three-pointer with 58 seconds remaining to seal the win. Watson finished with 24 points, six three-pointers, and seven assists, while Mike Rataj added 20 points and Meissa Faye contributed 13. Ulm's team effort was also notable, with 30 assists and 54% three-point shooting.
+
+Sources:
+
+- [ratiopharm Ulm: Hunderter im Jahresfinale](https://www.ratiopharmulm.com/news/hunderter-im-jahresfinale-3069)
+
+### Gabriel de Oliveira Leaves Syntainics MBC for New Club
+
+Gabriel de Oliveira, a 28-year-old big man, has exercised a contractual exit clause and will leave Syntainics MBC. His new club will be announced soon. De Oliveira played 16 games for Syntainics, averaging over 7 minutes per game, scoring 2.1 points, and grabbing 0.6 rebounds. He joined Syntainics in the summer of 2026 from Crailsheim, but will now move on to a new team within Germany. Syntainics MBC wishes him well in his future endeavors.
+
+Sources:
+
+- [Syntainics MBC: Gabriel de Oliveira zieht Ausstiegsklausel](https://syntainics-mbc.de/gabriel-de-oliveira-zieht-ausstiegsklausel)
+
+### Vechta wins intense BBL derby against Oldenburg
+
+Vechta won the intense BBL derby against Oldenburg 105:86, with Armaan Franklin and Tommy Kuhse scoring 24 points each. The win was Vechta's seventh of the season and keeps them in contention for the playoffs. Oldenburg, on the other hand, suffered their sixth consecutive loss and are now in danger of relegation. Jeremy Roach scored 16 points for Oldenburg, but it was not enough to overcome the intense foul problems that plagued them throughout the game. The loss puts more pressure on coach Milenko Bogicevic, who was already under scrutiny after two previous coaches left the team in December 2024 and January 2025. Oldenburg will need to bounce back quickly, as they face bottom-placed Braunschweig at home on Sunday.
+
+Sources:
+
+- [NDR (ARD): Basketball-Bundesliga: Vechta gewinnt heißes Derby gegen Oldenburg](https://www.ndr.de/sport/mehr_sport/vechta-gewinnt-heisses-bbl-derby-oldenburg-im-freien-fall,basketball-974.html)
