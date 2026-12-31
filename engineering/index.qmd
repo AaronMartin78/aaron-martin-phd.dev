@@ -32,6 +32,8 @@ The machines and their roles are on the [Homelab page](../homelab/index.qmd). Th
 
 **Hardening.** The photo workflow described on the Homelab page runs in fixed 48-hour slots with a full reconciliation every 14 days. After a timed-out image was silently skipped in October, the tagger gained in-session retry with backoff, a bounded output schema, a 768-token cap and a 10-minute timeout, covered by 11 tests. Against 73 hand-labelled images the vision model got the scene type right 71 times and the exact people count 50 times out of 71. Bulk backlogs were tagged with a paid API model, so not every tag is local.
 
+**Picture frames.** The tags are what the two frames run on. A curator builds each frame's album from the saved tags: the home frame reads 26,248 accepted photos, the frame in Richmond, Virginia reads a 13,075-photo subset with one to three people in it, and a November pass used the tags to move 29 photographed documents out of the slideshow into a reversible archive. The Richmond frame holds no photos. It mounts the NAS share read-only over Tailscale, and the share's host allow-list admits exactly that one node. Both frames switch their displays off overnight on a local-time schedule. Known limit: album refreshes are still manual.
+
 **Local models.** Ollama serves `lfm2.5:8b`, `llama3.1:8b`, `phi4-mini`, `mistral:7b`, `nomic-embed-text` and `llava:7b` on CPU. It listens on loopback only; other machines reach it through an authenticated proxy with a pinned certificate. Every model call returns a Pydantic or JSON-schema object that deterministic Python validates before anything acts on it.
 
 </details>
