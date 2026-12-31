@@ -3,14 +3,14 @@ title: "How it is built"
 description: "*The pipelines, validation, tests and limits behind each project on this site.*"
 ---
 
-The project pages show what each thing does. This page shows how it is built and how I know it works. Each card follows the site's sections in order and covers the same ground: the pipeline, how output is validated, what the tests cover, what has broken, and what the system still cannot do. The facts come from the dated notes in my homelab vault, where every change and incident is recorded on the day it happens.
+The project pages show what each thing does. This page shows how it is built and how I know it works. Each card follows the site's sections in order and covers the same ground: the pipeline, how output is validated, what the tests cover, what has broken, and what the system still cannot do. The facts come from my homelab vault, where every change and incident is recorded in a dated note on the day it happens and never rewritten afterwards, and where a note that disagrees with a running system is corrected the same day.
 
 <details class="build-card build-card-homelab">
 <summary>Homelab</summary>
 
 ### Platform
 
-**Nodes.** An always-on Raspberry Pi Compute Module 4 (8 GB, NVMe) is the control node. A ThinkCentre runs Proxmox, the monitoring stack, Ansible and the 4 TB backup disk. A second ThinkCentre runs OpenMediaVault with four 1 TB SSDs in RAID 5, about 2.7 TiB usable; it replaced the original Raspberry Pi 5 NAS in September 2026. Two Raspberry Pi Zero 2 W boards serve DNS. Two mini-PCs, a Ryzen 7 with 32 GB for local models and training and a Celeron with 16 GB for scraping, sleep when idle. A MikroTik router and two managed switches carry the network, with one VLAN isolating the agent virtual machine.
+The machines and their roles are on the [Homelab page](../homelab/index.qmd). This card is about how they are kept running.
 
 **Docker Swarm.** Three always-on managers hold a raft quorum of two out of three, so any one can fail. One manager is a drained Pi Zero that only votes, at a cost of about 53 MB of memory. In June 2026 the cluster lost quorum because two of its three managers were the sleep-on-demand mini-PCs. Recovery took a forced new cluster, and the control node then could not be rejoined because its address had drifted after a router migration left static leases behind. A packet capture showed ARP requests arriving unanswered. The fix was host-side static addresses plus router leases for every node, and the rule that on-demand machines never hold a vote.
 
@@ -30,15 +30,11 @@ The project pages show what each thing does. This page shows how it is built and
 
 ### Photo pipeline and local models
 
-**Workflow.** A 19-node n8n workflow on the control node gates the run, wakes the compute node, starts the job, polls and reports. The compute node downloads from iCloud, ingests to the NAS and tags each image with a local vision model (`llava:7b`). Runs take fixed 48-hour slots with a full reconciliation every 14 days. About 39,950 images are indexed and 28,000 tagged. Bulk backlogs were tagged with a paid API model, so not every tag is local.
+**Hardening.** The photo workflow described on the Homelab page runs in fixed 48-hour slots with a full reconciliation every 14 days. After a timed-out image was silently skipped in October, the tagger gained in-session retry with backoff, a bounded output schema, a 768-token cap and a 10-minute timeout, covered by 11 tests. Against 73 hand-labelled images the vision model got the scene type right 71 times and the exact people count 50 times out of 71. Bulk backlogs were tagged with a paid API model, so not every tag is local.
 
-**Hardening.** After a timed-out image was silently skipped in October, the tagger gained in-session retry with backoff, a bounded output schema, a 768-token cap and a 10-minute timeout, covered by 11 tests. Apple two-factor renewal is manual; a checker flags it and alerts Discord. Against 73 hand-labelled images the model got the scene type right 71 times and the exact people count 50 times out of 71.
+**Picture frames.** The tags are what the two frames run on. A curator builds each frame's album from the saved tags: the home frame reads 26,248 accepted photos, the frame in Richmond, Virginia reads a 13,075-photo subset with one to three people in it, and a November pass used the tags to move 29 photographed documents out of the slideshow into a reversible archive. The Richmond frame holds no photos. It mounts the NAS share read-only over Tailscale, and the share's host allow-list admits exactly that one node. Both frames switch their displays off overnight on a local-time schedule. Known limit: album refreshes are still manual.
 
 **Local models.** Ollama serves `lfm2.5:8b`, `llama3.1:8b`, `phi4-mini`, `mistral:7b`, `nomic-embed-text` and `llava:7b` on CPU. It listens on loopback only; other machines reach it through an authenticated proxy with a pinned certificate. Every model call returns a Pydantic or JSON-schema object that deterministic Python validates before anything acts on it.
-
-### Documentation as method
-
-The vault has more than 300 notes and 163 commits since May 2026. Landing pages hold current state; dated handoff notes record what was known on the day and are never rewritten afterwards. Observed, read and inferred facts are kept apart. Live output beats documentation, and documentation beats memory, so when a running system contradicts a note the note is corrected the same day. Every session that touches a node or service updates its documentation before it ends. That discipline is what makes everything on this page checkable.
 
 </details>
 
