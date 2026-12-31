@@ -1,0 +1,128 @@
+---
+title: "How it is built"
+description: "*The pipelines, validation, tests, incidents and limits behind each project on this site.*"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    toc-title: "On this page"
+---
+
+The project pages show what each thing does. This page shows how it is built and how I know it works. Every project gets the same treatment: the pipeline, how output is validated, what the tests cover, what has broken, and what the system still cannot do. The facts come from the dated notes in my homelab vault, where every change and incident is recorded on the day it happened.
+
+## BBL Daily
+
+**Pipeline.** A daily run collects German-language coverage from 27 club, league and broadcaster sites, pulls the fixture list from the league's public games API, and groups articles into one story per game. Grouping is deterministic: no embeddings, one stable story per game ID. Recaps attach to a game for up to 96 hours after tipoff, previews for 36 hours, and a story is only republished if it gained a source. Summaries are written by a local model (`llama3.1:8b` on Ollama, CPU only, about 51 seconds per story) as original English composites, not translations.
+
+**Validation.** The model must return schema-constrained JSON. Every number in a summary must trace back to a source passage, and length limits apply. Moving to structured outputs cut parse failures from 99 to 0 and raised the pass rate from 43 to 87 percent. Undated articles are marked stale and excluded.
+
+**Publishing gate.** The run starts at 07:17 Berlin time on an on-demand machine that an always-on Raspberry Pi wakes. Finished editions are pushed to an `editions` branch, and GitHub Actions takes over: a checker validates frontmatter, that the date matches the filename, that every story has a Sources list of https links, that no URLs leak into prose, and that the prose is English. Dead links (404 or 410) fail the run, transient errors only warn. The whole site must render before the edition is merged. Since 23 October 2026 the merge is automatic: the checks are the gate.
+
+**Box scores.** Scores come from the league API through a collector into a canonical SQLite database on the NAS. The newsletter reads it in one read-only transaction and checks competition, game and team identity, team totals, player point totals and quarter totals before attaching a box score. A failed check prints a placeholder and never blocks the edition.
+
+**Tests.** 118 offline tests, run in CI on every push, with fixtures captured from the real API and twelve captured parse failures. One test cross-checks the renderer against the CI validator.
+
+**Known limits.** The validator cannot catch a player placed on the wrong team when the numbers still trace, so the linked originals remain authoritative. The 96-hour attachment window produced two wrong citations in one October edition.
+
+## BBL data and dashboard
+
+**Data lake.** A second machine collects raw game pages into a data lake on the NAS: compressed pages per season and run, timestamped SQLite snapshots with a pointer to the current one, and run-status files. The canonical database held 9,136 games and 183,264 player rows on 18 December 2026, with history back to 1998/99.
+
+**Data contract.** The database, the forecaster and the newsletter share one contract: issued keys are never changed, external IDs are named explicitly, unknown stays NULL, timestamps are UTC at interchange, consumers are read-only, and migrations are versioned. Only the NAS allocates canonical IDs. The October alignment audit mapped 325 of 325 season games with zero conflicts. Thirteen old Cup games still lack a team mapping.
+
+**Dashboard.** The [standings, ratings and five-man units](../bbl/index.qmd) are two static JSON files summed in the browser. Lineups are reconstructed from the starting five and the substitution events in the official play-by-play. Every player's reconstructed time must match the box score within 60 seconds or the whole game is rejected: on 18 December, 97 of 99 games reconciled with a median deviation of 0 seconds. Ratings are points per 100 estimated possessions (field goal attempts plus 0.44 times free throw attempts, minus offensive rebounds, plus turnovers). Standings are rebuilt from results using the league's own tie-break rules.
+
+**Refresh.** The dashboard data is rebuilt after each successful newsletter run. The step requires lake data no older than 36 hours, builds in a temporary folder, validates the JSON, waits for in-flight deploys and pushes only if something changed. On failure the old page stays live and the monitor goes down.
+
+**Known limits.** Games with missing substitution events are excluded, not repaired. Lineup ratings are not shrunk toward the team mean, which is why the page greys out units below the possession minimum.
+
+**X posting.** Two posts a day are generated from deterministic templates, with no language model. The poster is a read-only consumer of the database with its own queue, one row per date and slot. OAuth 2.0 refresh tokens rotate on every call and are saved atomically before a post is sent. Failed posts are never retried automatically. 21 offline tests. Its first two unattended days failed before any API call because a non-interactive SSH session did not have the Python tool on its path. Fixed the next morning with a full path.
+
+## Hermes: game forecasting
+
+**Model.** A frozen random forest (200 trees, depth 8, 240 pregame inputs) fitted on 8,449 league outcomes predicts the home win probability. It runs on a Proxmox virtual machine on an isolated VLAN. Training and local language-model inference happen on the on-demand compute node, the NAS holds the canonical database, and reports go out on Wednesday and Thursday mornings with retries. A shadow trainer runs every Wednesday after the compute node is woken.
+
+**Evidence extraction.** Player availability is read from news articles by a local model (`lfm2.5:8b`) under hard bounds: 400 characters per passage, six passages and 1,800 characters per request, 20 requests per run. The model may only choose a sentence ID; Python reconstructs the exact quote. The model has no authority over player IDs or probabilities, and an unsupported claim stays UNKNOWN.
+
+**Market comparison.** Bookmaker odds no older than 30 minutes are compared with the model: expected value is probability times decimal odds minus one. Odds are never a model input. Stale odds are omitted and logged rather than blocking a report.
+
+**Delivery and monitoring.** Reports go to Discord through a sender that stores a receipt per message. A replay returns "already delivered" instead of reposting. An hourly checker on the hypervisor sends a success-only heartbeat to Uptime Kuma, and holds the monitor red on a missing or stale proof or receipt, a missed deadline, pending database imports, failed services, integrity or model-hash failures, or low disk.
+
+**Validation.** On the same 2,360 historical games:
+
+| Model | Accuracy | Brier score |
+|:--|--:|--:|
+| Elo | 68.01% | 0.2044 |
+| Elo plus margin | 68.86% | 0.1981 |
+| Random forest | 68.77% | 0.1982 |
+
+Lower Brier is better, and a coin flip scores 0.25. The forest is not the best historical model; the Elo-plus-margin logistic narrowly beat it. Live, the forest has 40 of 55 settled league games right with a Brier score of 0.1942. A refit is promoted only after at least 100 paired games, a Brier gain of at least 0.002 with a positive bootstrap bound, and no worse log loss. No refit has been promoted. A player-impact correction exists and is marked experimental; across 38 settled games it changed no probability. Whether the expected-value comparison is profitable is unproven.
+
+**Tests.** Separate suites: 102 targeted pipeline tests, 100 for availability extraction, 22 for the health checker.
+
+## Homelab platform
+
+**Nodes.** An always-on Raspberry Pi Compute Module 4 (8 GB, NVMe) is the control node. A ThinkCentre runs Proxmox, the monitoring stack, Ansible and the 4 TB backup disk. A second ThinkCentre runs OpenMediaVault with four 1 TB SSDs in RAID 5, about 2.7 TiB usable; it replaced the original Raspberry Pi 5 NAS in September 2026. Two Raspberry Pi Zero 2 W boards serve DNS. Two mini-PCs, a Ryzen 7 with 32 GB for local models and training and a Celeron with 16 GB for scraping, sleep when idle. A MikroTik router and two managed switches carry the network, with one VLAN isolating the agent virtual machine.
+
+**Docker Swarm.** Three always-on managers hold a raft quorum of two out of three, so any one can fail. One manager is a drained Pi Zero that only votes, at a cost of about 53 MB of memory. In June 2026 the cluster lost quorum because two of its three managers were the sleep-on-demand mini-PCs. Recovery took a forced new cluster, and the control node then could not be rejoined because its address had drifted after a router migration left static leases behind. A packet capture showed ARP requests arriving unanswered. The fix was host-side static addresses plus router leases for every node, and the rule that on-demand machines never hold a vote.
+
+**DNS.** Two Pi-holes with Unbound sit behind a Keepalived floating address. The failover test in March 2026 moved the address in about three seconds each way. In August a cold boot showed the primary seizing the address before its network adapter was ready, taking DNS down; it now starts as backup with a 120-second preempt delay. Configuration replicates nightly. Limits: no IPv6 floating address, and the delay is a timer rather than a health check.
+
+**Remote access.** Two nodes advertise the LAN over Tailscale with automatic failover, and SSH goes through Tailscale on the main nodes. The DNS boards, the photo frame and the router are deliberately kept off the tailnet.
+
+**Monitoring.** Prometheus scrapes five nodes every 15 seconds, Grafana draws it, and Uptime Kuma runs 14 monitors that alert to Discord. Backups, NAS health, DNS sync and the forecaster all report by push heartbeat: silence means failure. In October a photo-pipeline alert loop produced about 20 Discord messages because each execution counted as a new incident; it now sends one alert, one daily reminder and one recovery message. An honest gap: Prometheus sat stopped from the end of July to mid-October before anyone noticed, which is why a readiness monitor now watches it.
+
+**Backups.** The NAS is copied monthly by rsync into dated snapshots on a 4 TB disk, and critical configuration goes weekly, client-side encrypted, to Proton Drive. The vault lives in a private Git repository. The December run copied 819 GB in 478,300 files after a preflight found zero access errors. Sample restore drills with checksum comparison ran in June, October (twice), November and December 2026. Full service recovery has never been rehearsed. One lesson is written into the vault's rules: in August the off-site backup had silently failed for eight weeks because the live script contained a literal placeholder copied from a redacted note, so the heartbeat could never report success. Scripts are now grepped for placeholders before deployment.
+
+**Configuration management.** Ansible manages seven hosts. A preflight playbook simulates upgrades, the update playbook goes one host at a time, stops on the first failure and checks DNS before and after, the Pi-hole playbook updates the replica first, and the worker playbook refuses to run while a photo job or model lease is active.
+
+**On-demand compute.** The two mini-PCs power off after five idle minutes with no logged-in user, at least 60 minutes of uptime and no protected job. They are woken by the control node, the hypervisor or a socket-activated wake broker with a secret, a source allow-list, a hard-coded target and a rate limit, proven end to end including a host reboot. A forgotten SSH session once kept one awake for three days, which is now a documented failure mode.
+
+**Runbooks.** Six exist: backup restore, DNS outage, n8n restore, RAID recovery, reboot order and Tailscale lockout. They are drafts verified in parts, not rehearsed end to end, and the RAID runbook predates the NAS migration.
+
+## Photo pipeline and local models
+
+**Workflow.** A 19-node n8n workflow on the control node gates the run, wakes the compute node, starts the job, polls and reports. The compute node downloads from iCloud, ingests to the NAS and tags each image with a local vision model (`llava:7b`). Runs take fixed 48-hour slots with a full reconciliation every 14 days. About 39,950 images are indexed and 28,000 tagged. Bulk backlogs were tagged with a paid API model, so not every tag is local.
+
+**Hardening.** After a timed-out image was silently skipped in October, the tagger gained in-session retry with backoff, a bounded output schema, a 768-token cap and a 10-minute timeout, covered by 11 tests. Apple two-factor renewal is manual; a checker flags it and alerts Discord. Against 73 hand-labelled images the model got the scene type right 71 times and the exact people count 50 times out of 71.
+
+**Local models.** Ollama serves `lfm2.5:8b`, `llama3.1:8b`, `phi4-mini`, `mistral:7b`, `nomic-embed-text` and `llava:7b` on CPU. It listens on loopback only; other machines reach it through an authenticated proxy with a pinned certificate. Every model call returns a Pydantic or JSON-schema object that deterministic Python validates before anything acts on it.
+
+## Ask Aaron
+
+A routed retrieval assistant: a small classifier call picks one of three vector collections, retrieval reranks by keyword overlap, and a route-specific prompt restricts the answer to the retrieved passages. The index is built offline and baked read-only into the container. Rate limits, input bounds and secret handling are listed under Security measures on the [Ask Aaron page](../ask/index.qmd).
+
+## Fugazi Live
+
+Python collects public show metadata with robots.txt checks, caching and request delays, and exports a graph of 3,529 nodes and 31,260 edges that the browser searches with no server, embeddings or language model. Normalisation rules, the four-hundred-city geocoding and what the search cannot express are in the [technical note](../fugazi/technical.html).
+
+## Publications
+
+The replication packages carry SHA-256 manifests, a cell-by-cell comparison of the CSV exports against the original Stata files, and model-by-model reports of what reproduced and what did not. The three-level mixed models did not reproduce outside Stata, and the [data pages](../publications/index.qmd) say so.
+
+## Research compute
+
+The European Parliament voting project runs DW-NOMINATE fits over ten parliamentary terms: 33 million votes from 4,365 members and 59,825 roll calls. The scaling program is single-threaded Fortran, so the compute node runs one fit per core and finished in 2 hours 12 minutes where the laptop took 4 hours 25. Preparation steps run in a throwaway Python container, and one parquet file written with a newer library could not be read by the older one on the laptop, which is now a recorded convention.
+
+## Documentation as method
+
+The vault has more than 300 notes and 163 commits since May 2026. Landing pages hold current state; dated handoff notes record what was known on the day and are never rewritten afterwards. Observed, read and inferred facts are kept apart. Live output beats documentation, and documentation beats memory, so when a running system contradicts a note the note is corrected the same day. Every session that touches a node or service updates its documentation before it ends. That discipline is what makes everything above checkable.
+
+## Incident log
+
+| Date | System | What happened | Fix |
+|:--|:--|:--|:--|
+| 2026-06-21 | Swarm | Quorum lost: two of three managers were sleeping nodes | Forced new cluster; always-on managers only |
+| 2026-06-25 | Swarm | Control node could not rejoin; address had drifted | Host-static addresses and router leases |
+| 2026-08-25 | DNS | Primary seized the floating address before its adapter was ready | Start as backup, 120 s preempt delay |
+| 2026-08-30 | Backups | Off-site backup silent for eight weeks: placeholder token in live script | Grep scripts for placeholders; heartbeat verified |
+| 2026-10-13 | Monitoring | Alert loop sent about 20 Discord messages for one failure | Deduplicated to alert, daily reminder, recovery |
+| 2026-10-18 | Photos | Timed-out image skipped without retry | In-session retry, bounded schema, timeout, 11 tests |
+| 2026-10-20 | Forecaster | Four Cup games arrived with no date | Held as awaiting schedule, no invented dates |
+| 2026-11-02 to 11-08 | Forecaster | Submit service killed at a 128 MB memory cap; two reports missed | Cap raised to 256 MB against a measured 129.5 MB peak |
+| 2026-11-09 | X posting | Unattended runs failed: tool missing from non-interactive path | Full path in the wake script |
+| 2026-12-10 to 12-18 | Box scores | League API began rejecting the default encoding header; monitor red nine days unnoticed | Explicit header; null-safe merge; box-score guard on the daily run |
+
+## What is not here
+
+Full disaster recovery has never been rehearsed. The forecaster's live record is 55 games, too few to say much. The expected-value comparison has not been shown to make money. Some runbooks are drafts. These are listed because a page like this is only useful if it says where the rigor stops.

@@ -26,6 +26,8 @@ website:
         text: BBL Daily
       - href: fugazi/index.html
         text: Fugazi Live
+      - href: engineering/index.qmd
+        text: How it is built
 
 format:
   html:
@@ -59,7 +61,8 @@ format:
               publications: "publications",
               bbl: "bbl",
               ask: "ask",
-              homelab: "homelab"
+              homelab: "homelab",
+              engineering: "engineering"
             };
             document.documentElement.dataset.siteSection = themes[section] || "home";
           });
