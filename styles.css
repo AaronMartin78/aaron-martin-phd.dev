@@ -221,6 +221,7 @@ body::after {
 .home-card-bbl { --card-accent: var(--site-accent-bbl); --card-icon: var(--icon-bbl); }
 .home-card-fugazi { --card-accent: var(--site-accent-fugazi); --card-icon: var(--icon-fugazi); }
 .home-card-ask { --card-accent: var(--site-accent-ask); --card-icon: var(--icon-ask); }
+.home-card-engineering { --card-accent: var(--site-accent-engineering); --card-icon: var(--icon-engineering); }
 
 .home-card h3 {
   display: flex;
