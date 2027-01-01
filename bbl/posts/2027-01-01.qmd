@@ -1,0 +1,139 @@
+---
+title: "BBL Daily - 01 January 2027"
+date: 2027-01-01
+categories: [bbl]
+lang: en
+---
+
+## Games
+
+### Vechta crush Oldenburg in thrilling derby
+
+*Played Wednesday, 30 December 2026* *(updated with new sources)*
+
+Rasta Vechta secured a 105:86 win over EWE Baskets Oldenburg in a thrilling derby match on December 30, 2026, at the RASTA Dome. The home team, led by Head Coach Christian Held, dominated the game, especially in the fourth quarter, where they outscored Oldenburg 25-7. Justin Edler-Davis was the matchwinner with 12 points in the final quarter. Other key contributors for Vechta included Tommy Kuhse and Armaan Franklin, who both scored 24 points, and Matt Lewis with 20 points. Tibor Pleiß added 11 points and 10 rebounds for a double-double. The win marked Vechta's sixth consecutive home victory and moved them up to ninth place in the easyCredit Basketball Bundesliga. The team will look to continue their momentum in their next match against MHP RIESEN Ludwigsburg on January 2.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>RASTA Vechta 105–86 EWE Baskets Oldenburg</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">RASTA Vechta</th><td>24</td><td>25</td><td>25</td><td>31</td><td>105</td></tr><tr><th scope="row">EWE Baskets Oldenburg</th><td>18</td><td>27</td><td>32</td><td>9</td><td>86</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">RASTA Vechta</th><td>36/64</td><td>10/26</td><td>23/28</td><td>35</td><td>17</td><td>7</td><td>1</td><td>9</td><td>23</td></tr><tr><th scope="row">EWE Baskets Oldenburg</th><td>30/61</td><td>10/27</td><td>16/23</td><td>27</td><td>15</td><td>6</td><td>4</td><td>12</td><td>24</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>RASTA Vechta</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="RASTA Vechta player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="RASTA Vechta player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Linus Trettin</th><td>6:39</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>-1</td></tr><tr><th scope="row">Philipp Herkenhoff</th><td>11:26</td><td>2</td><td>0/0</td><td>0/1</td><td>2/2</td><td>1</td><td>1</td><td>2</td><td>1</td><td>0</td><td>0</td><td>0</td><td>3</td><td>2</td></tr><tr><th scope="row">Lars Thiemann</th><td>3:46</td><td>3</td><td>1/1</td><td>0/0</td><td>1/2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Tommy Kuhse</th><td>28:35</td><td>24</td><td>7/9</td><td>2/7</td><td>4/4</td><td>2</td><td>1</td><td>3</td><td>6</td><td>3</td><td>0</td><td>2</td><td>0</td><td>27</td></tr><tr><th scope="row">Tibor Pleiß</th><td>24:48</td><td>11</td><td>5/6</td><td>0/1</td><td>1/1</td><td>2</td><td>8</td><td>10</td><td>2</td><td>0</td><td>1</td><td>1</td><td>3</td><td>17</td></tr><tr><th scope="row">Justin Edler-Davis</th><td>30:39</td><td>16</td><td>1/2</td><td>3/8</td><td>5/6</td><td>0</td><td>7</td><td>7</td><td>4</td><td>1</td><td>0</td><td>0</td><td>2</td><td>22</td></tr><tr><th scope="row">Peter Hemschemeier</th><td>7:41</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>3</td><td>-4</td></tr><tr><th scope="row">Timo Lanmüller</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Armaan Franklin</th><td>31:50</td><td>24</td><td>8/12</td><td>1/1</td><td>5/7</td><td>3</td><td>1</td><td>4</td><td>1</td><td>1</td><td>0</td><td>0</td><td>3</td><td>22</td></tr><tr><th scope="row">Matt Lewis</th><td>30:59</td><td>20</td><td>2/2</td><td>4/6</td><td>4/4</td><td>1</td><td>2</td><td>3</td><td>2</td><td>1</td><td>0</td><td>1</td><td>4</td><td>18</td></tr><tr><th scope="row">Kihei Clark</th><td>11:22</td><td>2</td><td>1/4</td><td>0/2</td><td>0/0</td><td>0</td><td>2</td><td>2</td><td>1</td><td>0</td><td>0</td><td>2</td><td>1</td><td>-8</td></tr><tr><th scope="row">Justice Sueing</th><td>12:15</td><td>3</td><td>1/2</td><td>0/0</td><td>1/2</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td>—</td></tr></tbody></table></div>
+<p><strong>EWE Baskets Oldenburg</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="EWE Baskets Oldenburg player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="EWE Baskets Oldenburg player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Seth Hinrichs</th><td>17:12</td><td>0</td><td>0/0</td><td>0/2</td><td>0/0</td><td>1</td><td>3</td><td>4</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>-3</td></tr><tr><th scope="row">Nicholas Tischler</th><td>22:06</td><td>6</td><td>2/4</td><td>0/3</td><td>2/2</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>4</td><td>-14</td></tr><tr><th scope="row">Marcel Keßen</th><td>13:54</td><td>11</td><td>4/4</td><td>1/2</td><td>0/0</td><td>3</td><td>1</td><td>4</td><td>1</td><td>0</td><td>0</td><td>4</td><td>5</td><td>-9</td></tr><tr><th scope="row">Zachary Ensminger</th><td>21:20</td><td>9</td><td>2/2</td><td>1/4</td><td>2/2</td><td>0</td><td>1</td><td>1</td><td>3</td><td>1</td><td>1</td><td>1</td><td>2</td><td>14</td></tr><tr><th scope="row">Demajeo Wiggins</th><td>25:00</td><td>8</td><td>3/6</td><td>0/0</td><td>2/8</td><td>0</td><td>4</td><td>4</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>-13</td></tr><tr><th scope="row">Tylan  Pope</th><td>18:45</td><td>14</td><td>3/5</td><td>1/1</td><td>5/5</td><td>2</td><td>2</td><td>4</td><td>0</td><td>2</td><td>0</td><td>0</td><td>5</td><td>-3</td></tr><tr><th scope="row">Jeremy Roach</th><td>32:18</td><td>16</td><td>4/8</td><td>1/4</td><td>5/6</td><td>0</td><td>5</td><td>5</td><td>8</td><td>1</td><td>0</td><td>2</td><td>2</td><td>-15</td></tr><tr><th scope="row">LeTre Darthard</th><td>4:31</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>-5</td></tr><tr><th scope="row">Nate Johnson</th><td>24:27</td><td>11</td><td>1/4</td><td>3/6</td><td>0/0</td><td>1</td><td>1</td><td>2</td><td>1</td><td>0</td><td>1</td><td>1</td><td>2</td><td>-27</td></tr><tr><th scope="row">Stefan Momirov</th><td>20:27</td><td>11</td><td>1/1</td><td>3/5</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>-20</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [Rasta Vechta: DERBYSIEG IM TOLLHAUS: RASTA FÄNGT DONNERVÖGEL EIN!](https://www.rasta-vechta.de/news/derbysieg-im-tollhaus-rasta-fangt-donnervogel-ein)
+- [Rasta Vechta: SCHWERE AUFGABEN, ABER: MIT RÜCKENWIND INS NEUE JAHR!](https://www.rasta-vechta.de/news/schwere-aufgaben-aber-mit-ruckenwind-ins-neue-jahr)
+- [easyCredit BBL (official): News31:9 im vierten Viertel: Vechta verschärft Oldenburger Krise](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/319-im-vierten-viertel-vechta-verschaerft-oldenburger-krise)
+- [easyCredit BBL (official): VorberichteMit guten Vorsätzen: Ludwigsburg empfängt Vechta](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/mit-guten-vorsaetzen-ludwigsburg-empfaengt-vechta)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006959)
+
+### Rostock Seawolves stun Alba Berlin 97:86 on New Year's Eve
+
+*Played Thursday, 31 December 2026*
+
+The Rostock Seawolves secured a 97:86 win over Alba Berlin on December 31, 2026, in a game that saw the visitors come from behind to take the lead. The Seawolves trailed 8:19 after six minutes, but then used several Berliner mistakes to take control. By halftime, they led 49:37, and despite a late surge from Alba, the Seawolves held on for the victory. TJ Crockett led the Seawolves with 29 points, while Brandon Angel scored 24 for Alba. The win marked a strong finish to the year for the Seawolves, who remain second in the league despite two recent losses.
+
+<div class="bbl-boxscore">
+<p class="bbl-boxscore-label">Final score</p>
+<p class="bbl-boxscore-result"><strong>ALBA BERLIN 86–97 ROSTOCK SEAWOLVES</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Quarter scores" tabindex="0"><table class="bbl-boxscore-table" aria-label="Quarter scores"><thead><tr><th scope="col">Team</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th><th scope="col">Final</th></tr></thead><tbody><tr><th scope="row">ALBA BERLIN</th><td>23</td><td>14</td><td>31</td><td>18</td><td>86</td></tr><tr><th scope="row">ROSTOCK SEAWOLVES</th><td>23</td><td>26</td><td>18</td><td>30</td><td>97</td></tr></tbody></table></div>
+<p><strong>Team statistics</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="Team statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="Team statistics"><thead><tr><th scope="col">Team</th><th scope="col">FG</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th></tr></thead><tbody><tr><th scope="row">ALBA BERLIN</th><td>27/67</td><td>5/30</td><td>27/31</td><td>35</td><td>24</td><td>5</td><td>3</td><td>12</td><td>19</td></tr><tr><th scope="row">ROSTOCK SEAWOLVES</th><td>36/74</td><td>13/33</td><td>12/21</td><td>44</td><td>29</td><td>6</td><td>5</td><td>12</td><td>29</td></tr></tbody></table></div>
+<details class="bbl-boxscore-players"><summary>Player box scores — both teams</summary>
+<p><strong>ALBA BERLIN</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="ALBA BERLIN player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="ALBA BERLIN player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Malte Delow</th><td>29:38</td><td>5</td><td>1/4</td><td>0/4</td><td>3/4</td><td>1</td><td>4</td><td>5</td><td>3</td><td>2</td><td>2</td><td>1</td><td>1</td><td>-6</td></tr><tr><th scope="row">Jonas Mattisseck</th><td>12:45</td><td>4</td><td>0/0</td><td>0/3</td><td>4/4</td><td>1</td><td>3</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>-7</td></tr><tr><th scope="row">Martin Hermannsson</th><td>31:10</td><td>17</td><td>5/10</td><td>1/3</td><td>4/4</td><td>2</td><td>1</td><td>3</td><td>12</td><td>0</td><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope="row">Sam Griesel</th><td>28:34</td><td>12</td><td>3/4</td><td>0/3</td><td>6/6</td><td>1</td><td>4</td><td>5</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>-6</td></tr><tr><th scope="row">Nevio Bennefeld</th><td>5:35</td><td>1</td><td>0/2</td><td>0/1</td><td>1/2</td><td>1</td><td>2</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-7</td></tr><tr><th scope="row">Jordan Ford</th><td>9:45</td><td>1</td><td>0/2</td><td>0/2</td><td>1/1</td><td>0</td><td>0</td><td>0</td><td>2</td><td>0</td><td>0</td><td>2</td><td>0</td><td>-16</td></tr><tr><th scope="row">Joe Wieskamp</th><td>25:53</td><td>9</td><td>3/3</td><td>1/3</td><td>0/0</td><td>1</td><td>3</td><td>4</td><td>0</td><td>1</td><td>0</td><td>2</td><td>3</td><td>-15</td></tr><tr><th scope="row">Julius Böhmer</th><td>2:41</td><td>2</td><td>0/0</td><td>0/0</td><td>2/2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-4</td></tr><tr><th scope="row">Brandon Angel</th><td>25:28</td><td>24</td><td>8/8</td><td>2/4</td><td>2/2</td><td>0</td><td>3</td><td>3</td><td>4</td><td>1</td><td>0</td><td>3</td><td>3</td><td>13</td></tr><tr><th scope="row">Jack Kayil</th><td>22:50</td><td>11</td><td>2/4</td><td>1/6</td><td>4/6</td><td>0</td><td>2</td><td>2</td><td>2</td><td>0</td><td>0</td><td>0</td><td>1</td><td>2</td></tr><tr><th scope="row">Fin Borczanowski</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Yankuba Sima Fatty</th><td>5:41</td><td>0</td><td>0/0</td><td>0/1</td><td>0/0</td><td>0</td><td>2</td><td>2</td><td>0</td><td>0</td><td>0</td><td>2</td><td>2</td><td>-12</td></tr></tbody></table></div>
+<p><strong>ROSTOCK SEAWOLVES</strong></p>
+<div class="bbl-boxscore-scroll" role="region" aria-label="ROSTOCK SEAWOLVES player statistics" tabindex="0"><table class="bbl-boxscore-table" aria-label="ROSTOCK SEAWOLVES player statistics"><thead><tr><th scope="col">Player</th><th scope="col">MIN</th><th scope="col">PTS</th><th scope="col">2P</th><th scope="col">3P</th><th scope="col">FT</th><th scope="col">OREB</th><th scope="col">DREB</th><th scope="col">REB</th><th scope="col">AST</th><th scope="col">STL</th><th scope="col">BLK</th><th scope="col">TO</th><th scope="col">PF</th><th scope="col">+/−</th></tr></thead><tbody><tr><th scope="row">Robin Amaize</th><td>23:27</td><td>2</td><td>1/2</td><td>0/3</td><td>0/0</td><td>1</td><td>2</td><td>3</td><td>2</td><td>1</td><td>2</td><td>1</td><td>3</td><td>-8</td></tr><tr><th scope="row">Elias Baggette</th><td>0:11</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-2</td></tr><tr><th scope="row">DeAndre Lansdowne</th><td>19:05</td><td>4</td><td>2/2</td><td>0/0</td><td>0/0</td><td>1</td><td>3</td><td>4</td><td>4</td><td>1</td><td>2</td><td>1</td><td>5</td><td>-1</td></tr><tr><th scope="row">Owen Klassen</th><td>13:19</td><td>2</td><td>0/2</td><td>0/0</td><td>2/6</td><td>3</td><td>2</td><td>5</td><td>0</td><td>0</td><td>0</td><td>1</td><td>3</td><td>-15</td></tr><tr><th scope="row">TJ Crockett Jr.</th><td>27:47</td><td>29</td><td>4/8</td><td>7/11</td><td>0/0</td><td>2</td><td>2</td><td>4</td><td>3</td><td>1</td><td>0</td><td>1</td><td>4</td><td>32</td></tr><tr><th scope="row">Bent Leuchten</th><td>5:34</td><td>1</td><td>0/1</td><td>0/0</td><td>1/2</td><td>3</td><td>0</td><td>3</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>-1</td></tr><tr><th scope="row">Matthes Tilsen</th><td>—</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td></tr><tr><th scope="row">Zach Copeland</th><td>21:25</td><td>15</td><td>3/5</td><td>2/6</td><td>3/5</td><td>0</td><td>7</td><td>7</td><td>9</td><td>2</td><td>0</td><td>2</td><td>5</td><td>18</td></tr><tr><th scope="row">Johnathan Stove</th><td>27:59</td><td>7</td><td>3/6</td><td>0/4</td><td>1/1</td><td>1</td><td>5</td><td>6</td><td>8</td><td>0</td><td>0</td><td>2</td><td>4</td><td>-4</td></tr><tr><th scope="row">Philipp Hartwich</th><td>1:57</td><td>0</td><td>0/0</td><td>0/0</td><td>0/0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>-2</td></tr><tr><th scope="row">Artur Konontsuk</th><td>30:48</td><td>21</td><td>9/13</td><td>0/1</td><td>3/4</td><td>4</td><td>2</td><td>6</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>20</td></tr><tr><th scope="row">Todd Withers</th><td>28:28</td><td>16</td><td>1/2</td><td>4/8</td><td>2/3</td><td>0</td><td>2</td><td>2</td><td>2</td><td>0</td><td>1</td><td>0</td><td>1</td><td>18</td></tr></tbody></table></div>
+</details>
+</div>
+
+Sources:
+
+- [Alba Berlin: Niederlage zum Jahresende: ALBA verliert physisches Duell gegen Rostock](https://www.albaberlin.de/news/details/niederlage-zum-jahresende-alba-verliert-physisches-duell-gegen-rostock)
+- [Bamberg Baskets: Zum Jahresstart geht es für die BMA365 Bamberg Baskets nach Hamburg | Bamberg Baskets](https://www.bamberg.basketball/news/zum-jahresstart-geht-es-fuer-die-bma365-bamberg-baskets-nach-hamburg)
+- [NDR (ARD): BBL: Perfekter Jahresabschluss - Rostock Seawolves siegen bei Meister Alba Berlin](https://www.ndr.de/sport/mehr_sport/rostock-seawolves,basketball-980.html)
+- [Nordkurier: Gala von Crockett Jr. zum Jahreswechsel: Seawolves bezwingen Alba Berlin](https://www.nordkurier.de/sport/gala-von-crockett-jr-zum-jahreswechsel-seawolves-bezwingen-alba-berlin-5116280)
+- [Nordkurier: Rostock Seawolves gewinnen bei Alba Berlin](https://www.nordkurier.de/regional/mecklenburg-vorpommern/rostock-seawolves-gewinnen-bei-alba-berlin-5120045)
+- [Nordkurier: Rostock Seawolves vor dem Aus: Nach 28-Punkte-Debakel braucht es ein Wunder](https://www.nordkurier.de/sport/rostock-seawolves-vor-dem-aus-nach-28-punkte-debakel-braucht-es-ein-wunder-5117176)
+- [Nordkurier: Seawolves: Bayern-Jäger mit gesellschaftlichem Auftrag](https://www.nordkurier.de/regional/brandenburg/seawolves-bayern-jaeger-mit-gesellschaftlichem-auftrag-5117868)
+- [Nordkurier: Trotz Aufholjagd: Alba Berlin verliert gegen Rostock](https://www.nordkurier.de/regional/brandenburg/trotz-aufholjagd-alba-berlin-verliert-gegen-rostock-5120040)
+- [Rostock Seawolves: SEAWOLVES an Silvester bei ALBA Berlin](https://www.seawolves.de/seawolves-an-silvester-bei-alba-berlin)
+- [easyCredit BBL (official): NachberichteTJ Crockett wie von Sinnen: Rostock feiert Silvester-Sieg in Berlin](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/tj-crockett-wie-von-sinnen-rostock-feiert-silvester-sieg-in-berlin)
+- [easyCredit BBL (official): VorberichteNach dem Silvesterknaller in Berlin: Legen heimstarke Rostocker gegen auswärtsschwache Bonner direkt nach?](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/nach-dem-silvesterknaller-in-berlin-legen-heimstarke-rostocker-gegen-auswaertsschwache-bonner-direkt-nach)
+- [easyCredit BBL: Official game and box score](https://www.easycredit-bbl.de/spiele/2006961)
+
+## European Cups
+
+### Flemings Chemnitz Host Frankfurt in Topscorer Duel
+
+The NINERS Chemnitz are looking to carry their momentum from last year into the new season, having won two games so far, including a 92-73 victory over the EWE Baskets Oldenburg. They will host the SKYLINERS Frankfurt, who finished 2026 with a negative note, having lost two close games in a row. Frankfurt's Phlandrous Fleming Jr. and Chemnitz's Judah Mintz are both top scorers in the league, averaging 17.8 and 17.4 points per game respectively. Fleming has also shown his ability to contribute in other areas, averaging 4.1 rebounds and 6.3 assists per game. The game will be a key matchup between two teams with different approaches, with Chemnitz looking to build on their positive start and Frankfurt seeking to turn their season around.
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteTopscorer-Duell auf dem Flügel: Flemings Chemnitzer empfangen Frankfurt mit Mintz](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/topscorer-duell-auf-dem-fluegel-flemings-chemnitzer-empfangen-frankfurt-mit-mintz)
+
+### Würzburg Baskets face explosive Trier offense in crucial matchup
+
+The Würzburg Baskets are struggling in the easyCredit BBL, having lost five of their seven home games and waiting over two months for a win in their tectake ARENA. They are just one victory away from last place. In contrast, Trier has secured a spot in the top group, despite a recent slump with three losses in their last five games. The Gladiators' powerful offense, led by Jordan Roland and Eli Brooks, is a major concern for Würzburg. Roland is Trier's top scorer with 15.9 points and 3.1 three-pointers per game, while Brooks is fourth in the league in assists with 6.6 per game. The two teams have a history, with five wins each in their 10 previous encounters in the top league and cup competitions since 1991. The matchup on Saturday will be the first of four between the teams this season.
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteDer erste von vier Vergleichen: Taumelnde Würzburger bitten Triers explosive Offense zum Tanz](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/taumelnde-wuerzburger-bitten-triers-explosive-offense-zum-tanz)
+
+### Ulm's Youngsters Shine at adidas NextGen EuroLeague Tournament
+
+The ratiopharm Ulm youth team, OrangeAcademy, had a strong showing at the adidas NextGen EuroLeague Tournament held at the OrangeCampus in Neu-Ulm from February 6-8. The team, which included standout player Teo Milicic, finished third in the tournament, narrowly missing the final. Milicic was named to the All-Tournament Team after averaging 20.5 points, 7.2 rebounds, and 5.8 assists per game. The tournament featured eight U18 teams from around Europe, including Olympiacos Piraeus, Milan, and Mega Super Belgrade. The event was a success, with full crowds and intense matches throughout. Head Coach Florian Flabb praised the team's performance, saying they can be proud of their international competitiveness and the electric atmosphere in the hall during their games.
+
+Sources:
+
+- [ratiopharm Ulm: Ein Jahr voller Highlights](https://www.ratiopharmulm.com/news/ein-jahr-voller-highlights-3065)
+
+### FC Bayern Munich face ratiopharm ulm in highly anticipated matchup
+
+FC Bayern Munich are looking to maintain their top spot in the standings at the start of the new year, while ratiopharm ulm aim to climb back into the playoff positions. Bayern have had a mixed bag of results recently, suffering a 72-74 loss to Besiktas Istanbul in the EuroLeague, but bouncing back with a 96-90 win over Ludwigsburg. Meanwhile, ulm have been on a roll, winning five of their last six games, including a 101-90 victory over Lietkabelis in the EuroCup. The matchup pits two of the most effective German players against each other, with Michael Rataj of ulm facing off against Oscar da Silva of Bayern. Rataj is the second-most effective German player, averaging 14.9 points, 4.7 rebounds, 2.0 assists, and 1.2 steals per game, while da Silva averages 10.5 points, 5.5 rebounds, and 1.1 steals per game.
+
+Sources:
+
+- [easyCredit BBL (official): VorberichteLive und free im SPORTBILD-Stream: Münchens da Silva und Ulms Rataj im Duell der effektivsten Nationalspieler](https://cms.easycredit-bbl.de/de/n/news/2026/dezember/live-und-free-im-sportbild-stream-muenchens-da-silva-und-ulms-rataj-im-duell-der-effektivsten-nationalspieler)
+
+## Around the League
+
+### Telekom Baskets Bonn's Bonni Sets New World Record for Hugs
+
+Bonni, the mascot of the Telekom Baskets Bonn, has set a new world record for hugs by embracing 5646 people in 24 hours. This achievement was officially certified by the Rekord-Institut für Deutschland (RID). The record-breaking event was supported by several partners, including the Deutsche Telekom, Sparkasse KölnBonn, Volksbank Köln Bonn eG, Herzbluttiger Events, Massnahme, and PMPG, who collectively donated 18,000 euros to the Baskets gGmbH. The funds will be used for various purposes, including the implementation of an awareness concept in the Telekom Dome. Pia Wöhner, Marketing Director at the Telekom Baskets Bonn, expressed her gratitude to all those who made this record possible, including the fans who participated in the event.
+
+Sources:
+
+- [Telekom Baskets Bonn: Bonni stellt mit 5646 Umarmungen einen neuen Weltrekord auf](https://www.telekom-baskets-bonn.de/presse/newsarchiv/bonni-stellt-mit-5646-umarmungen-einen-neuen-weltrekord-auf)
+
+### Löwen Braunschweig Looks Ahead to New Year 2027 Challenges
+
+The Basketball Löwen Braunschweig team is reflecting on the upcoming year 2027, acknowledging that the coming months will be both challenging and demanding. Despite the difficulties of the past, the team emphasizes the importance of unity and support among fans, partners, and sponsors. As the new year approaches, the team wishes its fans and their families good fortune, optimism, and above all, good health. The team expresses gratitude for the support it receives and looks forward to a healthy and successful year in 2027.
+
+Sources:
+
+- [Basketball Loewen Braunschweig: Auf in ein gesundes, neues Jahr 2027!](https://www.basketball-loewen.de/auf-in-ein-erfolgreiches-neues-jahr-2027)
+
+### Alba Berlin Looks Forward to New Year
+
+Alba Berlin is reflecting on the past year, which included the historic women's cup win in March and the men's team winning the German championship in a thrilling fifth game in Munich in June. The team is grateful for the support of its fans in 2026 and is eagerly anticipating the new year, with upcoming games scheduled for the Uber Arena, Max-Schmeling-Halle, and Sömmeringhalle.
+
+Sources:
+
+- [Alba Berlin: ALBA BERLIN wünscht ein frohes neues Jahr 2027](https://www.albaberlin.de/news/details/alba-berlin-wuenscht-ein-frohes-neues-jahr-2027)
+
+### Veolia Towers Hamburg host BMA365 Bamberg Baskets in New Year's Opener
+
+The Veolia Towers Hamburg will start the 2027 basketball year with a home game against the reigning cup winner BMA365 Bamberg Baskets on Saturday, January 2. This match marks the end of a series of three games within seven days for the Hamburg team. The game against the Upper Franconians will take place in the Inselpark Arena at 18:30. The Veolia Towers are coming off a convincing 74-91 away win in Braunschweig, where they were led by captains Osaro Rich and David Muenkat, who achieved a double-double. The team is looking to build on their confidence after two wins in four days. BMA365 Bamberg Baskets, the reigning cup winners, will be the first titleholder to visit the Veolia Towers at home since the end of the previous year, when they were defeated by the team. The Hamburg team's coach, Benka Barloschky, has warned that the game will be physically demanding and mentally challenging, as Bamberg is known for their physical playstyle.
+
+Sources:
+
+- [Veolia Towers Hamburg: Neues Jahr, nächster Titelträger](https://www.hamburgtowers.de/news/neues-jahr-naechster-titeltraeger)
